@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T23:45:52+00:00",
+  "generated_at": "2026-11-29T00:00:45+00:00",
   "orders": {
     "IA": {
       "state_code": "IA",
@@ -44,9 +44,8 @@
   },
   "unattributed_senders": {
     "flagsexpress.com": {
-      "count": 13,
+      "count": 12,
       "subjects": [
-        "North Carolina - Half-Staff Alert - Devin James",
         "Update - Idaho - Half-Staff Alert - Joseph Wyatt Gates",
         "He never said \u201cGettysburg.\u201d",
         "Michigan - Half-Staff Alert - John Reilly",
