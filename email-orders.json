@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T22:15:48+00:00",
+  "generated_at": "2026-11-30T22:30:46+00:00",
   "orders": {
     "IA": {
       "state_code": "IA",
@@ -64,9 +64,10 @@
       ]
     },
     "service.govdelivery.com": {
-      "count": 1,
+      "count": 2,
       "subjects": [
-        "NEW Flag-Lowering Order - Executive Order #306 Gov. Evers Orders Flags"
+        "NEW Flag-Lowering Order - Executive Order #306 Gov. Evers Orders Flags",
+        "NEW Flag-Lowering Order - Executive Order #307 Gov. Evers Orders Flags"
       ],
       "senders": [
         "dma_wi@service.govdelivery.com"
