@@ -1606,3 +1606,4 @@
 {"at": "2026-11-25T20:30:42+00:00", "state": "WV", "status": "half", "reason": "Governor Morrisey Orders Flags to Half-Staff in Honor of Sarah Beckstrom and Andrew Wolfe", "reason_source": "state", "start_date": "2026-11-25", "end_date": "2026-11-25"}
 {"at": "2026-11-26T00:00:53+00:00", "state": "WV", "status": "full", "reason": null, "reason_source": null, "start_date": null, "end_date": null}
 {"at": "2026-11-30T16:00:47+00:00", "state": "RI", "status": "half", "reason": "Governor McKee Directs Flags Lowered in Honor of Fallen Fire Captain Francesco Capaldi, Jr.", "reason_source": "state", "start_date": "2026-11-30", "end_date": "2026-11-30"}
+{"at": "2026-12-01T00:01:01+00:00", "state": "RI", "status": "full", "reason": null, "reason_source": null, "start_date": null, "end_date": null}
