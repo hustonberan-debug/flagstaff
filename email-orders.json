@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T23:45:47+00:00",
+  "generated_at": "2026-12-02T00:00:46+00:00",
   "orders": {
     "IA": {
       "state_code": "IA",
@@ -44,10 +44,8 @@
   },
   "unattributed_senders": {
     "flagsexpress.com": {
-      "count": 14,
+      "count": 12,
       "subjects": [
-        "Update - Idaho - Half-Staff Alert - Joseph Wyatt Gates",
-        "He never said \u201cGettysburg.\u201d",
         "Michigan - Half-Staff Alert - John Reilly",
         "Louisiana - Half-Staff Alert - Mike Bayham",
         "Colorado - Half-Staff Alert - Melissa Hart",
