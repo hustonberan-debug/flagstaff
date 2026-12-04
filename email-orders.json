@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T01:30:39+00:00",
+  "generated_at": "2026-12-04T01:45:41+00:00",
   "orders": {
     "IA": {
       "state_code": "IA",
@@ -62,7 +62,7 @@
   },
   "unattributed_senders": {
     "flagsexpress.com": {
-      "count": 9,
+      "count": 10,
       "subjects": [
         "Wisconsin - Half-Staff Alert - Waukesha Christmas Parade Remembrance",
         "Oregon - Half-Staff Alert - George Martin",
@@ -72,7 +72,8 @@
         "\u201cMary Had a Little Lamb\u201d and Thanksgiving?",
         "West Virginia - Half-Staff Alert - Sarah Beckstrom and Andrew Wolfe",
         "Wisconsin - Half-Staff Alert - Kenneth Mace Gift",
-        "Pearl Harbor Day: Why Does a Flag Still Fly from USS Arizona?"
+        "Pearl Harbor Day: Why Does a Flag Still Fly from USS Arizona?",
+        "Rhode Island - Half-Staff Alert - Paul MacDonald"
       ],
       "senders": [
         "halfstaff@flagsexpress.com"
