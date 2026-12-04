@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T22:15:57+00:00",
+  "generated_at": "2026-12-04T22:30:52+00:00",
   "orders": {
     "IA": {
       "state_code": "IA",
@@ -72,6 +72,24 @@
       "senders": [
         "missourioa@mooa.dmarc.public.govdelivery.com"
       ]
+    },
+    "KS": {
+      "state_code": "KS",
+      "identified_by": "sender domain ks.gov, dkim=pass list.ks.gov",
+      "status": "half",
+      "authority": "governor",
+      "subject": "FLAG HONORS: Governor Kelly Directs Flags be Flown at Half-Staff in Honor of Pearl Harbor Remembrance Day",
+      "from": "Kansas Office of the Governor <govpress@list.ks.gov>",
+      "sent_date": "2026-12-04",
+      "start_date": "2026-12-04",
+      "end_date": "2026-12-07",
+      "until_noon": false,
+      "evidence": "at Half-Staff",
+      "scope": "statewide",
+      "scope_evidence": "throughout the State",
+      "senders": [
+        "govpress@list.ks.gov"
+      ]
     }
   },
   "channels_seen": {
@@ -79,7 +97,7 @@
     "KY": "2026-12-04",
     "MO": "2026-12-04",
     "WY": "2026-09-10",
-    "KS": "2026-11-13",
+    "KS": "2026-12-04",
     "AZ": "2026-12-03",
     "IA": "2026-11-21",
     "ME": "2026-10-25"
@@ -87,7 +105,7 @@
   "channels_heard": {
     "WY": "2026-10-15",
     "MI": "2026-11-22",
-    "KS": "2026-11-13",
+    "KS": "2026-12-04",
     "KY": "2026-12-04",
     "AZ": "2026-12-03",
     "WI": "2026-09-15",

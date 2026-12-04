@@ -1609,3 +1609,4 @@
 {"at": "2026-12-01T00:01:01+00:00", "state": "RI", "status": "full", "reason": null, "reason_source": null, "start_date": null, "end_date": null}
 {"at": "2026-12-04T19:00:57+00:00", "state": "MO", "status": "half", "reason": "Governor Kehoe Orders Flags to Fly at Half-Staff in Honor of Raytown Police Corporal Joshua Phillip Kerr", "reason_source": "state", "start_date": "2026-12-04", "end_date": "2026-12-04"}
 {"at": "2026-12-04T21:45:44+00:00", "state": "MN", "status": "half", "reason": "Governor Walz Orders Flags Flown at Half-Staff to Honor Elko New Market Police Chief Craig Bell", "reason_source": "state", "start_date": null, "end_date": null}
+{"at": "2026-12-04T22:31:02+00:00", "state": "KS", "status": "half", "reason": "FLAG HONORS: Governor Kelly Directs Flags be Flown at Half-Staff in Honor of Pearl Harbor Remembrance Day", "reason_source": "state", "start_date": "2026-12-04", "end_date": "2026-12-07"}
