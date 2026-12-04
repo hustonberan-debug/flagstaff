@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T18:01:01+00:00",
+  "generated_at": "2026-12-04T18:15:57+00:00",
   "orders": {
     "IA": {
       "state_code": "IA",
@@ -36,11 +36,29 @@
       "senders": [
         "communications@azdoa.gov"
       ]
+    },
+    "KY": {
+      "state_code": "KY",
+      "identified_by": "sender domain subscriptions.kentucky.gov, dkim=pass subscriptions.kentucky.gov",
+      "status": "half",
+      "authority": "governor",
+      "subject": "Gov. Beshear Orders Flags to Half-Staff for National Pearl Harbor Remembrance Day",
+      "from": "Governor's Communications Office <governor@subscriptions.kentucky.gov>",
+      "sent_date": "2026-12-04",
+      "start_date": "2026-12-07",
+      "end_date": "2026-12-07",
+      "until_noon": false,
+      "evidence": "to Half-Staff",
+      "scope": "statewide",
+      "scope_evidence": "all state office buildings",
+      "senders": [
+        "governor@subscriptions.kentucky.gov"
+      ]
     }
   },
   "channels_seen": {
     "MI": "2026-10-12",
-    "KY": "2026-10-05",
+    "KY": "2026-12-04",
     "MO": "2026-09-10",
     "WY": "2026-09-10",
     "KS": "2026-11-13",
@@ -52,7 +70,7 @@
     "WY": "2026-10-15",
     "MI": "2026-11-22",
     "KS": "2026-11-13",
-    "KY": "2026-10-05",
+    "KY": "2026-12-04",
     "AZ": "2026-12-03",
     "WI": "2026-09-15",
     "MO": "2026-09-10",
