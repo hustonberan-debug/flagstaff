@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T21:00:44+00:00",
+  "generated_at": "2026-12-04T21:15:40+00:00",
   "orders": {
     "IA": {
       "state_code": "IA",
@@ -116,13 +116,15 @@
       ]
     },
     "service.govdelivery.com": {
-      "count": 2,
+      "count": 3,
       "subjects": [
         "NEW Flag-Lowering Order - Executive Order #307 Gov. Evers Orders Flags",
-        "NEW Flag-Lowering Order - Executive Order #308 Gov. Evers Orders Flags"
+        "NEW Flag-Lowering Order - Executive Order #308 Gov. Evers Orders Flags",
+        "Flags to Fly at Half-Staff for Pearl Harbor Remembrance Day"
       ],
       "senders": [
-        "dma_wi@service.govdelivery.com"
+        "dma_wi@service.govdelivery.com",
+        "govnebraska@service.govdelivery.com"
       ]
     }
   },
