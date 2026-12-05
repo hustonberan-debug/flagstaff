@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T21:15:47+00:00",
+  "generated_at": "2026-12-05T21:30:44+00:00",
   "orders": {
     "IA": {
       "state_code": "IA",
@@ -116,7 +116,7 @@
   },
   "unattributed_senders": {
     "flagsexpress.com": {
-      "count": 9,
+      "count": 10,
       "subjects": [
         "Iowa - Half-Staff Alert - Wally E. Horn",
         "Michigan - Half-Staff Alert - David Hollister",
@@ -126,7 +126,8 @@
         "Wisconsin - Half-Staff Alert - Kenneth Mace Gift",
         "Pearl Harbor Day: Why Does a Flag Still Fly from USS Arizona?",
         "Rhode Island - Half-Staff Alert - Paul MacDonald",
-        "Missouri - Half-Staff Alert - Joshua Phillip Kerr"
+        "Missouri - Half-Staff Alert - Joshua Phillip Kerr",
+        "Massachusetts - Half-Staff Alert - William A. Gervais, Jr."
       ],
       "senders": [
         "halfstaff@flagsexpress.com"
