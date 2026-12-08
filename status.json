@@ -1,20 +1,8 @@
 {
-  "generated_at": "2026-12-07T22:26:49+00:00",
-  "date": "2026-12-07",
-  "federal": {
-    "status": "half",
-    "scope": "full-day",
-    "reason": "National Pearl Harbor Remembrance Day",
-    "detail": "Honoring the individuals who died as a result of their service at Pearl Harbor on December 7, 1941.",
-    "authority": "statute",
-    "citation": "36 U.S.C. \u00a7 129(b)",
-    "source_url": null,
-    "start_date": "2026-12-07",
-    "end_date": "2026-12-07",
-    "observance": "pearl-harbor-remembrance-day:2026-12-07",
-    "_changed": false
-  },
-  "federal_check": "ok (statutory)",
+  "generated_at": "2026-12-08T07:49:17+00:00",
+  "date": "2026-12-08",
+  "federal": null,
+  "federal_check": "ok",
   "states": {
     "AK": {
       "state": "Alaska",
@@ -33,12 +21,12 @@
         "end_date": null
       },
       "source_url": "https://gov.alaska.gov/services/status-of-the-flag/",
-      "checked_at": "2026-12-07T22:26:43+00:00",
-      "last_changed_at": "2026-12-07T00:01:15+00:00",
-      "content_changed": true,
+      "checked_at": "2026-12-08T07:49:13+00:00",
+      "last_changed_at": "2026-12-08T07:49:13+00:00",
+      "content_changed": false,
       "error": null,
       "source_last_modified": "2026-11-30",
-      "source_age_days": 7,
+      "source_age_days": 8,
       "declared": "unknown",
       "sources": [
         {
@@ -55,24 +43,11 @@
         }
       ],
       "confidence_basis": "single-source",
-      "effective_status": "half",
-      "reason": "National Pearl Harbor Remembrance Day",
-      "reason_source": "federal",
-      "scope": "full-day",
-      "federal": {
-        "status": "half",
-        "scope": "full-day",
-        "reason": "National Pearl Harbor Remembrance Day",
-        "detail": "Honoring the individuals who died as a result of their service at Pearl Harbor on December 7, 1941.",
-        "authority": "statute",
-        "citation": "36 U.S.C. \u00a7 129(b)",
-        "source_url": null,
-        "start_date": "2026-12-07",
-        "end_date": "2026-12-07",
-        "observance": "pearl-harbor-remembrance-day:2026-12-07",
-        "_changed": false
-      },
-      "changed": false,
+      "effective_status": "full",
+      "reason": null,
+      "reason_source": null,
+      "scope": null,
+      "changed": true,
       "authority": "unknown"
     },
     "AL": {
@@ -84,19 +59,19 @@
       "state_status": "unknown",
       "state_order": null,
       "source_url": "https://governor.alabama.gov/flag-status/",
-      "checked_at": "2026-12-07T22:26:43+00:00",
+      "checked_at": "2026-12-08T07:49:13+00:00",
       "last_changed_at": "2026-12-07T00:01:15+00:00",
       "content_changed": false,
-      "error": "source appears frozen: newest date on page is 2019-12-10 (2554d old) - not trusted",
+      "error": "source appears frozen: newest date on page is 2019-12-10 (2555d old) - not trusted",
       "source_last_modified": "2019-12-10",
-      "source_age_days": 2554,
+      "source_age_days": 2555,
       "declared": "full",
       "sources": [
         {
           "kind": "status page",
           "url": "https://governor.alabama.gov/flag-status/",
           "status": "unknown",
-          "evidence": "source appears frozen: newest date on page is 2019-12-10 (2554d old) - not trusted"
+          "evidence": "source appears frozen: newest date on page is 2019-12-10 (2555d old) - not trusted"
         },
         {
           "kind": "press listing",
@@ -106,23 +81,10 @@
         }
       ],
       "confidence_basis": "no source answered",
-      "effective_status": "half",
-      "reason": "National Pearl Harbor Remembrance Day",
-      "reason_source": "federal",
-      "scope": "full-day",
-      "federal": {
-        "status": "half",
-        "scope": "full-day",
-        "reason": "National Pearl Harbor Remembrance Day",
-        "detail": "Honoring the individuals who died as a result of their service at Pearl Harbor on December 7, 1941.",
-        "authority": "statute",
-        "citation": "36 U.S.C. \u00a7 129(b)",
-        "source_url": null,
-        "start_date": "2026-12-07",
-        "end_date": "2026-12-07",
-        "observance": "pearl-harbor-remembrance-day:2026-12-07",
-        "_changed": false
-      },
+      "effective_status": "unknown",
+      "reason": null,
+      "reason_source": null,
+      "scope": null,
       "changed": false,
       "authority": null
     },
@@ -135,9 +97,9 @@
       "state_status": "full",
       "state_order": null,
       "source_url": "https://governor.arkansas.gov/newsroom/",
-      "checked_at": "2026-12-07T22:26:43+00:00",
-      "last_changed_at": "2026-12-07T00:01:15+00:00",
-      "content_changed": true,
+      "checked_at": "2026-12-08T07:49:13+00:00",
+      "last_changed_at": "2026-12-08T07:49:13+00:00",
+      "content_changed": false,
       "error": null,
       "listing_evidence": "7 headline-length links to this site",
       "last_expired_order": null,
@@ -153,24 +115,11 @@
         }
       ],
       "confidence_basis": "single-source",
-      "effective_status": "half",
-      "reason": "National Pearl Harbor Remembrance Day",
-      "reason_source": "federal",
-      "scope": "full-day",
-      "federal": {
-        "status": "half",
-        "scope": "full-day",
-        "reason": "National Pearl Harbor Remembrance Day",
-        "detail": "Honoring the individuals who died as a result of their service at Pearl Harbor on December 7, 1941.",
-        "authority": "statute",
-        "citation": "36 U.S.C. \u00a7 129(b)",
-        "source_url": null,
-        "start_date": "2026-12-07",
-        "end_date": "2026-12-07",
-        "observance": "pearl-harbor-remembrance-day:2026-12-07",
-        "_changed": false
-      },
-      "changed": false,
+      "effective_status": "full",
+      "reason": null,
+      "reason_source": null,
+      "scope": null,
+      "changed": true,
       "authority": null
     },
     "AZ": {
@@ -179,59 +128,35 @@
       "coverage": "covered",
       "ingest_mode": "diff",
       "confidence": "medium",
-      "state_status": "half",
-      "state_order": {
-        "title": "Gov. Hobbs Orders Flags to Half-Staff for the 85th Anniversary of the\r\n Attack on Pearl Harbor",
-        "url": "https://az.gov/half-staff-notices",
-        "status": "half",
-        "authority": "governor",
-        "start_date": "2026-12-07",
-        "end_date": "2026-12-07",
-        "until_noon": false,
-        "coverage_reason": "window 2026-12-07..2026-12-07",
-        "via": "official notification email",
-        "email_senders": 1
-      },
+      "state_status": "full",
+      "state_order": null,
       "source_url": "https://az.gov/half-staff-notices",
-      "checked_at": "2026-12-07T22:26:43+00:00",
-      "last_changed_at": "2026-12-07T00:01:15+00:00",
+      "checked_at": "2026-12-08T07:49:13+00:00",
+      "last_changed_at": "2026-12-08T07:49:13+00:00",
       "content_changed": null,
       "error": null,
-      "consecutive_errors": 5131,
+      "consecutive_errors": 5132,
       "sources": [
         {
           "kind": "status page",
           "url": "https://az.gov/half-staff-notices",
           "status": "unknown",
-          "evidence": "HTTP 403; unreadable since 2026-10-16 (52d, 5131 consecutive failures)"
+          "evidence": "HTTP 403; unreadable since 2026-10-16 (53d, 5132 consecutive failures)"
         },
         {
           "kind": "email bulletin",
           "url": "https://az.gov/half-staff-notices",
-          "status": "half",
-          "evidence": "Gov. Hobbs Orders Flags to Half-Staff for the 85th Anniversary of the\r\n Attack on Pearl Harbor"
+          "status": "full",
+          "evidence": null
         }
       ],
       "confidence_basis": "single-source (email bulletin; primary: unknown)",
-      "effective_status": "half",
-      "reason": "National Pearl Harbor Remembrance Day",
-      "reason_source": "federal",
-      "scope": "full-day",
-      "federal": {
-        "status": "half",
-        "scope": "full-day",
-        "reason": "National Pearl Harbor Remembrance Day",
-        "detail": "Honoring the individuals who died as a result of their service at Pearl Harbor on December 7, 1941.",
-        "authority": "statute",
-        "citation": "36 U.S.C. \u00a7 129(b)",
-        "source_url": null,
-        "start_date": "2026-12-07",
-        "end_date": "2026-12-07",
-        "observance": "pearl-harbor-remembrance-day:2026-12-07",
-        "_changed": false
-      },
-      "changed": false,
-      "authority": "governor"
+      "effective_status": "full",
+      "reason": null,
+      "reason_source": null,
+      "scope": null,
+      "changed": true,
+      "authority": null
     },
     "CA": {
       "state": "California",
@@ -242,8 +167,8 @@
       "state_status": "full",
       "state_order": null,
       "source_url": "https://www.gov.ca.gov/feed/",
-      "checked_at": "2026-12-07T22:26:43+00:00",
-      "last_changed_at": "2026-12-07T00:01:15+00:00",
+      "checked_at": "2026-12-08T07:49:13+00:00",
+      "last_changed_at": "2026-12-08T07:49:13+00:00",
       "content_changed": true,
       "error": null,
       "last_expired_order": null,
@@ -251,7 +176,7 @@
       "flag_items": 0,
       "dated_items": 10,
       "source_last_modified": "2026-12-07",
-      "source_age_days": 0,
+      "source_age_days": 1,
       "sources": [
         {
           "kind": "press feed",
@@ -261,74 +186,64 @@
         }
       ],
       "confidence_basis": "single-source",
-      "effective_status": "half",
-      "reason": "National Pearl Harbor Remembrance Day",
-      "reason_source": "federal",
-      "scope": "full-day",
-      "federal": {
-        "status": "half",
-        "scope": "full-day",
-        "reason": "National Pearl Harbor Remembrance Day",
-        "detail": "Honoring the individuals who died as a result of their service at Pearl Harbor on December 7, 1941.",
-        "authority": "statute",
-        "citation": "36 U.S.C. \u00a7 129(b)",
-        "source_url": null,
-        "start_date": "2026-12-07",
-        "end_date": "2026-12-07",
-        "observance": "pearl-harbor-remembrance-day:2026-12-07",
-        "_changed": false
-      },
-      "changed": false,
+      "effective_status": "full",
+      "reason": null,
+      "reason_source": null,
+      "scope": null,
+      "changed": true,
       "authority": null
     },
     "CO": {
       "state": "Colorado",
       "state_code": "CO",
-      "coverage": "frozen",
+      "coverage": "covered",
       "ingest_mode": "diff",
       "confidence": "high",
       "state_status": "unknown",
       "state_order": null,
       "source_url": "https://governorsoffice.colorado.gov/governor/flag-status",
-      "checked_at": "2026-12-07T22:26:43+00:00",
+      "checked_at": "2026-12-08T07:49:13+00:00",
       "last_changed_at": "2026-12-07T00:01:15+00:00",
       "content_changed": false,
-      "error": "source appears frozen: newest date on page is 2007-06-29 (7101d old) - not trusted",
+      "error": "its status page claims half-staff but it shows no dated order (the newest date on the page is 2007-06-29), and its press listing shows no order - neither is published",
       "source_last_modified": "2007-06-29",
-      "source_age_days": 7101,
+      "source_age_days": 7102,
       "declared": "half",
       "sources": [
         {
           "kind": "status page",
           "url": "https://governorsoffice.colorado.gov/governor/flag-status",
           "status": "unknown",
-          "evidence": "source appears frozen: newest date on page is 2007-06-29 (7101d old) - not trusted"
+          "evidence": "source appears frozen: newest date on page is 2007-06-29 (7102d old) - not trusted"
         },
         {
           "kind": "press listing",
           "url": "https://governorsoffice.colorado.gov/governor/news",
-          "status": "unknown",
-          "evidence": "Governor Polis Orders Flags to Fly at Half-Staff For Pearl Harbor Remembrance Day"
+          "status": "full",
+          "evidence": null
         }
       ],
-      "confidence_basis": "no source answered",
-      "effective_status": "half",
-      "reason": "National Pearl Harbor Remembrance Day",
-      "reason_source": "federal",
-      "scope": "full-day",
-      "federal": {
-        "status": "half",
-        "scope": "full-day",
-        "reason": "National Pearl Harbor Remembrance Day",
-        "detail": "Honoring the individuals who died as a result of their service at Pearl Harbor on December 7, 1941.",
-        "authority": "statute",
-        "citation": "36 U.S.C. \u00a7 129(b)",
-        "source_url": null,
-        "start_date": "2026-12-07",
-        "end_date": "2026-12-07",
-        "observance": "pearl-harbor-remembrance-day:2026-12-07",
-        "_changed": false
+      "source_conflict": {
+        "ours": "half",
+        "other": "full",
+        "unconfirmed": true,
+        "a": {
+          "kind": "status page",
+          "url": "https://governorsoffice.colorado.gov/governor/flag-status",
+          "status": "half",
+          "unconfirmed": "it shows no dated order (the newest date on the page is 2007-06-29)"
+        },
+        "b": {
+          "kind": "press listing",
+          "url": "https://governorsoffice.colorado.gov/governor/news",
+          "status": "full"
+        }
       },
+      "confidence_basis": "sources disagree",
+      "effective_status": "unknown",
+      "reason": null,
+      "reason_source": null,
+      "scope": null,
       "changed": false,
       "authority": null
     },
@@ -338,30 +253,19 @@
       "coverage": "covered",
       "ingest_mode": "index",
       "confidence": "high",
-      "state_status": "unknown",
-      "state_order": {
+      "state_status": "full",
+      "state_order": null,
+      "source_url": "https://portal.ct.gov/governor/news/press-releases",
+      "checked_at": "2026-12-08T07:49:13+00:00",
+      "last_changed_at": "2026-12-08T07:49:13+00:00",
+      "content_changed": false,
+      "error": null,
+      "listing_evidence": "10 headline-length links to this site",
+      "last_expired_order": {
         "title": "Governor Lamont Directs Flags To Half-Staff Monday for National Pearl Harbor Remembrance Day",
         "url": "https://portal.ct.gov/governor/news/press-releases/2026/12-2026/governor-lamont-directs-flags-to-half-staff-monday-for-national-pearl-harbor-remembrance-day",
-        "status": "half",
-        "authority": "governor",
-        "start_date": "2026-12-07",
-        "end_date": "2026-12-07",
-        "until_noon": false,
-        "status_evidence": "To Half-Staff",
-        "authority_evidence": "Governor Lamont Directs",
-        "usable_as_state_order": true,
-        "dates_from": "order body",
-        "scope": "unknown",
-        "scope_evidence": "no scope stated in: Governor Lamont Directs Flags To Half-Staff Monday for National Pearl Harbor Remembrance D",
-        "date": null,
-        "coverage_reason": "window 2026-12-07..2026-12-07"
+        "why": "window 2026-12-07..2026-12-07"
       },
-      "source_url": "https://portal.ct.gov/governor/news/press-releases",
-      "checked_at": "2026-12-07T22:26:43+00:00",
-      "last_changed_at": "2026-12-07T00:01:15+00:00",
-      "content_changed": true,
-      "error": "order found and current, but it does not say whether it is statewide (no scope stated in: Governor Lamont Directs Flags To Half-Staff Monday for National Pearl Harbor Remembrance D)",
-      "listing_evidence": "10 headline-length links to this site",
       "items_parsed": 42,
       "flag_items": 1,
       "dated_items": 0,
@@ -369,8 +273,8 @@
         {
           "kind": "press listing",
           "url": "https://portal.ct.gov/governor/news/press-releases",
-          "status": "unknown",
-          "evidence": "Governor Lamont Directs Flags To Half-Staff Monday for National Pearl Harbor Remembrance Day"
+          "status": "full",
+          "evidence": null
         },
         {
           "kind": "status page",
@@ -379,26 +283,13 @@
           "evidence": "no explicit status declaration in page text"
         }
       ],
-      "confidence_basis": "no source answered",
-      "effective_status": "half",
-      "reason": "National Pearl Harbor Remembrance Day",
-      "reason_source": "federal",
-      "scope": "full-day",
-      "federal": {
-        "status": "half",
-        "scope": "full-day",
-        "reason": "National Pearl Harbor Remembrance Day",
-        "detail": "Honoring the individuals who died as a result of their service at Pearl Harbor on December 7, 1941.",
-        "authority": "statute",
-        "citation": "36 U.S.C. \u00a7 129(b)",
-        "source_url": null,
-        "start_date": "2026-12-07",
-        "end_date": "2026-12-07",
-        "observance": "pearl-harbor-remembrance-day:2026-12-07",
-        "_changed": false
-      },
-      "changed": false,
-      "authority": "governor"
+      "confidence_basis": "single-source",
+      "effective_status": "full",
+      "reason": null,
+      "reason_source": null,
+      "scope": null,
+      "changed": true,
+      "authority": null
     },
     "DC": {
       "state": "District of Columbia",
@@ -409,12 +300,12 @@
       "state_status": "unknown",
       "state_order": null,
       "source_url": "https://os.dc.gov/service/flag-status",
-      "checked_at": "2026-12-07T22:26:43+00:00",
+      "checked_at": "2026-12-08T07:49:13+00:00",
       "last_changed_at": "2026-12-07T00:01:15+00:00",
       "content_changed": false,
       "error": "its status page claims half-staff but it shows no dated order, and its press listing shows no order - neither is published",
       "source_last_modified": "2026-12-07",
-      "source_age_days": 0,
+      "source_age_days": 1,
       "declared": "half",
       "stale_half_claim": {
         "newest_order_date": null,
@@ -451,23 +342,10 @@
         }
       },
       "confidence_basis": "sources disagree",
-      "effective_status": "half",
-      "reason": "National Pearl Harbor Remembrance Day",
-      "reason_source": "federal",
-      "scope": "full-day",
-      "federal": {
-        "status": "half",
-        "scope": "full-day",
-        "reason": "National Pearl Harbor Remembrance Day",
-        "detail": "Honoring the individuals who died as a result of their service at Pearl Harbor on December 7, 1941.",
-        "authority": "statute",
-        "citation": "36 U.S.C. \u00a7 129(b)",
-        "source_url": null,
-        "start_date": "2026-12-07",
-        "end_date": "2026-12-07",
-        "observance": "pearl-harbor-remembrance-day:2026-12-07",
-        "_changed": false
-      },
+      "effective_status": "unknown",
+      "reason": null,
+      "reason_source": null,
+      "scope": null,
       "changed": false,
       "authority": null
     },
@@ -488,12 +366,12 @@
         "end_date": null
       },
       "source_url": "https://news.delaware.gov/flag-status/",
-      "checked_at": "2026-12-07T22:26:43+00:00",
-      "last_changed_at": "2026-12-07T00:01:15+00:00",
+      "checked_at": "2026-12-08T07:49:13+00:00",
+      "last_changed_at": "2026-12-08T07:49:13+00:00",
       "content_changed": false,
       "error": null,
       "source_last_modified": "2026-10-12",
-      "source_age_days": 56,
+      "source_age_days": 57,
       "declared": "full",
       "sources": [
         {
@@ -510,24 +388,11 @@
         }
       ],
       "confidence_basis": "single-source",
-      "effective_status": "half",
-      "reason": "National Pearl Harbor Remembrance Day",
-      "reason_source": "federal",
-      "scope": "full-day",
-      "federal": {
-        "status": "half",
-        "scope": "full-day",
-        "reason": "National Pearl Harbor Remembrance Day",
-        "detail": "Honoring the individuals who died as a result of their service at Pearl Harbor on December 7, 1941.",
-        "authority": "statute",
-        "citation": "36 U.S.C. \u00a7 129(b)",
-        "source_url": null,
-        "start_date": "2026-12-07",
-        "end_date": "2026-12-07",
-        "observance": "pearl-harbor-remembrance-day:2026-12-07",
-        "_changed": false
-      },
-      "changed": false,
+      "effective_status": "full",
+      "reason": null,
+      "reason_source": null,
+      "scope": null,
+      "changed": true,
       "authority": "governor"
     },
     "FL": {
@@ -536,58 +401,41 @@
       "coverage": "covered",
       "ingest_mode": "diff",
       "confidence": "high",
-      "state_status": "half",
-      "state_order": {
-        "title": null,
-        "url": "https://www.flgov.com/eog/info/flag-information",
-        "status": "half",
-        "authority": "governor",
-        "evidence": "declaration: 'Flag Status: Half Staff'",
-        "start_date": null,
-        "end_date": null
-      },
+      "state_status": "full",
+      "state_order": null,
       "source_url": "https://www.flgov.com/eog/info/flag-information",
-      "checked_at": "2026-12-07T22:26:43+00:00",
-      "last_changed_at": "2026-12-07T00:01:15+00:00",
-      "content_changed": false,
+      "checked_at": "2026-12-08T07:49:13+00:00",
+      "last_changed_at": "2026-12-08T07:49:13+00:00",
+      "content_changed": true,
       "error": null,
       "source_last_modified": "2026-12-07",
-      "source_age_days": 0,
+      "source_age_days": 1,
       "declared": "half",
+      "last_expired_order": {
+        "why": "listed order ended 2026-12-07",
+        "url": "https://www.flgov.com/eog/info/flag-information"
+      },
       "sources": [
         {
           "kind": "status page",
           "url": "https://www.flgov.com/eog/info/flag-information",
-          "status": "half",
-          "evidence": "declaration: 'Flag Status: Half Staff'"
+          "status": "unknown",
+          "evidence": "page still declares half-staff, but the order it lists ended 2026-12-07"
         },
         {
           "kind": "press listing",
           "url": "https://www.flgov.com/eog/news",
-          "status": "half",
-          "evidence": "Flags at Half-Staff in Honor of Pearl Harbor Remembrance Day"
+          "status": "full",
+          "evidence": null
         }
       ],
-      "confidence_basis": "corroborated by 2 independent sources",
-      "effective_status": "half",
-      "reason": "National Pearl Harbor Remembrance Day",
-      "reason_source": "federal",
-      "scope": "full-day",
-      "federal": {
-        "status": "half",
-        "scope": "full-day",
-        "reason": "National Pearl Harbor Remembrance Day",
-        "detail": "Honoring the individuals who died as a result of their service at Pearl Harbor on December 7, 1941.",
-        "authority": "statute",
-        "citation": "36 U.S.C. \u00a7 129(b)",
-        "source_url": null,
-        "start_date": "2026-12-07",
-        "end_date": "2026-12-07",
-        "observance": "pearl-harbor-remembrance-day:2026-12-07",
-        "_changed": false
-      },
-      "changed": false,
-      "authority": "governor"
+      "confidence_basis": "single-source (press listing; primary: unknown)",
+      "effective_status": "full",
+      "reason": null,
+      "reason_source": null,
+      "scope": null,
+      "changed": true,
+      "authority": null
     },
     "GA": {
       "state": "Georgia",
@@ -598,8 +446,8 @@
       "state_status": "full",
       "state_order": null,
       "source_url": "https://gov.ga.gov/rss.xml",
-      "checked_at": "2026-12-07T22:26:43+00:00",
-      "last_changed_at": "2026-12-07T00:01:16+00:00",
+      "checked_at": "2026-12-08T07:49:13+00:00",
+      "last_changed_at": "2026-12-08T07:49:13+00:00",
       "content_changed": false,
       "error": null,
       "last_expired_order": null,
@@ -607,7 +455,7 @@
       "flag_items": 0,
       "dated_items": 10,
       "source_last_modified": "2026-12-03",
-      "source_age_days": 4,
+      "source_age_days": 5,
       "sources": [
         {
           "kind": "press feed",
@@ -617,24 +465,11 @@
         }
       ],
       "confidence_basis": "single-source",
-      "effective_status": "half",
-      "reason": "National Pearl Harbor Remembrance Day",
-      "reason_source": "federal",
-      "scope": "full-day",
-      "federal": {
-        "status": "half",
-        "scope": "full-day",
-        "reason": "National Pearl Harbor Remembrance Day",
-        "detail": "Honoring the individuals who died as a result of their service at Pearl Harbor on December 7, 1941.",
-        "authority": "statute",
-        "citation": "36 U.S.C. \u00a7 129(b)",
-        "source_url": null,
-        "start_date": "2026-12-07",
-        "end_date": "2026-12-07",
-        "observance": "pearl-harbor-remembrance-day:2026-12-07",
-        "_changed": false
-      },
-      "changed": false,
+      "effective_status": "full",
+      "reason": null,
+      "reason_source": null,
+      "scope": null,
+      "changed": true,
       "authority": null
     },
     "HI": {
@@ -643,40 +478,29 @@
       "coverage": "covered",
       "ingest_mode": "feed",
       "confidence": "high",
-      "state_status": "half",
-      "state_order": {
-        "title": "Office of the Governor \u2013 Flag Order \u2013 Gov. Green Lowers Flags in Remembrance of the Pearl Harbor Attack",
-        "url": "https://governor.hawaii.gov/newsroom/office-of-the-governor-flag-order-gov-green-lowers-flags-in-remembrance-of-the-pearl-harbor-attack-3/",
-        "status": "half",
-        "authority": "governor",
-        "start_date": "2026-12-07",
-        "end_date": "2026-12-07",
-        "until_noon": false,
-        "status_evidence": "Lowers Flags",
-        "authority_evidence": "Gov. Green Lowers",
-        "usable_as_state_order": true,
-        "dates_from": "order body",
-        "scope": "statewide",
-        "scope_evidence": "all state offices",
-        "date": "2026-12-07",
-        "coverage_reason": "window 2026-12-07..2026-12-07"
-      },
+      "state_status": "full",
+      "state_order": null,
       "source_url": "https://governor.hawaii.gov/category/newsroom/feed/",
-      "checked_at": "2026-12-07T22:26:43+00:00",
-      "last_changed_at": "2026-12-07T00:01:16+00:00",
+      "checked_at": "2026-12-08T07:49:13+00:00",
+      "last_changed_at": "2026-12-08T07:49:13+00:00",
       "content_changed": false,
       "error": null,
+      "last_expired_order": {
+        "title": "Office of the Governor \u2013 Flag Order \u2013 Gov. Green Lowers Flags in Remembrance of the Pearl Harbor Attack",
+        "url": "https://governor.hawaii.gov/newsroom/office-of-the-governor-flag-order-gov-green-lowers-flags-in-remembrance-of-the-pearl-harbor-attack-3/",
+        "why": "window 2026-12-07..2026-12-07"
+      },
       "items_parsed": 10,
       "flag_items": 1,
       "dated_items": 10,
       "source_last_modified": "2026-12-07",
-      "source_age_days": 0,
+      "source_age_days": 1,
       "sources": [
         {
           "kind": "press feed",
           "url": "https://governor.hawaii.gov/category/newsroom/feed/",
-          "status": "half",
-          "evidence": "Office of the Governor \u2013 Flag Order \u2013 Gov. Green Lowers Flags in Remembrance of the Pearl Harbor Attack"
+          "status": "full",
+          "evidence": null
         },
         {
           "kind": "status page",
@@ -686,25 +510,12 @@
         }
       ],
       "confidence_basis": "single-source",
-      "effective_status": "half",
-      "reason": "National Pearl Harbor Remembrance Day",
-      "reason_source": "federal",
-      "scope": "full-day",
-      "federal": {
-        "status": "half",
-        "scope": "full-day",
-        "reason": "National Pearl Harbor Remembrance Day",
-        "detail": "Honoring the individuals who died as a result of their service at Pearl Harbor on December 7, 1941.",
-        "authority": "statute",
-        "citation": "36 U.S.C. \u00a7 129(b)",
-        "source_url": null,
-        "start_date": "2026-12-07",
-        "end_date": "2026-12-07",
-        "observance": "pearl-harbor-remembrance-day:2026-12-07",
-        "_changed": false
-      },
-      "changed": false,
-      "authority": "governor"
+      "effective_status": "full",
+      "reason": null,
+      "reason_source": null,
+      "scope": null,
+      "changed": true,
+      "authority": null
     },
     "IA": {
       "state": "Iowa",
@@ -712,66 +523,55 @@
       "coverage": "covered",
       "ingest_mode": "feed",
       "confidence": "high",
-      "state_status": "unknown",
-      "state_order": null,
+      "state_status": "half",
+      "state_order": {
+        "title": "Gov. Reynolds orders flags at half-staff Tuesday in honor and remembrance of Steve Olson",
+        "url": "https://governor.iowa.gov/press-release/2026-12-07/gov-reynolds-orders-flags-half-staff-tuesday-honor-and-remembrance-steve-olson",
+        "status": "half",
+        "authority": "governor",
+        "start_date": "2026-12-08",
+        "end_date": "2026-12-08",
+        "until_noon": false,
+        "status_evidence": "at half-staff",
+        "authority_evidence": "Gov. Reynolds orders",
+        "usable_as_state_order": true,
+        "dates_from": "order body",
+        "scope": "statewide",
+        "scope_evidence": "flags in Iowa",
+        "date": "2026-12-07",
+        "coverage_reason": "window 2026-12-08..2026-12-08"
+      },
       "source_url": "https://governor.iowa.gov/news/all/all/all/rss.xml",
-      "checked_at": "2026-12-07T22:26:43+00:00",
+      "checked_at": "2026-12-08T07:49:13+00:00",
       "last_changed_at": "2026-12-07T00:01:16+00:00",
-      "content_changed": true,
-      "error": "its press feed says half and its email bulletin says full - two independent readings disagree, so neither is published",
+      "content_changed": false,
+      "error": null,
       "items_parsed": 10,
       "flag_items": 2,
       "dated_items": 10,
       "source_last_modified": "2026-12-07",
-      "source_age_days": 0,
+      "source_age_days": 1,
       "sources": [
         {
           "kind": "press feed",
           "url": "https://governor.iowa.gov/news/all/all/all/rss.xml",
           "status": "half",
-          "evidence": "Gov. Reynolds orders flags at half-staff in honor of National Pearl Harbor Remembrance Day"
+          "evidence": "Gov. Reynolds orders flags at half-staff Tuesday in honor and remembrance of Steve Olson"
         },
         {
           "kind": "email bulletin",
           "url": "https://public.govdelivery.com/accounts/IACIO/subscriber/new?category_id=IACIO_C88",
-          "status": "full",
-          "evidence": null
+          "status": "half",
+          "evidence": "FLAGS: Gov. Reynolds orders flags at half-staff Tuesday in honor and remembrance of Steve Olson"
         }
       ],
-      "source_conflict": {
-        "ours": "half",
-        "other": "full",
-        "a": {
-          "kind": "press feed",
-          "url": "https://governor.iowa.gov/news/all/all/all/rss.xml",
-          "status": "half"
-        },
-        "b": {
-          "kind": "email bulletin",
-          "url": "https://public.govdelivery.com/accounts/IACIO/subscriber/new?category_id=IACIO_C88",
-          "status": "full"
-        }
-      },
-      "confidence_basis": "sources disagree",
+      "confidence_basis": "corroborated by 1 email sender and the web page",
       "effective_status": "half",
-      "reason": "National Pearl Harbor Remembrance Day",
-      "reason_source": "federal",
+      "reason": "Gov. Reynolds orders flags at half-staff Tuesday in honor and remembrance of Steve Olson",
+      "reason_source": "state",
       "scope": "full-day",
-      "federal": {
-        "status": "half",
-        "scope": "full-day",
-        "reason": "National Pearl Harbor Remembrance Day",
-        "detail": "Honoring the individuals who died as a result of their service at Pearl Harbor on December 7, 1941.",
-        "authority": "statute",
-        "citation": "36 U.S.C. \u00a7 129(b)",
-        "source_url": null,
-        "start_date": "2026-12-07",
-        "end_date": "2026-12-07",
-        "observance": "pearl-harbor-remembrance-day:2026-12-07",
-        "_changed": false
-      },
       "changed": false,
-      "authority": null
+      "authority": "governor"
     },
     "ID": {
       "state": "Idaho",
@@ -779,22 +579,26 @@
       "coverage": "covered",
       "ingest_mode": "diff",
       "confidence": "high",
-      "state_status": "unknown",
+      "state_status": "full",
       "state_order": null,
       "source_url": "https://gov.idaho.gov/flag-status/",
-      "checked_at": "2026-12-07T22:26:43+00:00",
-      "last_changed_at": "2026-12-07T00:01:16+00:00",
+      "checked_at": "2026-12-08T07:49:13+00:00",
+      "last_changed_at": "2026-12-08T07:49:13+00:00",
       "content_changed": false,
-      "error": "its status page says half and its press listing says full - two independent readings disagree, so neither is published",
+      "error": null,
       "source_last_modified": "2026-12-06",
-      "source_age_days": 1,
+      "source_age_days": 2,
       "declared": "half",
+      "last_expired_order": {
+        "why": "listed order ended 2026-12-07",
+        "url": "https://gov.idaho.gov/flag-status/"
+      },
       "sources": [
         {
           "kind": "status page",
           "url": "https://gov.idaho.gov/flag-status/",
-          "status": "half",
-          "evidence": "declaration: 'Flag Status Flag at half staff'"
+          "status": "unknown",
+          "evidence": "page still declares half-staff, but the order it lists ended 2026-12-07"
         },
         {
           "kind": "press listing",
@@ -803,39 +607,12 @@
           "evidence": null
         }
       ],
-      "source_conflict": {
-        "ours": "half",
-        "other": "full",
-        "a": {
-          "kind": "status page",
-          "url": "https://gov.idaho.gov/flag-status/",
-          "status": "half"
-        },
-        "b": {
-          "kind": "press listing",
-          "url": "https://gov.idaho.gov/pressrelease/",
-          "status": "full"
-        }
-      },
-      "confidence_basis": "sources disagree",
-      "effective_status": "half",
-      "reason": "National Pearl Harbor Remembrance Day",
-      "reason_source": "federal",
-      "scope": "full-day",
-      "federal": {
-        "status": "half",
-        "scope": "full-day",
-        "reason": "National Pearl Harbor Remembrance Day",
-        "detail": "Honoring the individuals who died as a result of their service at Pearl Harbor on December 7, 1941.",
-        "authority": "statute",
-        "citation": "36 U.S.C. \u00a7 129(b)",
-        "source_url": null,
-        "start_date": "2026-12-07",
-        "end_date": "2026-12-07",
-        "observance": "pearl-harbor-remembrance-day:2026-12-07",
-        "_changed": false
-      },
-      "changed": false,
+      "confidence_basis": "single-source (press listing; primary: unknown)",
+      "effective_status": "full",
+      "reason": null,
+      "reason_source": null,
+      "scope": null,
+      "changed": true,
       "authority": null
     },
     "IL": {
@@ -847,7 +624,7 @@
       "state_status": "unknown",
       "state_order": null,
       "source_url": "https://www.illinois.gov/about/communications-opt-in.html",
-      "checked_at": "2026-12-07T22:26:43+00:00",
+      "checked_at": "2026-12-08T07:49:14+00:00",
       "last_changed_at": null,
       "content_changed": false,
       "error": "subscription pending - no flag bulletin received from this channel yet",
@@ -867,23 +644,10 @@
         }
       ],
       "confidence_basis": "no source answered",
-      "effective_status": "half",
-      "reason": "National Pearl Harbor Remembrance Day",
-      "reason_source": "federal",
-      "scope": "full-day",
-      "federal": {
-        "status": "half",
-        "scope": "full-day",
-        "reason": "National Pearl Harbor Remembrance Day",
-        "detail": "Honoring the individuals who died as a result of their service at Pearl Harbor on December 7, 1941.",
-        "authority": "statute",
-        "citation": "36 U.S.C. \u00a7 129(b)",
-        "source_url": null,
-        "start_date": "2026-12-07",
-        "end_date": "2026-12-07",
-        "observance": "pearl-harbor-remembrance-day:2026-12-07",
-        "_changed": false
-      },
+      "effective_status": "unknown",
+      "reason": null,
+      "reason_source": null,
+      "scope": null,
       "changed": false,
       "authority": null
     },
@@ -896,13 +660,13 @@
       "state_status": "full",
       "state_order": null,
       "source_url": "https://events.in.gov/group/gov",
-      "checked_at": "2026-12-07T22:26:43+00:00",
-      "last_changed_at": "2026-12-07T00:01:16+00:00",
+      "checked_at": "2026-12-08T07:49:14+00:00",
+      "last_changed_at": "2026-12-08T07:49:14+00:00",
       "content_changed": true,
       "error": null,
-      "listing_evidence": "11 headline-length links to this site",
+      "listing_evidence": "8 headline-length links to this site",
       "last_expired_order": null,
-      "items_parsed": 61,
+      "items_parsed": 58,
       "flag_items": 0,
       "dated_items": 0,
       "sources": [
@@ -914,24 +678,11 @@
         }
       ],
       "confidence_basis": "single-source",
-      "effective_status": "half",
-      "reason": "National Pearl Harbor Remembrance Day",
-      "reason_source": "federal",
-      "scope": "full-day",
-      "federal": {
-        "status": "half",
-        "scope": "full-day",
-        "reason": "National Pearl Harbor Remembrance Day",
-        "detail": "Honoring the individuals who died as a result of their service at Pearl Harbor on December 7, 1941.",
-        "authority": "statute",
-        "citation": "36 U.S.C. \u00a7 129(b)",
-        "source_url": null,
-        "start_date": "2026-12-07",
-        "end_date": "2026-12-07",
-        "observance": "pearl-harbor-remembrance-day:2026-12-07",
-        "_changed": false
-      },
-      "changed": false,
+      "effective_status": "full",
+      "reason": null,
+      "reason_source": null,
+      "scope": null,
+      "changed": true,
       "authority": null
     },
     "KS": {
@@ -940,22 +691,11 @@
       "coverage": "covered",
       "ingest_mode": "email",
       "confidence": "high",
-      "state_status": "half",
-      "state_order": {
-        "title": "FLAG HONORS: Governor Kelly Directs Flags be Flown at Half-Staff in Honor of Pearl Harbor Remembrance Day",
-        "url": "https://public.govdelivery.com/accounts/KSOG/subscriber/new",
-        "status": "half",
-        "authority": "governor",
-        "start_date": "2026-12-04",
-        "end_date": "2026-12-07",
-        "until_noon": false,
-        "coverage_reason": "window 2026-12-04..2026-12-07",
-        "via": "official notification email",
-        "email_senders": 1
-      },
+      "state_status": "full",
+      "state_order": null,
       "source_url": "https://public.govdelivery.com/accounts/KSOG/subscriber/new",
-      "checked_at": "2026-12-07T22:26:43+00:00",
-      "last_changed_at": "2026-12-04T22:30:53+00:00",
+      "checked_at": "2026-12-08T07:49:14+00:00",
+      "last_changed_at": "2026-12-08T07:49:14+00:00",
       "content_changed": false,
       "error": null,
       "channel_last_heard": "2026-12-04",
@@ -963,8 +703,8 @@
         {
           "kind": "email bulletin",
           "url": "https://public.govdelivery.com/accounts/KSOG/subscriber/new",
-          "status": "half",
-          "evidence": "FLAG HONORS: Governor Kelly Directs Flags be Flown at Half-Staff in Honor of Pearl Harbor Remembrance Day"
+          "status": "full",
+          "evidence": null
         },
         {
           "kind": "status page",
@@ -974,25 +714,12 @@
         }
       ],
       "confidence_basis": "single-source",
-      "effective_status": "half",
-      "reason": "National Pearl Harbor Remembrance Day",
-      "reason_source": "federal",
-      "scope": "full-day",
-      "federal": {
-        "status": "half",
-        "scope": "full-day",
-        "reason": "National Pearl Harbor Remembrance Day",
-        "detail": "Honoring the individuals who died as a result of their service at Pearl Harbor on December 7, 1941.",
-        "authority": "statute",
-        "citation": "36 U.S.C. \u00a7 129(b)",
-        "source_url": null,
-        "start_date": "2026-12-07",
-        "end_date": "2026-12-07",
-        "observance": "pearl-harbor-remembrance-day:2026-12-07",
-        "_changed": false
-      },
-      "changed": false,
-      "authority": "governor"
+      "effective_status": "full",
+      "reason": null,
+      "reason_source": null,
+      "scope": null,
+      "changed": true,
+      "authority": null
     },
     "KY": {
       "state": "Kentucky",
@@ -1000,22 +727,11 @@
       "coverage": "covered",
       "ingest_mode": "email",
       "confidence": "medium",
-      "state_status": "half",
-      "state_order": {
-        "title": "Gov. Beshear Orders Flags to Half-Staff for National Pearl Harbor Remembrance Day",
-        "url": "https://public.govdelivery.com/accounts/KYGOV/subscriber/new",
-        "status": "half",
-        "authority": "governor",
-        "start_date": "2026-12-07",
-        "end_date": "2026-12-07",
-        "until_noon": false,
-        "coverage_reason": "window 2026-12-07..2026-12-07",
-        "via": "official notification email",
-        "email_senders": 1
-      },
+      "state_status": "full",
+      "state_order": null,
       "source_url": "https://public.govdelivery.com/accounts/KYGOV/subscriber/new",
-      "checked_at": "2026-12-07T22:26:43+00:00",
-      "last_changed_at": "2026-12-07T00:01:16+00:00",
+      "checked_at": "2026-12-08T07:49:14+00:00",
+      "last_changed_at": "2026-12-08T07:49:14+00:00",
       "content_changed": false,
       "error": null,
       "channel_last_heard": "2026-12-04",
@@ -1023,8 +739,8 @@
         {
           "kind": "email bulletin",
           "url": "https://public.govdelivery.com/accounts/KYGOV/subscriber/new",
-          "status": "half",
-          "evidence": "Gov. Beshear Orders Flags to Half-Staff for National Pearl Harbor Remembrance Day"
+          "status": "full",
+          "evidence": null
         },
         {
           "kind": "status page",
@@ -1034,25 +750,12 @@
         }
       ],
       "confidence_basis": "single-source",
-      "effective_status": "half",
-      "reason": "National Pearl Harbor Remembrance Day",
-      "reason_source": "federal",
-      "scope": "full-day",
-      "federal": {
-        "status": "half",
-        "scope": "full-day",
-        "reason": "National Pearl Harbor Remembrance Day",
-        "detail": "Honoring the individuals who died as a result of their service at Pearl Harbor on December 7, 1941.",
-        "authority": "statute",
-        "citation": "36 U.S.C. \u00a7 129(b)",
-        "source_url": null,
-        "start_date": "2026-12-07",
-        "end_date": "2026-12-07",
-        "observance": "pearl-harbor-remembrance-day:2026-12-07",
-        "_changed": false
-      },
-      "changed": false,
-      "authority": "governor"
+      "effective_status": "full",
+      "reason": null,
+      "reason_source": null,
+      "scope": null,
+      "changed": true,
+      "authority": null
     },
     "LA": {
       "state": "Louisiana",
@@ -1071,8 +774,8 @@
         "end_date": null
       },
       "source_url": "https://gov.louisiana.gov/page/flag-status",
-      "checked_at": "2026-12-07T22:26:43+00:00",
-      "last_changed_at": "2026-12-07T00:01:16+00:00",
+      "checked_at": "2026-12-08T07:49:14+00:00",
+      "last_changed_at": "2026-12-08T07:49:14+00:00",
       "content_changed": false,
       "error": null,
       "source_age_days": null,
@@ -1093,24 +796,11 @@
         }
       ],
       "confidence_basis": "single-source",
-      "effective_status": "half",
-      "reason": "National Pearl Harbor Remembrance Day",
-      "reason_source": "federal",
-      "scope": "full-day",
-      "federal": {
-        "status": "half",
-        "scope": "full-day",
-        "reason": "National Pearl Harbor Remembrance Day",
-        "detail": "Honoring the individuals who died as a result of their service at Pearl Harbor on December 7, 1941.",
-        "authority": "statute",
-        "citation": "36 U.S.C. \u00a7 129(b)",
-        "source_url": null,
-        "start_date": "2026-12-07",
-        "end_date": "2026-12-07",
-        "observance": "pearl-harbor-remembrance-day:2026-12-07",
-        "_changed": false
-      },
-      "changed": false,
+      "effective_status": "full",
+      "reason": null,
+      "reason_source": null,
+      "scope": null,
+      "changed": true,
       "authority": "governor"
     },
     "MA": {
@@ -1122,7 +812,7 @@
       "state_status": "unknown",
       "state_order": null,
       "source_url": "https://www.mass.gov/info-details/flag-status",
-      "checked_at": "2026-12-07T22:26:43+00:00",
+      "checked_at": "2026-12-08T07:49:14+00:00",
       "last_changed_at": null,
       "content_changed": false,
       "error": "subscription pending - no flag bulletin received from this channel yet",
@@ -1142,23 +832,10 @@
         }
       ],
       "confidence_basis": "no source answered",
-      "effective_status": "half",
-      "reason": "National Pearl Harbor Remembrance Day",
-      "reason_source": "federal",
-      "scope": "full-day",
-      "federal": {
-        "status": "half",
-        "scope": "full-day",
-        "reason": "National Pearl Harbor Remembrance Day",
-        "detail": "Honoring the individuals who died as a result of their service at Pearl Harbor on December 7, 1941.",
-        "authority": "statute",
-        "citation": "36 U.S.C. \u00a7 129(b)",
-        "source_url": null,
-        "start_date": "2026-12-07",
-        "end_date": "2026-12-07",
-        "observance": "pearl-harbor-remembrance-day:2026-12-07",
-        "_changed": false
-      },
+      "effective_status": "unknown",
+      "reason": null,
+      "reason_source": null,
+      "scope": null,
       "changed": false,
       "authority": null
     },
@@ -1171,9 +848,9 @@
       "state_status": "full",
       "state_order": null,
       "source_url": "https://governor.maryland.gov/news/press-releases",
-      "checked_at": "2026-12-07T22:26:43+00:00",
-      "last_changed_at": "2026-12-07T00:01:16+00:00",
-      "content_changed": true,
+      "checked_at": "2026-12-08T07:49:14+00:00",
+      "last_changed_at": "2026-12-08T07:49:14+00:00",
+      "content_changed": false,
       "error": null,
       "listing_evidence": "9 headline-length links to this site",
       "last_expired_order": null,
@@ -1189,24 +866,11 @@
         }
       ],
       "confidence_basis": "single-source",
-      "effective_status": "half",
-      "reason": "National Pearl Harbor Remembrance Day",
-      "reason_source": "federal",
-      "scope": "full-day",
-      "federal": {
-        "status": "half",
-        "scope": "full-day",
-        "reason": "National Pearl Harbor Remembrance Day",
-        "detail": "Honoring the individuals who died as a result of their service at Pearl Harbor on December 7, 1941.",
-        "authority": "statute",
-        "citation": "36 U.S.C. \u00a7 129(b)",
-        "source_url": null,
-        "start_date": "2026-12-07",
-        "end_date": "2026-12-07",
-        "observance": "pearl-harbor-remembrance-day:2026-12-07",
-        "_changed": false
-      },
-      "changed": false,
+      "effective_status": "full",
+      "reason": null,
+      "reason_source": null,
+      "scope": null,
+      "changed": true,
       "authority": null
     },
     "ME": {
@@ -1218,14 +882,14 @@
       "state_status": "full",
       "state_order": null,
       "source_url": "https://www.maine.gov/governor/mills/newsroom",
-      "checked_at": "2026-12-07T22:26:43+00:00",
-      "last_changed_at": "2026-12-07T00:01:16+00:00",
-      "content_changed": false,
+      "checked_at": "2026-12-08T07:49:14+00:00",
+      "last_changed_at": "2026-12-08T07:49:14+00:00",
+      "content_changed": true,
       "error": null,
       "listing_evidence": "23 headline-length links to this site",
       "last_expired_order": {
         "title": "Governor Mills Directs Flags Lowered on Sunday in Honor of Three Year Anniversary of Lewiston Tragedy",
-        "url": "https://www.maine.gov/governor/mills/news/governor-mills-directs-flags-lowered-sunday-honor-three-year-anniversary-lewiston-tragedy-2026",
+        "url": "https://www.maine.gov/governor/mills/index.php/news/governor-mills-directs-flags-lowered-sunday-honor-three-year-anniversary-lewiston-tragedy-2026",
         "why": "window 2026-10-25..2026-10-25"
       },
       "items_parsed": 51,
@@ -1246,24 +910,11 @@
         }
       ],
       "confidence_basis": "corroborated by 2 independent sources",
-      "effective_status": "half",
-      "reason": "National Pearl Harbor Remembrance Day",
-      "reason_source": "federal",
-      "scope": "full-day",
-      "federal": {
-        "status": "half",
-        "scope": "full-day",
-        "reason": "National Pearl Harbor Remembrance Day",
-        "detail": "Honoring the individuals who died as a result of their service at Pearl Harbor on December 7, 1941.",
-        "authority": "statute",
-        "citation": "36 U.S.C. \u00a7 129(b)",
-        "source_url": null,
-        "start_date": "2026-12-07",
-        "end_date": "2026-12-07",
-        "observance": "pearl-harbor-remembrance-day:2026-12-07",
-        "_changed": false
-      },
-      "changed": false,
+      "effective_status": "full",
+      "reason": null,
+      "reason_source": null,
+      "scope": null,
+      "changed": true,
       "authority": null
     },
     "MI": {
@@ -1275,8 +926,8 @@
       "state_status": "full",
       "state_order": null,
       "source_url": "https://public.govdelivery.com/accounts/MIEOG/subscriber/new",
-      "checked_at": "2026-12-07T22:26:43+00:00",
-      "last_changed_at": "2026-12-07T00:01:16+00:00",
+      "checked_at": "2026-12-08T07:49:14+00:00",
+      "last_changed_at": "2026-12-08T07:49:14+00:00",
       "content_changed": false,
       "error": null,
       "channel_last_heard": "2026-12-07",
@@ -1295,24 +946,11 @@
         }
       ],
       "confidence_basis": "single-source",
-      "effective_status": "half",
-      "reason": "National Pearl Harbor Remembrance Day",
-      "reason_source": "federal",
-      "scope": "full-day",
-      "federal": {
-        "status": "half",
-        "scope": "full-day",
-        "reason": "National Pearl Harbor Remembrance Day",
-        "detail": "Honoring the individuals who died as a result of their service at Pearl Harbor on December 7, 1941.",
-        "authority": "statute",
-        "citation": "36 U.S.C. \u00a7 129(b)",
-        "source_url": null,
-        "start_date": "2026-12-07",
-        "end_date": "2026-12-07",
-        "observance": "pearl-harbor-remembrance-day:2026-12-07",
-        "_changed": false
-      },
-      "changed": false,
+      "effective_status": "full",
+      "reason": null,
+      "reason_source": null,
+      "scope": null,
+      "changed": true,
       "authority": null
     },
     "MN": {
@@ -1321,7 +959,7 @@
       "coverage": "covered",
       "ingest_mode": "feed",
       "confidence": "high",
-      "state_status": "half",
+      "state_status": "unknown",
       "state_order": {
         "title": "Governor Walz Orders Flags Flown at Half-Staff to Honor Elko New Market Police Chief Craig Bell",
         "url": "https://mn.gov/governor/newsroom/flag-status/index.jsp?id=1055-776623",
@@ -1336,23 +974,23 @@
         "scope": "statewide",
         "scope_evidence": "at all state buildings",
         "date": "2026-12-04",
-        "coverage_reason": "order dated 2026-12-04 (3d ago), no stated end - treated as live"
+        "coverage_reason": "order dated 2026-12-04 stated no end date; undated orders are not trusted beyond 3 days"
       },
       "source_url": "https://mn.gov/governor/rest/rss/Flags%20Half%20Staff?id=1055-63312&detailPage=/governor/newsroom/flag-status/index.jsp",
-      "checked_at": "2026-12-07T22:26:43+00:00",
+      "checked_at": "2026-12-08T07:49:14+00:00",
       "last_changed_at": "2026-12-04T21:45:41+00:00",
       "content_changed": false,
-      "error": null,
+      "error": "order dated 2026-12-04 stated no end date; undated orders are not trusted beyond 3 days",
       "items_parsed": 10,
       "flag_items": 10,
       "dated_items": 10,
       "source_last_modified": "2026-12-04",
-      "source_age_days": 3,
+      "source_age_days": 4,
       "sources": [
         {
           "kind": "press feed",
           "url": "https://mn.gov/governor/rest/rss/Flags%20Half%20Staff?id=1055-63312&detailPage=/governor/newsroom/flag-status/index.jsp",
-          "status": "half",
+          "status": "unknown",
           "evidence": "Governor Walz Orders Flags Flown at Half-Staff to Honor Elko New Market Police Chief Craig Bell"
         },
         {
@@ -1362,24 +1000,11 @@
           "evidence": "no explicit status declaration in page text"
         }
       ],
-      "confidence_basis": "single-source",
-      "effective_status": "half",
-      "reason": "National Pearl Harbor Remembrance Day",
-      "reason_source": "federal",
-      "scope": "full-day",
-      "federal": {
-        "status": "half",
-        "scope": "full-day",
-        "reason": "National Pearl Harbor Remembrance Day",
-        "detail": "Honoring the individuals who died as a result of their service at Pearl Harbor on December 7, 1941.",
-        "authority": "statute",
-        "citation": "36 U.S.C. \u00a7 129(b)",
-        "source_url": null,
-        "start_date": "2026-12-07",
-        "end_date": "2026-12-07",
-        "observance": "pearl-harbor-remembrance-day:2026-12-07",
-        "_changed": false
-      },
+      "confidence_basis": "no source answered",
+      "effective_status": "unknown",
+      "reason": null,
+      "reason_source": null,
+      "scope": null,
       "changed": false,
       "authority": "governor"
     },
@@ -1389,29 +1014,18 @@
       "coverage": "covered",
       "ingest_mode": "archive",
       "confidence": "high",
-      "state_status": "half",
-      "state_order": {
-        "title": "Governor Kehoe orders flags to fly at half-staff on Dec. 7 for Pearl Harbor Remembrance Day",
-        "url": "https://public.govdelivery.com/accounts/MOOA/subscriber/new",
-        "status": "half",
-        "authority": "governor",
-        "start_date": "2026-12-07",
-        "end_date": "2026-12-07",
-        "until_noon": false,
-        "coverage_reason": "window 2026-12-07..2026-12-07",
-        "via": "official notification email",
-        "email_senders": 1
-      },
+      "state_status": "unknown",
+      "state_order": null,
       "source_url": "https://oa.mo.gov/facilities/facilities-operations/flag-display/flag-notifications",
-      "checked_at": "2026-12-07T22:26:43+00:00",
+      "checked_at": "2026-12-08T07:49:14+00:00",
       "last_changed_at": "2026-12-07T00:01:17+00:00",
       "content_changed": false,
-      "error": null,
+      "error": "its press listing claims half-staff but the order could not be confirmed (order found and current, but it does not say whether it is statewide (no scope s), and its email bulletin shows no order - neither is published",
       "items_parsed": 17,
       "flag_items": 17,
       "dated_items": 16,
       "source_last_modified": "2026-12-07",
-      "source_age_days": 0,
+      "source_age_days": 1,
       "sources": [
         {
           "kind": "press listing",
@@ -1422,30 +1036,33 @@
         {
           "kind": "email bulletin",
           "url": "https://public.govdelivery.com/accounts/MOOA/subscriber/new",
-          "status": "half",
-          "evidence": "Governor Kehoe orders flags to fly at half-staff on Dec. 7 for Pearl Harbor Remembrance Day"
+          "status": "full",
+          "evidence": null
         }
       ],
-      "confidence_basis": "single-source (email bulletin; primary: unknown)",
-      "effective_status": "half",
-      "reason": "National Pearl Harbor Remembrance Day",
-      "reason_source": "federal",
-      "scope": "full-day",
-      "federal": {
-        "status": "half",
-        "scope": "full-day",
-        "reason": "National Pearl Harbor Remembrance Day",
-        "detail": "Honoring the individuals who died as a result of their service at Pearl Harbor on December 7, 1941.",
-        "authority": "statute",
-        "citation": "36 U.S.C. \u00a7 129(b)",
-        "source_url": null,
-        "start_date": "2026-12-07",
-        "end_date": "2026-12-07",
-        "observance": "pearl-harbor-remembrance-day:2026-12-07",
-        "_changed": false
+      "source_conflict": {
+        "ours": "half",
+        "other": "full",
+        "unconfirmed": true,
+        "a": {
+          "kind": "press listing",
+          "url": "https://oa.mo.gov/facilities/facilities-operations/flag-display/flag-notifications",
+          "status": "half",
+          "unconfirmed": "the order could not be confirmed (order found and current, but it does not say whether it is statewide (no scope s)"
+        },
+        "b": {
+          "kind": "email bulletin",
+          "url": "https://public.govdelivery.com/accounts/MOOA/subscriber/new",
+          "status": "full"
+        }
       },
+      "confidence_basis": "sources disagree",
+      "effective_status": "unknown",
+      "reason": null,
+      "reason_source": null,
+      "scope": null,
       "changed": false,
-      "authority": "governor"
+      "authority": null
     },
     "MS": {
       "state": "Mississippi",
@@ -1464,12 +1081,12 @@
         "end_date": null
       },
       "source_url": "https://governorreeves.ms.gov/flag-status/",
-      "checked_at": "2026-12-07T22:26:44+00:00",
-      "last_changed_at": "2026-12-07T00:01:17+00:00",
-      "content_changed": false,
+      "checked_at": "2026-12-08T07:49:14+00:00",
+      "last_changed_at": "2026-12-08T07:49:14+00:00",
+      "content_changed": true,
       "error": null,
       "source_last_modified": "2026-09-18",
-      "source_age_days": 80,
+      "source_age_days": 81,
       "declared": "full",
       "sources": [
         {
@@ -1486,24 +1103,11 @@
         }
       ],
       "confidence_basis": "corroborated by 2 independent sources",
-      "effective_status": "half",
-      "reason": "National Pearl Harbor Remembrance Day",
-      "reason_source": "federal",
-      "scope": "full-day",
-      "federal": {
-        "status": "half",
-        "scope": "full-day",
-        "reason": "National Pearl Harbor Remembrance Day",
-        "detail": "Honoring the individuals who died as a result of their service at Pearl Harbor on December 7, 1941.",
-        "authority": "statute",
-        "citation": "36 U.S.C. \u00a7 129(b)",
-        "source_url": null,
-        "start_date": "2026-12-07",
-        "end_date": "2026-12-07",
-        "observance": "pearl-harbor-remembrance-day:2026-12-07",
-        "_changed": false
-      },
-      "changed": false,
+      "effective_status": "full",
+      "reason": null,
+      "reason_source": null,
+      "scope": null,
+      "changed": true,
       "authority": "governor"
     },
     "MT": {
@@ -1515,11 +1119,11 @@
       "state_status": "full",
       "state_order": null,
       "source_url": "https://news.mt.gov/Governors-Office",
-      "checked_at": "2026-12-07T22:26:32+00:00",
-      "last_changed_at": "2026-12-07T00:01:07+00:00",
-      "content_changed": true,
+      "checked_at": "2026-12-08T07:49:06+00:00",
+      "last_changed_at": "2026-12-08T07:49:06+00:00",
+      "content_changed": false,
       "error": null,
-      "rendered_at": "2026-12-07T22:26:32+00:00",
+      "rendered_at": "2026-12-08T07:49:06+00:00",
       "listing_evidence": "10 dated cards",
       "last_expired_order": null,
       "items_parsed": 14,
@@ -1536,28 +1140,15 @@
           "kind": "status page",
           "url": "https://governor.mt.gov/flag-status",
           "status": "unknown",
-          "evidence": "HTTP 403; unreadable since 2026-11-19 (18d, 1827 consecutive failures)"
+          "evidence": "HTTP 403; unreadable since 2026-11-19 (19d, 1828 consecutive failures)"
         }
       ],
       "confidence_basis": "single-source",
-      "effective_status": "half",
-      "reason": "National Pearl Harbor Remembrance Day",
-      "reason_source": "federal",
-      "scope": "full-day",
-      "federal": {
-        "status": "half",
-        "scope": "full-day",
-        "reason": "National Pearl Harbor Remembrance Day",
-        "detail": "Honoring the individuals who died as a result of their service at Pearl Harbor on December 7, 1941.",
-        "authority": "statute",
-        "citation": "36 U.S.C. \u00a7 129(b)",
-        "source_url": null,
-        "start_date": "2026-12-07",
-        "end_date": "2026-12-07",
-        "observance": "pearl-harbor-remembrance-day:2026-12-07",
-        "_changed": false
-      },
-      "changed": false,
+      "effective_status": "full",
+      "reason": null,
+      "reason_source": null,
+      "scope": null,
+      "changed": true,
       "authority": null
     },
     "NC": {
@@ -1569,16 +1160,16 @@
       "state_status": "full",
       "state_order": null,
       "source_url": "https://governor.nc.gov/news/feed",
-      "checked_at": "2026-12-07T22:26:44+00:00",
-      "last_changed_at": "2026-12-07T00:01:17+00:00",
-      "content_changed": true,
+      "checked_at": "2026-12-08T07:49:14+00:00",
+      "last_changed_at": "2026-12-08T07:49:14+00:00",
+      "content_changed": false,
       "error": null,
       "last_expired_order": null,
       "items_parsed": 10,
       "flag_items": 0,
       "dated_items": 10,
       "source_last_modified": "2026-12-07",
-      "source_age_days": 0,
+      "source_age_days": 1,
       "sources": [
         {
           "kind": "press feed",
@@ -1588,24 +1179,11 @@
         }
       ],
       "confidence_basis": "single-source",
-      "effective_status": "half",
-      "reason": "National Pearl Harbor Remembrance Day",
-      "reason_source": "federal",
-      "scope": "full-day",
-      "federal": {
-        "status": "half",
-        "scope": "full-day",
-        "reason": "National Pearl Harbor Remembrance Day",
-        "detail": "Honoring the individuals who died as a result of their service at Pearl Harbor on December 7, 1941.",
-        "authority": "statute",
-        "citation": "36 U.S.C. \u00a7 129(b)",
-        "source_url": null,
-        "start_date": "2026-12-07",
-        "end_date": "2026-12-07",
-        "observance": "pearl-harbor-remembrance-day:2026-12-07",
-        "_changed": false
-      },
-      "changed": false,
+      "effective_status": "full",
+      "reason": null,
+      "reason_source": null,
+      "scope": null,
+      "changed": true,
       "authority": null
     },
     "ND": {
@@ -1617,8 +1195,8 @@
       "state_status": "full",
       "state_order": null,
       "source_url": "https://www.governor.nd.gov/rss/news",
-      "checked_at": "2026-12-07T22:26:44+00:00",
-      "last_changed_at": "2026-12-07T00:01:17+00:00",
+      "checked_at": "2026-12-08T07:49:14+00:00",
+      "last_changed_at": "2026-12-08T07:49:14+00:00",
       "content_changed": false,
       "error": null,
       "last_expired_order": null,
@@ -1626,7 +1204,7 @@
       "flag_items": 0,
       "dated_items": 10,
       "source_last_modified": "2026-12-03",
-      "source_age_days": 4,
+      "source_age_days": 5,
       "sources": [
         {
           "kind": "press feed",
@@ -1636,24 +1214,11 @@
         }
       ],
       "confidence_basis": "single-source",
-      "effective_status": "half",
-      "reason": "National Pearl Harbor Remembrance Day",
-      "reason_source": "federal",
-      "scope": "full-day",
-      "federal": {
-        "status": "half",
-        "scope": "full-day",
-        "reason": "National Pearl Harbor Remembrance Day",
-        "detail": "Honoring the individuals who died as a result of their service at Pearl Harbor on December 7, 1941.",
-        "authority": "statute",
-        "citation": "36 U.S.C. \u00a7 129(b)",
-        "source_url": null,
-        "start_date": "2026-12-07",
-        "end_date": "2026-12-07",
-        "observance": "pearl-harbor-remembrance-day:2026-12-07",
-        "_changed": false
-      },
-      "changed": false,
+      "effective_status": "full",
+      "reason": null,
+      "reason_source": null,
+      "scope": null,
+      "changed": true,
       "authority": null
     },
     "NE": {
@@ -1662,30 +1227,19 @@
       "coverage": "covered",
       "ingest_mode": "index",
       "confidence": "high",
-      "state_status": "half",
-      "state_order": {
-        "title": "Flags to Fly at Half-Staff for Pearl Harbor Remembrance Day",
-        "url": "https://governor.nebraska.gov/flags-fly-half-staff-pearl-harbor-remembrance-day-1",
-        "status": "half",
-        "authority": "unknown",
-        "start_date": "2026-12-07",
-        "end_date": "2026-12-07",
-        "until_noon": false,
-        "status_evidence": "at Half-Staff",
-        "authority_evidence": null,
-        "usable_as_state_order": false,
-        "dates_from": "order body",
-        "scope": "statewide",
-        "scope_evidence": "Nebraska flags",
-        "date": null,
-        "coverage_reason": "window 2026-12-07..2026-12-07"
-      },
+      "state_status": "full",
+      "state_order": null,
       "source_url": "https://governor.nebraska.gov/press-releases",
-      "checked_at": "2026-12-07T22:26:44+00:00",
-      "last_changed_at": "2026-12-07T00:01:17+00:00",
+      "checked_at": "2026-12-08T07:49:14+00:00",
+      "last_changed_at": "2026-12-08T07:49:14+00:00",
       "content_changed": false,
       "error": null,
       "listing_evidence": "10 headline-length links to this site",
+      "last_expired_order": {
+        "title": "Flags to Fly at Half-Staff for Pearl Harbor Remembrance Day",
+        "url": "https://governor.nebraska.gov/flags-fly-half-staff-pearl-harbor-remembrance-day-1",
+        "why": "window 2026-12-07..2026-12-07"
+      },
       "items_parsed": 52,
       "flag_items": 1,
       "dated_items": 0,
@@ -1693,30 +1247,17 @@
         {
           "kind": "press listing",
           "url": "https://governor.nebraska.gov/press-releases",
-          "status": "half",
-          "evidence": "Flags to Fly at Half-Staff for Pearl Harbor Remembrance Day"
+          "status": "full",
+          "evidence": null
         }
       ],
       "confidence_basis": "single-source",
-      "effective_status": "half",
-      "reason": "National Pearl Harbor Remembrance Day",
-      "reason_source": "federal",
-      "scope": "full-day",
-      "federal": {
-        "status": "half",
-        "scope": "full-day",
-        "reason": "National Pearl Harbor Remembrance Day",
-        "detail": "Honoring the individuals who died as a result of their service at Pearl Harbor on December 7, 1941.",
-        "authority": "statute",
-        "citation": "36 U.S.C. \u00a7 129(b)",
-        "source_url": null,
-        "start_date": "2026-12-07",
-        "end_date": "2026-12-07",
-        "observance": "pearl-harbor-remembrance-day:2026-12-07",
-        "_changed": false
-      },
-      "changed": false,
-      "authority": "unknown"
+      "effective_status": "full",
+      "reason": null,
+      "reason_source": null,
+      "scope": null,
+      "changed": true,
+      "authority": null
     },
     "NH": {
       "state": "New Hampshire",
@@ -1727,7 +1268,7 @@
       "state_status": "unknown",
       "state_order": null,
       "source_url": "https://maillist.nh.gov/list/nhgov/?p=subscribe&id=6",
-      "checked_at": "2026-12-07T22:26:44+00:00",
+      "checked_at": "2026-12-08T07:49:14+00:00",
       "last_changed_at": null,
       "content_changed": false,
       "error": "subscription pending - no flag bulletin received from this channel yet",
@@ -1747,23 +1288,10 @@
         }
       ],
       "confidence_basis": "no source answered",
-      "effective_status": "half",
-      "reason": "National Pearl Harbor Remembrance Day",
-      "reason_source": "federal",
-      "scope": "full-day",
-      "federal": {
-        "status": "half",
-        "scope": "full-day",
-        "reason": "National Pearl Harbor Remembrance Day",
-        "detail": "Honoring the individuals who died as a result of their service at Pearl Harbor on December 7, 1941.",
-        "authority": "statute",
-        "citation": "36 U.S.C. \u00a7 129(b)",
-        "source_url": null,
-        "start_date": "2026-12-07",
-        "end_date": "2026-12-07",
-        "observance": "pearl-harbor-remembrance-day:2026-12-07",
-        "_changed": false
-      },
+      "effective_status": "unknown",
+      "reason": null,
+      "reason_source": null,
+      "scope": null,
       "changed": false,
       "authority": null
     },
@@ -1776,16 +1304,16 @@
       "state_status": "full",
       "state_order": null,
       "source_url": "https://www.nj.gov/governor/news/2026/approved/news_archive.shtml",
-      "checked_at": "2026-12-07T22:26:44+00:00",
-      "last_changed_at": "2026-12-07T00:01:17+00:00",
-      "content_changed": true,
+      "checked_at": "2026-12-08T07:49:14+00:00",
+      "last_changed_at": "2026-12-08T07:49:14+00:00",
+      "content_changed": false,
       "error": null,
       "last_expired_order": null,
       "items_parsed": 5,
       "flag_items": 5,
       "dated_items": 5,
       "source_last_modified": "2026-10-13",
-      "source_age_days": 55,
+      "source_age_days": 56,
       "sources": [
         {
           "kind": "press listing",
@@ -1801,24 +1329,11 @@
         }
       ],
       "confidence_basis": "single-source",
-      "effective_status": "half",
-      "reason": "National Pearl Harbor Remembrance Day",
-      "reason_source": "federal",
-      "scope": "full-day",
-      "federal": {
-        "status": "half",
-        "scope": "full-day",
-        "reason": "National Pearl Harbor Remembrance Day",
-        "detail": "Honoring the individuals who died as a result of their service at Pearl Harbor on December 7, 1941.",
-        "authority": "statute",
-        "citation": "36 U.S.C. \u00a7 129(b)",
-        "source_url": null,
-        "start_date": "2026-12-07",
-        "end_date": "2026-12-07",
-        "observance": "pearl-harbor-remembrance-day:2026-12-07",
-        "_changed": false
-      },
-      "changed": false,
+      "effective_status": "full",
+      "reason": null,
+      "reason_source": null,
+      "scope": null,
+      "changed": true,
       "authority": null
     },
     "NM": {
@@ -1830,9 +1345,9 @@
       "state_status": "full",
       "state_order": null,
       "source_url": "https://governor.nm.gov/newsroom",
-      "checked_at": "2026-12-07T22:26:44+00:00",
-      "last_changed_at": "2026-12-07T00:01:17+00:00",
-      "content_changed": true,
+      "checked_at": "2026-12-08T07:49:14+00:00",
+      "last_changed_at": "2026-12-08T07:49:14+00:00",
+      "content_changed": false,
       "error": null,
       "listing_evidence": "10 headline-length links to this site",
       "last_expired_order": null,
@@ -1848,24 +1363,11 @@
         }
       ],
       "confidence_basis": "single-source",
-      "effective_status": "half",
-      "reason": "National Pearl Harbor Remembrance Day",
-      "reason_source": "federal",
-      "scope": "full-day",
-      "federal": {
-        "status": "half",
-        "scope": "full-day",
-        "reason": "National Pearl Harbor Remembrance Day",
-        "detail": "Honoring the individuals who died as a result of their service at Pearl Harbor on December 7, 1941.",
-        "authority": "statute",
-        "citation": "36 U.S.C. \u00a7 129(b)",
-        "source_url": null,
-        "start_date": "2026-12-07",
-        "end_date": "2026-12-07",
-        "observance": "pearl-harbor-remembrance-day:2026-12-07",
-        "_changed": false
-      },
-      "changed": false,
+      "effective_status": "full",
+      "reason": null,
+      "reason_source": null,
+      "scope": null,
+      "changed": true,
       "authority": null
     },
     "NV": {
@@ -1874,22 +1376,30 @@
       "coverage": "covered",
       "ingest_mode": "diff",
       "confidence": "high",
-      "state_status": "unknown",
-      "state_order": null,
+      "state_status": "full",
+      "state_order": {
+        "title": null,
+        "url": "https://www.gov.nv.gov/constituent-services/flag-status/",
+        "status": "full",
+        "authority": "governor",
+        "evidence": "declaration: 'Flag Status Flags at Full-Staff'",
+        "start_date": null,
+        "end_date": null
+      },
       "source_url": "https://www.gov.nv.gov/constituent-services/flag-status/",
-      "checked_at": "2026-12-07T22:26:44+00:00",
-      "last_changed_at": "2026-12-07T00:01:17+00:00",
+      "checked_at": "2026-12-08T07:49:15+00:00",
+      "last_changed_at": "2026-12-08T07:49:15+00:00",
       "content_changed": true,
-      "error": "its status page says half and its press listing says full - two independent readings disagree, so neither is published",
-      "source_last_modified": "2026-12-07",
+      "error": null,
+      "source_last_modified": "2026-12-08",
       "source_age_days": 0,
       "declared": "unknown",
       "sources": [
         {
           "kind": "status page",
           "url": "https://www.gov.nv.gov/constituent-services/flag-status/",
-          "status": "half",
-          "evidence": "declaration: 'Flag Status Flags at Half-Staff'"
+          "status": "full",
+          "evidence": "declaration: 'Flag Status Flags at Full-Staff'"
         },
         {
           "kind": "press listing",
@@ -1898,40 +1408,13 @@
           "evidence": null
         }
       ],
-      "source_conflict": {
-        "ours": "half",
-        "other": "full",
-        "a": {
-          "kind": "status page",
-          "url": "https://www.gov.nv.gov/constituent-services/flag-status/",
-          "status": "half"
-        },
-        "b": {
-          "kind": "press listing",
-          "url": "https://www.gov.nv.gov/press-releases",
-          "status": "full"
-        }
-      },
-      "confidence_basis": "sources disagree",
-      "effective_status": "half",
-      "reason": "National Pearl Harbor Remembrance Day",
-      "reason_source": "federal",
-      "scope": "full-day",
-      "federal": {
-        "status": "half",
-        "scope": "full-day",
-        "reason": "National Pearl Harbor Remembrance Day",
-        "detail": "Honoring the individuals who died as a result of their service at Pearl Harbor on December 7, 1941.",
-        "authority": "statute",
-        "citation": "36 U.S.C. \u00a7 129(b)",
-        "source_url": null,
-        "start_date": "2026-12-07",
-        "end_date": "2026-12-07",
-        "observance": "pearl-harbor-remembrance-day:2026-12-07",
-        "_changed": false
-      },
-      "changed": false,
-      "authority": null
+      "confidence_basis": "corroborated by 2 independent sources",
+      "effective_status": "full",
+      "reason": null,
+      "reason_source": null,
+      "scope": null,
+      "changed": true,
+      "authority": "governor"
     },
     "NY": {
       "state": "New York",
@@ -1942,11 +1425,11 @@
       "state_status": "unknown",
       "state_order": null,
       "source_url": "https://www.governor.ny.gov/news",
-      "checked_at": "2026-12-07T22:26:44+00:00",
+      "checked_at": "2026-12-08T07:49:15+00:00",
       "last_changed_at": null,
       "content_changed": null,
       "error": "HTTP 403",
-      "consecutive_errors": 7340,
+      "consecutive_errors": 7341,
       "sources": [
         {
           "kind": "press listing",
@@ -1956,23 +1439,10 @@
         }
       ],
       "confidence_basis": "single-source",
-      "effective_status": "half",
-      "reason": "National Pearl Harbor Remembrance Day",
-      "reason_source": "federal",
-      "scope": "full-day",
-      "federal": {
-        "status": "half",
-        "scope": "full-day",
-        "reason": "National Pearl Harbor Remembrance Day",
-        "detail": "Honoring the individuals who died as a result of their service at Pearl Harbor on December 7, 1941.",
-        "authority": "statute",
-        "citation": "36 U.S.C. \u00a7 129(b)",
-        "source_url": null,
-        "start_date": "2026-12-07",
-        "end_date": "2026-12-07",
-        "observance": "pearl-harbor-remembrance-day:2026-12-07",
-        "_changed": false
-      },
+      "effective_status": "unknown",
+      "reason": null,
+      "reason_source": null,
+      "scope": null,
       "changed": false,
       "authority": null
     },
@@ -1983,25 +1453,29 @@
       "ingest_mode": "diff",
       "confidence": "medium",
       "state_status": "full",
-      "state_order": null,
+      "state_order": {
+        "title": null,
+        "url": "https://governor.ohio.gov/flag-honors",
+        "status": "full",
+        "authority": "governor",
+        "evidence": "declaration: 'Flag Status Full Staff'",
+        "start_date": null,
+        "end_date": null
+      },
       "source_url": "https://governor.ohio.gov/flag-honors",
-      "checked_at": "2026-12-07T22:26:44+00:00",
-      "last_changed_at": "2026-12-07T00:01:17+00:00",
-      "content_changed": false,
+      "checked_at": "2026-12-08T07:49:15+00:00",
+      "last_changed_at": "2026-12-08T07:49:15+00:00",
+      "content_changed": true,
       "error": null,
       "source_last_modified": "2026-12-07",
-      "source_age_days": 0,
-      "declared": "half",
-      "last_expired_order": {
-        "why": "listed order ended 2025-12-07",
-        "url": "https://governor.ohio.gov/flag-honors"
-      },
+      "source_age_days": 1,
+      "declared": "full",
       "sources": [
         {
           "kind": "status page",
           "url": "https://governor.ohio.gov/flag-honors",
-          "status": "unknown",
-          "evidence": "page still declares half-staff, but the order it lists ended 2025-12-07"
+          "status": "full",
+          "evidence": "declaration: 'Flag Status Full Staff'"
         },
         {
           "kind": "press listing",
@@ -2010,26 +1484,13 @@
           "evidence": null
         }
       ],
-      "confidence_basis": "single-source (press listing; primary: unknown)",
-      "effective_status": "half",
-      "reason": "National Pearl Harbor Remembrance Day",
-      "reason_source": "federal",
-      "scope": "full-day",
-      "federal": {
-        "status": "half",
-        "scope": "full-day",
-        "reason": "National Pearl Harbor Remembrance Day",
-        "detail": "Honoring the individuals who died as a result of their service at Pearl Harbor on December 7, 1941.",
-        "authority": "statute",
-        "citation": "36 U.S.C. \u00a7 129(b)",
-        "source_url": null,
-        "start_date": "2026-12-07",
-        "end_date": "2026-12-07",
-        "observance": "pearl-harbor-remembrance-day:2026-12-07",
-        "_changed": false
-      },
-      "changed": false,
-      "authority": null
+      "confidence_basis": "corroborated by 2 independent sources",
+      "effective_status": "full",
+      "reason": null,
+      "reason_source": null,
+      "scope": null,
+      "changed": true,
+      "authority": "governor"
     },
     "OK": {
       "state": "Oklahoma",
@@ -2040,11 +1501,11 @@
       "state_status": "full",
       "state_order": null,
       "source_url": "https://oklahoma.gov/governor/newsroom.html",
-      "checked_at": "2026-12-07T22:26:38+00:00",
-      "last_changed_at": "2026-12-07T00:01:10+00:00",
+      "checked_at": "2026-12-08T07:49:08+00:00",
+      "last_changed_at": "2026-12-08T07:49:08+00:00",
       "content_changed": false,
       "error": null,
-      "rendered_at": "2026-12-07T22:26:38+00:00",
+      "rendered_at": "2026-12-08T07:49:08+00:00",
       "listing_evidence": "10 dated cards",
       "last_expired_order": null,
       "items_parsed": 10,
@@ -2059,24 +1520,11 @@
         }
       ],
       "confidence_basis": "single-source",
-      "effective_status": "half",
-      "reason": "National Pearl Harbor Remembrance Day",
-      "reason_source": "federal",
-      "scope": "full-day",
-      "federal": {
-        "status": "half",
-        "scope": "full-day",
-        "reason": "National Pearl Harbor Remembrance Day",
-        "detail": "Honoring the individuals who died as a result of their service at Pearl Harbor on December 7, 1941.",
-        "authority": "statute",
-        "citation": "36 U.S.C. \u00a7 129(b)",
-        "source_url": null,
-        "start_date": "2026-12-07",
-        "end_date": "2026-12-07",
-        "observance": "pearl-harbor-remembrance-day:2026-12-07",
-        "_changed": false
-      },
-      "changed": false,
+      "effective_status": "full",
+      "reason": null,
+      "reason_source": null,
+      "scope": null,
+      "changed": true,
       "authority": null
     },
     "OR": {
@@ -2088,8 +1536,8 @@
       "state_status": "full",
       "state_order": null,
       "source_url": "https://apps.oregon.gov/oregon-newsroom/OR/GOV/Posts",
-      "checked_at": "2026-12-07T22:26:44+00:00",
-      "last_changed_at": "2026-12-07T00:01:17+00:00",
+      "checked_at": "2026-12-08T07:49:15+00:00",
+      "last_changed_at": "2026-12-08T07:49:15+00:00",
       "content_changed": false,
       "error": null,
       "listing_evidence": "11 headline-length links to this site",
@@ -2110,24 +1558,11 @@
         }
       ],
       "confidence_basis": "single-source",
-      "effective_status": "half",
-      "reason": "National Pearl Harbor Remembrance Day",
-      "reason_source": "federal",
-      "scope": "full-day",
-      "federal": {
-        "status": "half",
-        "scope": "full-day",
-        "reason": "National Pearl Harbor Remembrance Day",
-        "detail": "Honoring the individuals who died as a result of their service at Pearl Harbor on December 7, 1941.",
-        "authority": "statute",
-        "citation": "36 U.S.C. \u00a7 129(b)",
-        "source_url": null,
-        "start_date": "2026-12-07",
-        "end_date": "2026-12-07",
-        "observance": "pearl-harbor-remembrance-day:2026-12-07",
-        "_changed": false
-      },
-      "changed": false,
+      "effective_status": "full",
+      "reason": null,
+      "reason_source": null,
+      "scope": null,
+      "changed": true,
       "authority": null
     },
     "PA": {
@@ -2136,30 +1571,30 @@
       "coverage": "covered",
       "ingest_mode": "diff",
       "confidence": "medium",
-      "state_status": "half",
+      "state_status": "full",
       "state_order": {
         "title": null,
         "url": "https://www.pa.gov/agencies/dgs/flag-notices.html",
-        "status": "half",
+        "status": "full",
         "authority": "governor",
-        "evidence": "declaration: 'United States Flag: Half-Staff'",
+        "evidence": "declaration: 'United States Flag: Full-Staff'",
         "start_date": null,
         "end_date": null
       },
       "source_url": "https://www.pa.gov/agencies/dgs/flag-notices.html",
-      "checked_at": "2026-12-07T22:26:44+00:00",
-      "last_changed_at": "2026-12-07T00:01:18+00:00",
-      "content_changed": false,
+      "checked_at": "2026-12-08T07:49:15+00:00",
+      "last_changed_at": "2026-12-08T07:49:15+00:00",
+      "content_changed": true,
       "error": null,
-      "source_last_modified": "2026-12-07",
-      "source_age_days": 0,
-      "declared": "half",
+      "source_age_days": null,
+      "freshness_unknown": true,
+      "declared": "full",
       "sources": [
         {
           "kind": "status page",
           "url": "https://www.pa.gov/agencies/dgs/flag-notices.html",
-          "status": "half",
-          "evidence": "declaration: 'United States Flag: Half-Staff'"
+          "status": "full",
+          "evidence": "declaration: 'United States Flag: Full-Staff'"
         },
         {
           "kind": "press listing",
@@ -2169,24 +1604,11 @@
         }
       ],
       "confidence_basis": "single-source",
-      "effective_status": "half",
-      "reason": "National Pearl Harbor Remembrance Day",
-      "reason_source": "federal",
-      "scope": "full-day",
-      "federal": {
-        "status": "half",
-        "scope": "full-day",
-        "reason": "National Pearl Harbor Remembrance Day",
-        "detail": "Honoring the individuals who died as a result of their service at Pearl Harbor on December 7, 1941.",
-        "authority": "statute",
-        "citation": "36 U.S.C. \u00a7 129(b)",
-        "source_url": null,
-        "start_date": "2026-12-07",
-        "end_date": "2026-12-07",
-        "observance": "pearl-harbor-remembrance-day:2026-12-07",
-        "_changed": false
-      },
-      "changed": false,
+      "effective_status": "full",
+      "reason": null,
+      "reason_source": null,
+      "scope": null,
+      "changed": true,
       "authority": "governor"
     },
     "RI": {
@@ -2198,8 +1620,8 @@
       "state_status": "full",
       "state_order": null,
       "source_url": "https://governor.ri.gov/press-releases.xml",
-      "checked_at": "2026-12-07T22:26:44+00:00",
-      "last_changed_at": "2026-12-07T00:01:18+00:00",
+      "checked_at": "2026-12-08T07:49:15+00:00",
+      "last_changed_at": "2026-12-08T07:49:15+00:00",
       "content_changed": false,
       "error": null,
       "last_expired_order": {
@@ -2211,7 +1633,7 @@
       "flag_items": 2,
       "dated_items": 6,
       "source_last_modified": "2026-12-03",
-      "source_age_days": 4,
+      "source_age_days": 5,
       "sources": [
         {
           "kind": "press feed",
@@ -2221,24 +1643,11 @@
         }
       ],
       "confidence_basis": "single-source",
-      "effective_status": "half",
-      "reason": "National Pearl Harbor Remembrance Day",
-      "reason_source": "federal",
-      "scope": "full-day",
-      "federal": {
-        "status": "half",
-        "scope": "full-day",
-        "reason": "National Pearl Harbor Remembrance Day",
-        "detail": "Honoring the individuals who died as a result of their service at Pearl Harbor on December 7, 1941.",
-        "authority": "statute",
-        "citation": "36 U.S.C. \u00a7 129(b)",
-        "source_url": null,
-        "start_date": "2026-12-07",
-        "end_date": "2026-12-07",
-        "observance": "pearl-harbor-remembrance-day:2026-12-07",
-        "_changed": false
-      },
-      "changed": false,
+      "effective_status": "full",
+      "reason": null,
+      "reason_source": null,
+      "scope": null,
+      "changed": true,
       "authority": null
     },
     "SC": {
@@ -2250,9 +1659,9 @@
       "state_status": "full",
       "state_order": null,
       "source_url": "https://governor.sc.gov/news",
-      "checked_at": "2026-12-07T22:26:44+00:00",
-      "last_changed_at": "2026-12-07T00:01:18+00:00",
-      "content_changed": true,
+      "checked_at": "2026-12-08T07:49:15+00:00",
+      "last_changed_at": "2026-12-08T07:49:15+00:00",
+      "content_changed": false,
       "error": null,
       "listing_evidence": "17 headline-length links to this site",
       "last_expired_order": null,
@@ -2268,24 +1677,11 @@
         }
       ],
       "confidence_basis": "single-source",
-      "effective_status": "half",
-      "reason": "National Pearl Harbor Remembrance Day",
-      "reason_source": "federal",
-      "scope": "full-day",
-      "federal": {
-        "status": "half",
-        "scope": "full-day",
-        "reason": "National Pearl Harbor Remembrance Day",
-        "detail": "Honoring the individuals who died as a result of their service at Pearl Harbor on December 7, 1941.",
-        "authority": "statute",
-        "citation": "36 U.S.C. \u00a7 129(b)",
-        "source_url": null,
-        "start_date": "2026-12-07",
-        "end_date": "2026-12-07",
-        "observance": "pearl-harbor-remembrance-day:2026-12-07",
-        "_changed": false
-      },
-      "changed": false,
+      "effective_status": "full",
+      "reason": null,
+      "reason_source": null,
+      "scope": null,
+      "changed": true,
       "authority": null
     },
     "SD": {
@@ -2297,11 +1693,11 @@
       "state_status": "full",
       "state_order": null,
       "source_url": "https://governor.sd.gov/news/press-releases.aspx",
-      "checked_at": "2026-12-07T22:26:42+00:00",
-      "last_changed_at": "2026-12-07T00:01:14+00:00",
-      "content_changed": true,
+      "checked_at": "2026-12-08T07:49:13+00:00",
+      "last_changed_at": "2026-12-08T07:49:13+00:00",
+      "content_changed": false,
       "error": null,
-      "rendered_at": "2026-12-07T22:26:42+00:00",
+      "rendered_at": "2026-12-08T07:49:13+00:00",
       "listing_evidence": "50 dated cards",
       "last_expired_order": null,
       "items_parsed": 51,
@@ -2316,24 +1712,11 @@
         }
       ],
       "confidence_basis": "single-source",
-      "effective_status": "half",
-      "reason": "National Pearl Harbor Remembrance Day",
-      "reason_source": "federal",
-      "scope": "full-day",
-      "federal": {
-        "status": "half",
-        "scope": "full-day",
-        "reason": "National Pearl Harbor Remembrance Day",
-        "detail": "Honoring the individuals who died as a result of their service at Pearl Harbor on December 7, 1941.",
-        "authority": "statute",
-        "citation": "36 U.S.C. \u00a7 129(b)",
-        "source_url": null,
-        "start_date": "2026-12-07",
-        "end_date": "2026-12-07",
-        "observance": "pearl-harbor-remembrance-day:2026-12-07",
-        "_changed": false
-      },
-      "changed": false,
+      "effective_status": "full",
+      "reason": null,
+      "reason_source": null,
+      "scope": null,
+      "changed": true,
       "authority": null
     },
     "TN": {
@@ -2344,12 +1727,11 @@
       "confidence": "medium",
       "state_status": "full",
       "state_order": null,
-      "source_url": "https://www.tn.gov/governor/news",
-      "checked_at": "2026-12-07T22:26:45+00:00",
-      "last_changed_at": "2026-12-07T00:01:18+00:00",
+      "source_url": "https://www.tn.gov/governor/news.html",
+      "checked_at": "2026-12-08T07:49:15+00:00",
+      "last_changed_at": "2026-12-08T07:49:15+00:00",
       "content_changed": false,
       "error": null,
-      "used_alternate_url": true,
       "listing_evidence": "12 headline-length links to this site",
       "last_expired_order": null,
       "items_parsed": 60,
@@ -2358,30 +1740,17 @@
       "sources": [
         {
           "kind": "press listing",
-          "url": "https://www.tn.gov/governor/news",
+          "url": "https://www.tn.gov/governor/news.html",
           "status": "full",
           "evidence": null
         }
       ],
       "confidence_basis": "single-source",
-      "effective_status": "half",
-      "reason": "National Pearl Harbor Remembrance Day",
-      "reason_source": "federal",
-      "scope": "full-day",
-      "federal": {
-        "status": "half",
-        "scope": "full-day",
-        "reason": "National Pearl Harbor Remembrance Day",
-        "detail": "Honoring the individuals who died as a result of their service at Pearl Harbor on December 7, 1941.",
-        "authority": "statute",
-        "citation": "36 U.S.C. \u00a7 129(b)",
-        "source_url": null,
-        "start_date": "2026-12-07",
-        "end_date": "2026-12-07",
-        "observance": "pearl-harbor-remembrance-day:2026-12-07",
-        "_changed": false
-      },
-      "changed": false,
+      "effective_status": "full",
+      "reason": null,
+      "reason_source": null,
+      "scope": null,
+      "changed": true,
       "authority": null
     },
     "TX": {
@@ -2401,8 +1770,8 @@
         "end_date": null
       },
       "source_url": "https://gov.texas.gov/flag-status",
-      "checked_at": "2026-12-07T22:26:45+00:00",
-      "last_changed_at": "2026-12-07T00:01:18+00:00",
+      "checked_at": "2026-12-08T07:49:15+00:00",
+      "last_changed_at": "2026-12-08T07:49:15+00:00",
       "content_changed": false,
       "error": null,
       "source_age_days": null,
@@ -2423,24 +1792,11 @@
         }
       ],
       "confidence_basis": "corroborated by 2 independent sources",
-      "effective_status": "half",
-      "reason": "National Pearl Harbor Remembrance Day",
-      "reason_source": "federal",
-      "scope": "full-day",
-      "federal": {
-        "status": "half",
-        "scope": "full-day",
-        "reason": "National Pearl Harbor Remembrance Day",
-        "detail": "Honoring the individuals who died as a result of their service at Pearl Harbor on December 7, 1941.",
-        "authority": "statute",
-        "citation": "36 U.S.C. \u00a7 129(b)",
-        "source_url": null,
-        "start_date": "2026-12-07",
-        "end_date": "2026-12-07",
-        "observance": "pearl-harbor-remembrance-day:2026-12-07",
-        "_changed": false
-      },
-      "changed": false,
+      "effective_status": "full",
+      "reason": null,
+      "reason_source": null,
+      "scope": null,
+      "changed": true,
       "authority": "governor"
     },
     "UT": {
@@ -2452,12 +1808,12 @@
       "state_status": "unknown",
       "state_order": null,
       "source_url": "https://governor.utah.gov/flag-status",
-      "checked_at": "2026-12-07T22:26:45+00:00",
+      "checked_at": "2026-12-08T07:49:15+00:00",
       "last_changed_at": "2026-12-07T00:01:18+00:00",
       "content_changed": false,
       "error": "page still declares half-staff, but the order it lists ended 2026-08-28",
       "source_last_modified": "2026-12-04",
-      "source_age_days": 3,
+      "source_age_days": 4,
       "declared": "unknown",
       "last_expired_order": {
         "why": "listed order ended 2026-08-28",
@@ -2478,23 +1834,10 @@
         }
       ],
       "confidence_basis": "no source answered",
-      "effective_status": "half",
-      "reason": "National Pearl Harbor Remembrance Day",
-      "reason_source": "federal",
-      "scope": "full-day",
-      "federal": {
-        "status": "half",
-        "scope": "full-day",
-        "reason": "National Pearl Harbor Remembrance Day",
-        "detail": "Honoring the individuals who died as a result of their service at Pearl Harbor on December 7, 1941.",
-        "authority": "statute",
-        "citation": "36 U.S.C. \u00a7 129(b)",
-        "source_url": null,
-        "start_date": "2026-12-07",
-        "end_date": "2026-12-07",
-        "observance": "pearl-harbor-remembrance-day:2026-12-07",
-        "_changed": false
-      },
+      "effective_status": "unknown",
+      "reason": null,
+      "reason_source": null,
+      "scope": null,
       "changed": false,
       "authority": null
     },
@@ -2504,52 +1847,35 @@
       "coverage": "covered",
       "ingest_mode": "diff",
       "confidence": "medium",
-      "state_status": "half",
-      "state_order": {
-        "title": null,
-        "url": "https://www.governor.virginia.gov/constituent-services/flag-information/",
-        "status": "half",
-        "authority": "governor",
-        "evidence": "declaration: 'National Flag: Half Staff'",
-        "start_date": null,
-        "end_date": null
-      },
+      "state_status": "unknown",
+      "state_order": null,
       "source_url": "https://www.governor.virginia.gov/constituent-services/flag-information/",
-      "checked_at": "2026-12-07T22:26:45+00:00",
+      "checked_at": "2026-12-08T07:49:15+00:00",
       "last_changed_at": "2026-12-07T00:01:18+00:00",
       "content_changed": false,
-      "error": null,
+      "error": "page still declares half-staff, but the order it lists ended 2026-12-07",
       "source_last_modified": "2026-12-07",
-      "source_age_days": 0,
+      "source_age_days": 1,
       "declared": "half",
+      "last_expired_order": {
+        "why": "listed order ended 2026-12-07",
+        "url": "https://www.governor.virginia.gov/constituent-services/flag-information/"
+      },
       "sources": [
         {
           "kind": "status page",
           "url": "https://www.governor.virginia.gov/constituent-services/flag-information/",
-          "status": "half",
-          "evidence": "declaration: 'National Flag: Half Staff'"
+          "status": "unknown",
+          "evidence": "page still declares half-staff, but the order it lists ended 2026-12-07"
         }
       ],
       "confidence_basis": "single-source",
-      "effective_status": "half",
-      "reason": "National Pearl Harbor Remembrance Day",
-      "reason_source": "federal",
-      "scope": "full-day",
-      "federal": {
-        "status": "half",
-        "scope": "full-day",
-        "reason": "National Pearl Harbor Remembrance Day",
-        "detail": "Honoring the individuals who died as a result of their service at Pearl Harbor on December 7, 1941.",
-        "authority": "statute",
-        "citation": "36 U.S.C. \u00a7 129(b)",
-        "source_url": null,
-        "start_date": "2026-12-07",
-        "end_date": "2026-12-07",
-        "observance": "pearl-harbor-remembrance-day:2026-12-07",
-        "_changed": false
-      },
+      "effective_status": "unknown",
+      "reason": null,
+      "reason_source": null,
+      "scope": null,
       "changed": false,
-      "authority": "governor"
+      "authority": null
     },
     "VT": {
       "state": "Vermont",
@@ -2560,8 +1886,8 @@
       "state_status": "full",
       "state_order": null,
       "source_url": "https://governor.vermont.gov/taxonomy/term/3/feed",
-      "checked_at": "2026-12-07T22:26:45+00:00",
-      "last_changed_at": "2026-12-07T00:01:18+00:00",
+      "checked_at": "2026-12-08T07:49:15+00:00",
+      "last_changed_at": "2026-12-08T07:49:15+00:00",
       "content_changed": false,
       "error": null,
       "last_expired_order": null,
@@ -2569,7 +1895,7 @@
       "flag_items": 0,
       "dated_items": 10,
       "source_last_modified": "2026-12-07",
-      "source_age_days": 0,
+      "source_age_days": 1,
       "sources": [
         {
           "kind": "press feed",
@@ -2579,24 +1905,11 @@
         }
       ],
       "confidence_basis": "single-source",
-      "effective_status": "half",
-      "reason": "National Pearl Harbor Remembrance Day",
-      "reason_source": "federal",
-      "scope": "full-day",
-      "federal": {
-        "status": "half",
-        "scope": "full-day",
-        "reason": "National Pearl Harbor Remembrance Day",
-        "detail": "Honoring the individuals who died as a result of their service at Pearl Harbor on December 7, 1941.",
-        "authority": "statute",
-        "citation": "36 U.S.C. \u00a7 129(b)",
-        "source_url": null,
-        "start_date": "2026-12-07",
-        "end_date": "2026-12-07",
-        "observance": "pearl-harbor-remembrance-day:2026-12-07",
-        "_changed": false
-      },
-      "changed": false,
+      "effective_status": "full",
+      "reason": null,
+      "reason_source": null,
+      "scope": null,
+      "changed": true,
       "authority": null
     },
     "WA": {
@@ -2608,16 +1921,16 @@
       "state_status": "full",
       "state_order": null,
       "source_url": "https://governor.wa.gov/rss.xml",
-      "checked_at": "2026-12-07T22:26:45+00:00",
-      "last_changed_at": "2026-12-07T00:01:18+00:00",
-      "content_changed": false,
+      "checked_at": "2026-12-08T07:49:15+00:00",
+      "last_changed_at": "2026-12-08T07:49:15+00:00",
+      "content_changed": true,
       "error": null,
       "last_expired_order": null,
       "items_parsed": 10,
       "flag_items": 0,
       "dated_items": 10,
-      "source_last_modified": "2026-12-04",
-      "source_age_days": 3,
+      "source_last_modified": "2026-12-08",
+      "source_age_days": 0,
       "sources": [
         {
           "kind": "press feed",
@@ -2627,24 +1940,11 @@
         }
       ],
       "confidence_basis": "single-source",
-      "effective_status": "half",
-      "reason": "National Pearl Harbor Remembrance Day",
-      "reason_source": "federal",
-      "scope": "full-day",
-      "federal": {
-        "status": "half",
-        "scope": "full-day",
-        "reason": "National Pearl Harbor Remembrance Day",
-        "detail": "Honoring the individuals who died as a result of their service at Pearl Harbor on December 7, 1941.",
-        "authority": "statute",
-        "citation": "36 U.S.C. \u00a7 129(b)",
-        "source_url": null,
-        "start_date": "2026-12-07",
-        "end_date": "2026-12-07",
-        "observance": "pearl-harbor-remembrance-day:2026-12-07",
-        "_changed": false
-      },
-      "changed": false,
+      "effective_status": "full",
+      "reason": null,
+      "reason_source": null,
+      "scope": null,
+      "changed": true,
       "authority": null
     },
     "WI": {
@@ -2656,7 +1956,7 @@
       "state_status": "unknown",
       "state_order": null,
       "source_url": "https://service.govdelivery.com/accounts/WIDMA/subscriber/new?topic_id=WIDMA_17",
-      "checked_at": "2026-12-07T22:26:45+00:00",
+      "checked_at": "2026-12-08T07:49:15+00:00",
       "last_changed_at": "2026-12-07T00:01:18+00:00",
       "content_changed": false,
       "error": "subscription pending - no flag bulletin received from this channel yet",
@@ -2670,23 +1970,10 @@
         }
       ],
       "confidence_basis": "single-source",
-      "effective_status": "half",
-      "reason": "National Pearl Harbor Remembrance Day",
-      "reason_source": "federal",
-      "scope": "full-day",
-      "federal": {
-        "status": "half",
-        "scope": "full-day",
-        "reason": "National Pearl Harbor Remembrance Day",
-        "detail": "Honoring the individuals who died as a result of their service at Pearl Harbor on December 7, 1941.",
-        "authority": "statute",
-        "citation": "36 U.S.C. \u00a7 129(b)",
-        "source_url": null,
-        "start_date": "2026-12-07",
-        "end_date": "2026-12-07",
-        "observance": "pearl-harbor-remembrance-day:2026-12-07",
-        "_changed": false
-      },
+      "effective_status": "unknown",
+      "reason": null,
+      "reason_source": null,
+      "scope": null,
       "changed": false,
       "authority": null
     },
@@ -2696,62 +1983,45 @@
       "coverage": "covered",
       "ingest_mode": "feed",
       "confidence": "high",
-      "state_status": "half",
-      "state_order": {
+      "state_status": "full",
+      "state_order": null,
+      "source_url": "https://governor.wv.gov/rss.xml",
+      "checked_at": "2026-12-08T07:49:15+00:00",
+      "last_changed_at": "2026-12-08T07:49:15+00:00",
+      "content_changed": false,
+      "error": null,
+      "limited_orders": [
+        {
+          "title": "Governor Morrisey Orders Flags to Half-Staff in Honor of Former Governor and U.S. Senator Jay Rockefeller",
+          "url": "https://governor.wv.gov/article/governor-morrisey-orders-flags-half-staff-honor-former-governor-and-us-senator-jay",
+          "scope": "at the State Capitol Complex"
+        }
+      ],
+      "last_expired_order": {
         "title": "Governor Morrisey Orders Flags to Half-Staff in Honor of National Pearl Harbor Remembrance Day",
         "url": "https://governor.wv.gov/article/governor-morrisey-orders-flags-half-staff-honor-national-pearl-harbor-remembrance-day",
-        "status": "half",
-        "authority": "governor",
-        "start_date": "2026-12-07",
-        "end_date": "2026-12-07",
-        "until_noon": false,
-        "status_evidence": "to Half-Staff",
-        "authority_evidence": "Governor Morrisey Orders",
-        "usable_as_state_order": true,
-        "dates_from": "order body",
-        "scope": "statewide",
-        "scope_evidence": "all state facilities",
-        "date": "2026-12-07",
-        "coverage_reason": "window 2026-12-07..2026-12-07"
+        "why": "window 2026-12-07..2026-12-07"
       },
-      "source_url": "https://governor.wv.gov/rss.xml",
-      "checked_at": "2026-12-07T22:26:45+00:00",
-      "last_changed_at": "2026-12-07T00:01:18+00:00",
-      "content_changed": true,
-      "error": null,
       "items_parsed": 80,
       "flag_items": 5,
       "dated_items": 80,
       "source_last_modified": "2026-12-07",
-      "source_age_days": 0,
+      "source_age_days": 1,
       "sources": [
         {
           "kind": "press feed",
           "url": "https://governor.wv.gov/rss.xml",
-          "status": "half",
-          "evidence": "Governor Morrisey Orders Flags to Half-Staff in Honor of National Pearl Harbor Remembrance Day"
+          "status": "full",
+          "evidence": null
         }
       ],
       "confidence_basis": "single-source",
-      "effective_status": "half",
-      "reason": "National Pearl Harbor Remembrance Day",
-      "reason_source": "federal",
-      "scope": "full-day",
-      "federal": {
-        "status": "half",
-        "scope": "full-day",
-        "reason": "National Pearl Harbor Remembrance Day",
-        "detail": "Honoring the individuals who died as a result of their service at Pearl Harbor on December 7, 1941.",
-        "authority": "statute",
-        "citation": "36 U.S.C. \u00a7 129(b)",
-        "source_url": null,
-        "start_date": "2026-12-07",
-        "end_date": "2026-12-07",
-        "observance": "pearl-harbor-remembrance-day:2026-12-07",
-        "_changed": false
-      },
-      "changed": false,
-      "authority": "governor"
+      "effective_status": "full",
+      "reason": null,
+      "reason_source": null,
+      "scope": null,
+      "changed": true,
+      "authority": null
     },
     "WY": {
       "state": "Wyoming",
@@ -2762,8 +2032,8 @@
       "state_status": "full",
       "state_order": null,
       "source_url": "https://public.govdelivery.com/accounts/WYGOV/subscriber/new",
-      "checked_at": "2026-12-07T22:26:45+00:00",
-      "last_changed_at": "2026-12-07T00:01:18+00:00",
+      "checked_at": "2026-12-08T07:49:15+00:00",
+      "last_changed_at": "2026-12-08T07:49:15+00:00",
       "content_changed": false,
       "error": null,
       "channel_last_heard": "2026-10-15",
@@ -2782,34 +2052,21 @@
         }
       ],
       "confidence_basis": "single-source",
-      "effective_status": "half",
-      "reason": "National Pearl Harbor Remembrance Day",
-      "reason_source": "federal",
-      "scope": "full-day",
-      "federal": {
-        "status": "half",
-        "scope": "full-day",
-        "reason": "National Pearl Harbor Remembrance Day",
-        "detail": "Honoring the individuals who died as a result of their service at Pearl Harbor on December 7, 1941.",
-        "authority": "statute",
-        "citation": "36 U.S.C. \u00a7 129(b)",
-        "source_url": null,
-        "start_date": "2026-12-07",
-        "end_date": "2026-12-07",
-        "observance": "pearl-harbor-remembrance-day:2026-12-07",
-        "_changed": false
-      },
-      "changed": false,
+      "effective_status": "full",
+      "reason": null,
+      "reason_source": null,
+      "scope": null,
+      "changed": true,
       "authority": null
     }
   },
   "meta": {
-    "covered": 44,
-    "answered": 38,
+    "covered": 45,
+    "answered": 39,
     "not_covered": 5,
     "stale": 0,
-    "frozen": 2,
-    "errors": 13,
+    "frozen": 1,
+    "errors": 12,
     "total": 51
   }
 }

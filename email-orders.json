@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T22:26:13+00:00",
+  "generated_at": "2026-12-08T07:48:47+00:00",
   "orders": {
     "AZ": {
       "state_code": "AZ",
@@ -116,7 +116,7 @@
   },
   "unattributed_senders": {
     "flagsexpress.com": {
-      "count": 11,
+      "count": 12,
       "subjects": [
         "Wyoming - Half-Staff Alert - Frank Prevedel",
         "\u201cMary Had a Little Lamb\u201d and Thanksgiving?",
@@ -128,7 +128,8 @@
         "Massachusetts - Half-Staff Alert - William A. Gervais, Jr.",
         "Florida - Half-Staff Alert - Naval Air Station Pensacola Remembrance D",
         "Iowa - Half-Staff Alert - Steve Olson",
-        "Michigan - Half-Staff Alert - Glenn Anderson"
+        "Michigan - Half-Staff Alert - Glenn Anderson",
+        "Alaska - Half-Staff Alert - Ken Lancaster"
       ],
       "senders": [
         "halfstaff@flagsexpress.com"

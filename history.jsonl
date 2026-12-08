@@ -1656,3 +1656,41 @@
 {"at": "2026-12-07T00:01:25+00:00", "state": "OH", "status": "half", "reason": "National Pearl Harbor Remembrance Day", "reason_source": "federal", "start_date": "2026-12-07", "end_date": "2026-12-07"}
 {"at": "2026-12-07T00:01:25+00:00", "state": "NJ", "status": "half", "reason": "National Pearl Harbor Remembrance Day", "reason_source": "federal", "start_date": "2026-12-07", "end_date": "2026-12-07"}
 {"at": "2026-12-07T00:01:25+00:00", "state": "IN", "status": "half", "reason": "National Pearl Harbor Remembrance Day", "reason_source": "federal", "start_date": "2026-12-07", "end_date": "2026-12-07"}
+{"at": "2026-12-08T07:49:17+00:00", "state": "CA", "status": "full", "reason": null, "reason_source": null, "start_date": null, "end_date": null}
+{"at": "2026-12-08T07:49:17+00:00", "state": "AR", "status": "full", "reason": null, "reason_source": null, "start_date": null, "end_date": null}
+{"at": "2026-12-08T07:49:17+00:00", "state": "AK", "status": "full", "reason": null, "reason_source": null, "start_date": null, "end_date": null}
+{"at": "2026-12-08T07:49:17+00:00", "state": "GA", "status": "full", "reason": null, "reason_source": null, "start_date": null, "end_date": null}
+{"at": "2026-12-08T07:49:17+00:00", "state": "LA", "status": "full", "reason": null, "reason_source": null, "start_date": null, "end_date": null}
+{"at": "2026-12-08T07:49:17+00:00", "state": "KS", "status": "full", "reason": null, "reason_source": null, "start_date": null, "end_date": null}
+{"at": "2026-12-08T07:49:17+00:00", "state": "MD", "status": "full", "reason": null, "reason_source": null, "start_date": null, "end_date": null}
+{"at": "2026-12-08T07:49:17+00:00", "state": "ME", "status": "full", "reason": null, "reason_source": null, "start_date": null, "end_date": null}
+{"at": "2026-12-08T07:49:17+00:00", "state": "FL", "status": "full", "reason": null, "reason_source": null, "start_date": null, "end_date": null}
+{"at": "2026-12-08T07:49:17+00:00", "state": "KY", "status": "full", "reason": null, "reason_source": null, "start_date": null, "end_date": null}
+{"at": "2026-12-08T07:49:17+00:00", "state": "IN", "status": "full", "reason": null, "reason_source": null, "start_date": null, "end_date": null}
+{"at": "2026-12-08T07:49:17+00:00", "state": "NC", "status": "full", "reason": null, "reason_source": null, "start_date": null, "end_date": null}
+{"at": "2026-12-08T07:49:17+00:00", "state": "MI", "status": "full", "reason": null, "reason_source": null, "start_date": null, "end_date": null}
+{"at": "2026-12-08T07:49:17+00:00", "state": "AZ", "status": "full", "reason": null, "reason_source": null, "start_date": null, "end_date": null}
+{"at": "2026-12-08T07:49:17+00:00", "state": "NE", "status": "full", "reason": null, "reason_source": null, "start_date": null, "end_date": null}
+{"at": "2026-12-08T07:49:17+00:00", "state": "CT", "status": "full", "reason": null, "reason_source": null, "start_date": null, "end_date": null}
+{"at": "2026-12-08T07:49:17+00:00", "state": "DE", "status": "full", "reason": null, "reason_source": null, "start_date": null, "end_date": null}
+{"at": "2026-12-08T07:49:17+00:00", "state": "ND", "status": "full", "reason": null, "reason_source": null, "start_date": null, "end_date": null}
+{"at": "2026-12-08T07:49:17+00:00", "state": "MT", "status": "full", "reason": null, "reason_source": null, "start_date": null, "end_date": null}
+{"at": "2026-12-08T07:49:17+00:00", "state": "OK", "status": "full", "reason": null, "reason_source": null, "start_date": null, "end_date": null}
+{"at": "2026-12-08T07:49:17+00:00", "state": "NJ", "status": "full", "reason": null, "reason_source": null, "start_date": null, "end_date": null}
+{"at": "2026-12-08T07:49:17+00:00", "state": "NV", "status": "full", "reason": null, "reason_source": null, "start_date": null, "end_date": null}
+{"at": "2026-12-08T07:49:17+00:00", "state": "MS", "status": "full", "reason": null, "reason_source": null, "start_date": null, "end_date": null}
+{"at": "2026-12-08T07:49:17+00:00", "state": "SD", "status": "full", "reason": null, "reason_source": null, "start_date": null, "end_date": null}
+{"at": "2026-12-08T07:49:17+00:00", "state": "NM", "status": "full", "reason": null, "reason_source": null, "start_date": null, "end_date": null}
+{"at": "2026-12-08T07:49:17+00:00", "state": "RI", "status": "full", "reason": null, "reason_source": null, "start_date": null, "end_date": null}
+{"at": "2026-12-08T07:49:17+00:00", "state": "TN", "status": "full", "reason": null, "reason_source": null, "start_date": null, "end_date": null}
+{"at": "2026-12-08T07:49:17+00:00", "state": "PA", "status": "full", "reason": null, "reason_source": null, "start_date": null, "end_date": null}
+{"at": "2026-12-08T07:49:17+00:00", "state": "HI", "status": "full", "reason": null, "reason_source": null, "start_date": null, "end_date": null}
+{"at": "2026-12-08T07:49:17+00:00", "state": "VT", "status": "full", "reason": null, "reason_source": null, "start_date": null, "end_date": null}
+{"at": "2026-12-08T07:49:17+00:00", "state": "ID", "status": "full", "reason": null, "reason_source": null, "start_date": null, "end_date": null}
+{"at": "2026-12-08T07:49:17+00:00", "state": "WV", "status": "full", "reason": null, "reason_source": null, "start_date": null, "end_date": null}
+{"at": "2026-12-08T07:49:17+00:00", "state": "SC", "status": "full", "reason": null, "reason_source": null, "start_date": null, "end_date": null}
+{"at": "2026-12-08T07:49:17+00:00", "state": "TX", "status": "full", "reason": null, "reason_source": null, "start_date": null, "end_date": null}
+{"at": "2026-12-08T07:49:17+00:00", "state": "WY", "status": "full", "reason": null, "reason_source": null, "start_date": null, "end_date": null}
+{"at": "2026-12-08T07:49:17+00:00", "state": "WA", "status": "full", "reason": null, "reason_source": null, "start_date": null, "end_date": null}
+{"at": "2026-12-08T07:49:17+00:00", "state": "OH", "status": "full", "reason": null, "reason_source": null, "start_date": null, "end_date": null}
+{"at": "2026-12-08T07:49:17+00:00", "state": "OR", "status": "full", "reason": null, "reason_source": null, "start_date": null, "end_date": null}
