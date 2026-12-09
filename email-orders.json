@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T19:58:42+00:00",
+  "generated_at": "2026-12-09T04:36:52+00:00",
   "orders": {
     "AZ": {
       "state_code": "AZ",
@@ -116,10 +116,8 @@
   },
   "unattributed_senders": {
     "flagsexpress.com": {
-      "count": 13,
+      "count": 12,
       "subjects": [
-        "Wyoming - Half-Staff Alert - Frank Prevedel",
-        "\u201cMary Had a Little Lamb\u201d and Thanksgiving?",
         "West Virginia - Half-Staff Alert - Sarah Beckstrom and Andrew Wolfe",
         "Wisconsin - Half-Staff Alert - Kenneth Mace Gift",
         "Pearl Harbor Day: Why Does a Flag Still Fly from USS Arizona?",
@@ -130,7 +128,8 @@
         "Iowa - Half-Staff Alert - Steve Olson",
         "Michigan - Half-Staff Alert - Glenn Anderson",
         "Alaska - Half-Staff Alert - Ken Lancaster",
-        "Why did Philadelphia hold a funeral for George Washington?"
+        "Why did Philadelphia hold a funeral for George Washington?",
+        "Update - New York - Half-Staff Alert - Andrea Stewart-Cousins"
       ],
       "senders": [
         "halfstaff@flagsexpress.com"

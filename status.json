@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T19:59:16+00:00",
-  "date": "2026-12-08",
+  "generated_at": "2026-12-09T04:37:22+00:00",
+  "date": "2026-12-09",
   "federal": null,
   "federal_check": "ok",
   "states": {
@@ -10,22 +10,34 @@
       "coverage": "covered",
       "ingest_mode": "diff",
       "confidence": "high",
-      "state_status": "unknown",
-      "state_order": null,
+      "state_status": "full",
+      "state_order": {
+        "title": null,
+        "url": "https://gov.alaska.gov/services/status-of-the-flag/",
+        "status": "full",
+        "authority": "unknown",
+        "evidence": "declaration: 'flag to be flown at half staff'",
+        "start_date": null,
+        "end_date": null
+      },
       "source_url": "https://gov.alaska.gov/services/status-of-the-flag/",
-      "checked_at": "2026-12-08T19:59:11+00:00",
+      "checked_at": "2026-12-09T04:37:18+00:00",
       "last_changed_at": "2026-12-08T07:49:13+00:00",
-      "content_changed": true,
-      "error": "authority unproven (unknown); not claimed as state order",
+      "content_changed": false,
+      "error": null,
       "source_last_modified": "2026-11-30",
-      "source_age_days": 8,
+      "source_age_days": 9,
       "declared": "unknown",
+      "last_expired_order": {
+        "why": "window 2026-12-08..2026-12-08",
+        "url": "https://gov.alaska.gov/services/status-of-the-flag/"
+      },
       "sources": [
         {
           "kind": "status page",
           "url": "https://gov.alaska.gov/services/status-of-the-flag/",
-          "status": "unknown",
-          "evidence": "authority unproven (unknown); not claimed as state order"
+          "status": "full",
+          "evidence": "declaration: 'flag to be flown at half staff'"
         },
         {
           "kind": "press listing",
@@ -34,13 +46,13 @@
           "evidence": "page read, but it has no press listing (0 headline-length links to this site) - likely navigation only; not read as full staff"
         }
       ],
-      "confidence_basis": "no source answered",
-      "effective_status": "unknown",
+      "confidence_basis": "single-source",
+      "effective_status": "full",
       "reason": null,
       "reason_source": null,
       "scope": null,
       "changed": false,
-      "authority": null
+      "authority": "unknown"
     },
     "AL": {
       "state": "Alabama",
@@ -51,19 +63,19 @@
       "state_status": "unknown",
       "state_order": null,
       "source_url": "https://governor.alabama.gov/flag-status/",
-      "checked_at": "2026-12-08T19:59:11+00:00",
+      "checked_at": "2026-12-09T04:37:18+00:00",
       "last_changed_at": "2026-12-07T00:01:15+00:00",
       "content_changed": false,
-      "error": "source appears frozen: newest date on page is 2019-12-10 (2555d old) - not trusted",
+      "error": "source appears frozen: newest date on page is 2019-12-10 (2556d old) - not trusted",
       "source_last_modified": "2019-12-10",
-      "source_age_days": 2555,
+      "source_age_days": 2556,
       "declared": "full",
       "sources": [
         {
           "kind": "status page",
           "url": "https://governor.alabama.gov/flag-status/",
           "status": "unknown",
-          "evidence": "source appears frozen: newest date on page is 2019-12-10 (2555d old) - not trusted"
+          "evidence": "source appears frozen: newest date on page is 2019-12-10 (2556d old) - not trusted"
         },
         {
           "kind": "press listing",
@@ -89,13 +101,13 @@
       "state_status": "full",
       "state_order": null,
       "source_url": "https://governor.arkansas.gov/newsroom/",
-      "checked_at": "2026-12-08T19:59:11+00:00",
+      "checked_at": "2026-12-09T04:37:18+00:00",
       "last_changed_at": "2026-12-08T07:49:13+00:00",
-      "content_changed": false,
+      "content_changed": true,
       "error": null,
-      "listing_evidence": "7 headline-length links to this site",
+      "listing_evidence": "11 headline-length links to this site",
       "last_expired_order": null,
-      "items_parsed": 33,
+      "items_parsed": 108,
       "flag_items": 0,
       "dated_items": 0,
       "sources": [
@@ -123,17 +135,17 @@
       "state_status": "full",
       "state_order": null,
       "source_url": "https://az.gov/half-staff-notices",
-      "checked_at": "2026-12-08T19:59:11+00:00",
+      "checked_at": "2026-12-09T04:37:18+00:00",
       "last_changed_at": "2026-12-08T07:49:13+00:00",
       "content_changed": null,
       "error": null,
-      "consecutive_errors": 5133,
+      "consecutive_errors": 5134,
       "sources": [
         {
           "kind": "status page",
           "url": "https://az.gov/half-staff-notices",
           "status": "unknown",
-          "evidence": "HTTP 403; unreadable since 2026-10-16 (53d, 5133 consecutive failures)"
+          "evidence": "HTTP 403; unreadable since 2026-10-16 (54d, 5134 consecutive failures)"
         },
         {
           "kind": "email bulletin",
@@ -159,7 +171,7 @@
       "state_status": "full",
       "state_order": null,
       "source_url": "https://www.gov.ca.gov/feed/",
-      "checked_at": "2026-12-08T19:59:11+00:00",
+      "checked_at": "2026-12-09T04:37:18+00:00",
       "last_changed_at": "2026-12-08T07:49:13+00:00",
       "content_changed": true,
       "error": null,
@@ -168,7 +180,7 @@
       "flag_items": 0,
       "dated_items": 10,
       "source_last_modified": "2026-12-08",
-      "source_age_days": 0,
+      "source_age_days": 1,
       "sources": [
         {
           "kind": "press feed",
@@ -194,19 +206,19 @@
       "state_status": "full",
       "state_order": null,
       "source_url": "https://governorsoffice.colorado.gov/governor/flag-status",
-      "checked_at": "2026-12-08T19:59:11+00:00",
+      "checked_at": "2026-12-09T04:37:18+00:00",
       "last_changed_at": "2026-12-08T19:59:11+00:00",
-      "content_changed": true,
+      "content_changed": false,
       "error": null,
       "source_last_modified": "2007-06-29",
-      "source_age_days": 7102,
+      "source_age_days": 7103,
       "declared": "full",
       "sources": [
         {
           "kind": "status page",
           "url": "https://governorsoffice.colorado.gov/governor/flag-status",
           "status": "unknown",
-          "evidence": "source appears frozen: newest date on page is 2007-06-29 (7102d old) - not trusted"
+          "evidence": "source appears frozen: newest date on page is 2007-06-29 (7103d old) - not trusted"
         },
         {
           "kind": "press listing",
@@ -220,7 +232,7 @@
       "reason": null,
       "reason_source": null,
       "scope": null,
-      "changed": true,
+      "changed": false,
       "authority": null
     },
     "CT": {
@@ -232,9 +244,9 @@
       "state_status": "full",
       "state_order": null,
       "source_url": "https://portal.ct.gov/governor/news/press-releases",
-      "checked_at": "2026-12-08T19:59:11+00:00",
+      "checked_at": "2026-12-09T04:37:18+00:00",
       "last_changed_at": "2026-12-08T07:49:13+00:00",
-      "content_changed": true,
+      "content_changed": false,
       "error": null,
       "listing_evidence": "10 headline-length links to this site",
       "last_expired_order": {
@@ -276,12 +288,12 @@
       "state_status": "unknown",
       "state_order": null,
       "source_url": "https://os.dc.gov/service/flag-status",
-      "checked_at": "2026-12-08T19:59:11+00:00",
+      "checked_at": "2026-12-09T04:37:18+00:00",
       "last_changed_at": "2026-12-07T00:01:15+00:00",
       "content_changed": false,
       "error": "its status page claims half-staff but it shows no dated order, and its press listing shows no order - neither is published",
       "source_last_modified": "2026-12-07",
-      "source_age_days": 1,
+      "source_age_days": 2,
       "declared": "half",
       "stale_half_claim": {
         "newest_order_date": null,
@@ -342,12 +354,12 @@
         "end_date": null
       },
       "source_url": "https://news.delaware.gov/flag-status/",
-      "checked_at": "2026-12-08T19:59:11+00:00",
+      "checked_at": "2026-12-09T04:37:18+00:00",
       "last_changed_at": "2026-12-08T07:49:13+00:00",
       "content_changed": true,
       "error": null,
       "source_last_modified": "2026-10-12",
-      "source_age_days": 57,
+      "source_age_days": 58,
       "declared": "full",
       "sources": [
         {
@@ -380,19 +392,19 @@
       "state_status": "full",
       "state_order": null,
       "source_url": "https://www.flgov.com/eog/info/flag-information",
-      "checked_at": "2026-12-08T19:59:11+00:00",
+      "checked_at": "2026-12-09T04:37:18+00:00",
       "last_changed_at": "2026-12-08T07:49:13+00:00",
-      "content_changed": true,
+      "content_changed": false,
       "error": null,
       "source_last_modified": "2026-05-28",
-      "source_age_days": 194,
+      "source_age_days": 195,
       "declared": "full",
       "sources": [
         {
           "kind": "status page",
           "url": "https://www.flgov.com/eog/info/flag-information",
           "status": "unknown",
-          "evidence": "source appears frozen: newest date on page is 2026-05-28 (194d old) - not trusted"
+          "evidence": "source appears frozen: newest date on page is 2026-05-28 (195d old) - not trusted"
         },
         {
           "kind": "press listing",
@@ -418,16 +430,16 @@
       "state_status": "full",
       "state_order": null,
       "source_url": "https://gov.ga.gov/rss.xml",
-      "checked_at": "2026-12-08T19:59:11+00:00",
+      "checked_at": "2026-12-09T04:37:18+00:00",
       "last_changed_at": "2026-12-08T07:49:13+00:00",
-      "content_changed": true,
+      "content_changed": false,
       "error": null,
       "last_expired_order": null,
       "items_parsed": 10,
       "flag_items": 0,
       "dated_items": 10,
       "source_last_modified": "2026-12-08",
-      "source_age_days": 0,
+      "source_age_days": 1,
       "sources": [
         {
           "kind": "press feed",
@@ -453,7 +465,7 @@
       "state_status": "full",
       "state_order": null,
       "source_url": "https://governor.hawaii.gov/category/newsroom/feed/",
-      "checked_at": "2026-12-08T19:59:11+00:00",
+      "checked_at": "2026-12-09T04:37:18+00:00",
       "last_changed_at": "2026-12-08T07:49:13+00:00",
       "content_changed": true,
       "error": null,
@@ -465,7 +477,7 @@
       "items_parsed": 10,
       "flag_items": 1,
       "dated_items": 10,
-      "source_last_modified": "2026-12-08",
+      "source_last_modified": "2026-12-09",
       "source_age_days": 0,
       "sources": [
         {
@@ -495,55 +507,44 @@
       "coverage": "covered",
       "ingest_mode": "feed",
       "confidence": "high",
-      "state_status": "half",
-      "state_order": {
-        "title": "Gov. Reynolds orders flags at half-staff Tuesday in honor and remembrance of Steve Olson",
-        "url": "https://governor.iowa.gov/press-release/2026-12-07/gov-reynolds-orders-flags-half-staff-tuesday-honor-and-remembrance-steve-olson",
-        "status": "half",
-        "authority": "governor",
-        "start_date": "2026-12-08",
-        "end_date": "2026-12-08",
-        "until_noon": false,
-        "status_evidence": "at half-staff",
-        "authority_evidence": "Gov. Reynolds orders",
-        "usable_as_state_order": true,
-        "dates_from": "order body",
-        "scope": "statewide",
-        "scope_evidence": "flags in Iowa",
-        "date": "2026-12-07",
-        "coverage_reason": "window 2026-12-08..2026-12-08"
-      },
+      "state_status": "full",
+      "state_order": null,
       "source_url": "https://governor.iowa.gov/news/all/all/all/rss.xml",
-      "checked_at": "2026-12-08T19:59:11+00:00",
-      "last_changed_at": "2026-12-07T00:01:16+00:00",
+      "checked_at": "2026-12-09T04:37:18+00:00",
+      "last_changed_at": "2026-12-09T04:37:18+00:00",
       "content_changed": false,
       "error": null,
+      "last_expired_order": {
+        "title": "Gov. Reynolds orders flags at half-staff Tuesday in honor and remembrance of Steve Olson",
+        "url": "https://governor.iowa.gov/press-release/2026-12-07/gov-reynolds-orders-flags-half-staff-tuesday-honor-and-remembrance-steve-olson",
+        "why": "window 2026-12-08..2026-12-08"
+      },
       "items_parsed": 10,
       "flag_items": 2,
       "dated_items": 10,
       "source_last_modified": "2026-12-07",
-      "source_age_days": 1,
+      "source_age_days": 2,
       "sources": [
         {
           "kind": "press feed",
           "url": "https://governor.iowa.gov/news/all/all/all/rss.xml",
-          "status": "half",
-          "evidence": "Gov. Reynolds orders flags at half-staff Tuesday in honor and remembrance of Steve Olson"
+          "status": "full",
+          "evidence": null
         },
         {
           "kind": "email bulletin",
           "url": "https://public.govdelivery.com/accounts/IACIO/subscriber/new?category_id=IACIO_C88",
-          "status": "half",
-          "evidence": "FLAGS: Gov. Reynolds orders flags at half-staff Tuesday in honor and remembrance of Steve Olson"
+          "status": "full",
+          "evidence": null
         }
       ],
-      "confidence_basis": "corroborated by 1 email sender and the web page",
-      "effective_status": "half",
-      "reason": "Gov. Reynolds orders flags at half-staff Tuesday in honor and remembrance of Steve Olson",
-      "reason_source": "state",
-      "scope": "full-day",
-      "changed": false,
-      "authority": "governor"
+      "confidence_basis": "corroborated by 2 independent sources",
+      "effective_status": "full",
+      "reason": null,
+      "reason_source": null,
+      "scope": null,
+      "changed": true,
+      "authority": null
     },
     "ID": {
       "state": "Idaho",
@@ -562,12 +563,12 @@
         "end_date": null
       },
       "source_url": "https://gov.idaho.gov/flag-status/",
-      "checked_at": "2026-12-08T19:59:12+00:00",
+      "checked_at": "2026-12-09T04:37:18+00:00",
       "last_changed_at": "2026-12-08T07:49:13+00:00",
-      "content_changed": true,
+      "content_changed": false,
       "error": null,
       "source_last_modified": "2026-12-08",
-      "source_age_days": 0,
+      "source_age_days": 1,
       "declared": "full",
       "sources": [
         {
@@ -600,7 +601,7 @@
       "state_status": "unknown",
       "state_order": null,
       "source_url": "https://www.illinois.gov/about/communications-opt-in.html",
-      "checked_at": "2026-12-08T19:59:12+00:00",
+      "checked_at": "2026-12-09T04:37:18+00:00",
       "last_changed_at": null,
       "content_changed": false,
       "error": "subscription pending - no flag bulletin received from this channel yet",
@@ -636,9 +637,9 @@
       "state_status": "full",
       "state_order": null,
       "source_url": "https://events.in.gov/group/gov",
-      "checked_at": "2026-12-08T19:59:12+00:00",
+      "checked_at": "2026-12-09T04:37:18+00:00",
       "last_changed_at": "2026-12-08T07:49:14+00:00",
-      "content_changed": true,
+      "content_changed": false,
       "error": null,
       "listing_evidence": "10 headline-length links to this site",
       "last_expired_order": null,
@@ -670,7 +671,7 @@
       "state_status": "full",
       "state_order": null,
       "source_url": "https://public.govdelivery.com/accounts/KSOG/subscriber/new",
-      "checked_at": "2026-12-08T19:59:12+00:00",
+      "checked_at": "2026-12-09T04:37:18+00:00",
       "last_changed_at": "2026-12-08T07:49:14+00:00",
       "content_changed": false,
       "error": null,
@@ -706,7 +707,7 @@
       "state_status": "full",
       "state_order": null,
       "source_url": "https://public.govdelivery.com/accounts/KYGOV/subscriber/new",
-      "checked_at": "2026-12-08T19:59:12+00:00",
+      "checked_at": "2026-12-09T04:37:18+00:00",
       "last_changed_at": "2026-12-08T07:49:14+00:00",
       "content_changed": false,
       "error": null,
@@ -750,7 +751,7 @@
         "end_date": null
       },
       "source_url": "https://gov.louisiana.gov/page/flag-status",
-      "checked_at": "2026-12-08T19:59:12+00:00",
+      "checked_at": "2026-12-09T04:37:18+00:00",
       "last_changed_at": "2026-12-08T07:49:14+00:00",
       "content_changed": false,
       "error": null,
@@ -788,7 +789,7 @@
       "state_status": "unknown",
       "state_order": null,
       "source_url": "https://www.mass.gov/info-details/flag-status",
-      "checked_at": "2026-12-08T19:59:12+00:00",
+      "checked_at": "2026-12-09T04:37:18+00:00",
       "last_changed_at": null,
       "content_changed": false,
       "error": "subscription pending - no flag bulletin received from this channel yet",
@@ -824,7 +825,7 @@
       "state_status": "full",
       "state_order": null,
       "source_url": "https://governor.maryland.gov/news/press-releases",
-      "checked_at": "2026-12-08T19:59:12+00:00",
+      "checked_at": "2026-12-09T04:37:18+00:00",
       "last_changed_at": "2026-12-08T07:49:14+00:00",
       "content_changed": true,
       "error": null,
@@ -858,7 +859,7 @@
       "state_status": "full",
       "state_order": null,
       "source_url": "https://www.maine.gov/governor/mills/newsroom",
-      "checked_at": "2026-12-08T19:59:12+00:00",
+      "checked_at": "2026-12-09T04:37:19+00:00",
       "last_changed_at": "2026-12-08T07:49:14+00:00",
       "content_changed": false,
       "error": null,
@@ -902,7 +903,7 @@
       "state_status": "full",
       "state_order": null,
       "source_url": "https://public.govdelivery.com/accounts/MIEOG/subscriber/new",
-      "checked_at": "2026-12-08T19:59:12+00:00",
+      "checked_at": "2026-12-09T04:37:19+00:00",
       "last_changed_at": "2026-12-08T07:49:14+00:00",
       "content_changed": false,
       "error": null,
@@ -953,7 +954,7 @@
         "coverage_reason": "order dated 2026-12-04 stated no end date; undated orders are not trusted beyond 3 days"
       },
       "source_url": "https://mn.gov/governor/rest/rss/Flags%20Half%20Staff?id=1055-63312&detailPage=/governor/newsroom/flag-status/index.jsp",
-      "checked_at": "2026-12-08T19:59:12+00:00",
+      "checked_at": "2026-12-09T04:37:19+00:00",
       "last_changed_at": "2026-12-04T21:45:41+00:00",
       "content_changed": false,
       "error": "order dated 2026-12-04 stated no end date; undated orders are not trusted beyond 3 days",
@@ -961,7 +962,7 @@
       "flag_items": 10,
       "dated_items": 10,
       "source_last_modified": "2026-12-04",
-      "source_age_days": 4,
+      "source_age_days": 5,
       "sources": [
         {
           "kind": "press feed",
@@ -993,7 +994,7 @@
       "state_status": "unknown",
       "state_order": null,
       "source_url": "https://oa.mo.gov/facilities/facilities-operations/flag-display/flag-notifications",
-      "checked_at": "2026-12-08T19:59:13+00:00",
+      "checked_at": "2026-12-09T04:37:19+00:00",
       "last_changed_at": "2026-12-07T00:01:17+00:00",
       "content_changed": false,
       "error": "its press listing claims half-staff but the order could not be confirmed (order found and current, but it does not say whether it is statewide (no scope s), and its email bulletin shows no order - neither is published",
@@ -1001,7 +1002,7 @@
       "flag_items": 17,
       "dated_items": 16,
       "source_last_modified": "2026-12-07",
-      "source_age_days": 1,
+      "source_age_days": 2,
       "sources": [
         {
           "kind": "press listing",
@@ -1057,12 +1058,12 @@
         "end_date": null
       },
       "source_url": "https://governorreeves.ms.gov/flag-status/",
-      "checked_at": "2026-12-08T19:59:13+00:00",
+      "checked_at": "2026-12-09T04:37:19+00:00",
       "last_changed_at": "2026-12-08T07:49:14+00:00",
-      "content_changed": false,
+      "content_changed": true,
       "error": null,
       "source_last_modified": "2026-09-18",
-      "source_age_days": 81,
+      "source_age_days": 82,
       "declared": "full",
       "sources": [
         {
@@ -1095,11 +1096,11 @@
       "state_status": "full",
       "state_order": null,
       "source_url": "https://news.mt.gov/Governors-Office",
-      "checked_at": "2026-12-08T19:59:00+00:00",
+      "checked_at": "2026-12-09T04:37:07+00:00",
       "last_changed_at": "2026-12-08T07:49:06+00:00",
-      "content_changed": true,
+      "content_changed": false,
       "error": null,
-      "rendered_at": "2026-12-08T19:59:00+00:00",
+      "rendered_at": "2026-12-09T04:37:07+00:00",
       "listing_evidence": "10 dated cards",
       "last_expired_order": null,
       "items_parsed": 14,
@@ -1116,7 +1117,7 @@
           "kind": "status page",
           "url": "https://governor.mt.gov/flag-status",
           "status": "unknown",
-          "evidence": "HTTP 403; unreadable since 2026-11-19 (19d, 1829 consecutive failures)"
+          "evidence": "HTTP 403; unreadable since 2026-11-19 (20d, 1830 consecutive failures)"
         }
       ],
       "confidence_basis": "single-source",
@@ -1136,7 +1137,7 @@
       "state_status": "full",
       "state_order": null,
       "source_url": "https://governor.nc.gov/news/feed",
-      "checked_at": "2026-12-08T19:59:13+00:00",
+      "checked_at": "2026-12-09T04:37:19+00:00",
       "last_changed_at": "2026-12-08T07:49:14+00:00",
       "content_changed": true,
       "error": null,
@@ -1145,7 +1146,7 @@
       "flag_items": 0,
       "dated_items": 10,
       "source_last_modified": "2026-12-08",
-      "source_age_days": 0,
+      "source_age_days": 1,
       "sources": [
         {
           "kind": "press feed",
@@ -1171,7 +1172,7 @@
       "state_status": "full",
       "state_order": null,
       "source_url": "https://www.governor.nd.gov/rss/news",
-      "checked_at": "2026-12-08T19:59:13+00:00",
+      "checked_at": "2026-12-09T04:37:19+00:00",
       "last_changed_at": "2026-12-08T07:49:14+00:00",
       "content_changed": false,
       "error": null,
@@ -1180,7 +1181,7 @@
       "flag_items": 0,
       "dated_items": 10,
       "source_last_modified": "2026-12-03",
-      "source_age_days": 5,
+      "source_age_days": 6,
       "sources": [
         {
           "kind": "press feed",
@@ -1206,7 +1207,7 @@
       "state_status": "full",
       "state_order": null,
       "source_url": "https://governor.nebraska.gov/press-releases",
-      "checked_at": "2026-12-08T19:59:13+00:00",
+      "checked_at": "2026-12-09T04:37:19+00:00",
       "last_changed_at": "2026-12-08T07:49:14+00:00",
       "content_changed": false,
       "error": null,
@@ -1244,7 +1245,7 @@
       "state_status": "unknown",
       "state_order": null,
       "source_url": "https://maillist.nh.gov/list/nhgov/?p=subscribe&id=6",
-      "checked_at": "2026-12-08T19:59:13+00:00",
+      "checked_at": "2026-12-09T04:37:19+00:00",
       "last_changed_at": null,
       "content_changed": false,
       "error": "subscription pending - no flag bulletin received from this channel yet",
@@ -1280,9 +1281,9 @@
       "state_status": "full",
       "state_order": null,
       "source_url": "https://www.nj.gov/governor/news/2026/approved/news_archive.shtml",
-      "checked_at": "2026-12-08T19:59:13+00:00",
+      "checked_at": "2026-12-09T04:37:19+00:00",
       "last_changed_at": "2026-12-08T07:49:14+00:00",
-      "content_changed": true,
+      "content_changed": false,
       "error": null,
       "last_expired_order": {
         "title": "Governor Sherrill Announces Flags Will Fly at Half-Staff in Honor of Officer Evan Sands \"Officer Evan Sands exemplified the highest ideals of duty and public service. A devoted husband, father, and po",
@@ -1293,7 +1294,7 @@
       "flag_items": 6,
       "dated_items": 6,
       "source_last_modified": "2026-12-07",
-      "source_age_days": 1,
+      "source_age_days": 2,
       "sources": [
         {
           "kind": "press listing",
@@ -1325,9 +1326,9 @@
       "state_status": "full",
       "state_order": null,
       "source_url": "https://governor.nm.gov/newsroom",
-      "checked_at": "2026-12-08T19:59:13+00:00",
+      "checked_at": "2026-12-09T04:37:19+00:00",
       "last_changed_at": "2026-12-08T07:49:14+00:00",
-      "content_changed": true,
+      "content_changed": false,
       "error": null,
       "listing_evidence": "10 headline-length links to this site",
       "last_expired_order": null,
@@ -1367,11 +1368,11 @@
         "end_date": null
       },
       "source_url": "https://www.gov.nv.gov/constituent-services/flag-status/",
-      "checked_at": "2026-12-08T19:59:13+00:00",
+      "checked_at": "2026-12-09T04:37:19+00:00",
       "last_changed_at": "2026-12-08T07:49:15+00:00",
       "content_changed": true,
       "error": null,
-      "source_last_modified": "2026-12-08",
+      "source_last_modified": "2026-12-09",
       "source_age_days": 0,
       "declared": "unknown",
       "sources": [
@@ -1405,11 +1406,11 @@
       "state_status": "unknown",
       "state_order": null,
       "source_url": "https://www.governor.ny.gov/news",
-      "checked_at": "2026-12-08T19:59:13+00:00",
+      "checked_at": "2026-12-09T04:37:20+00:00",
       "last_changed_at": null,
       "content_changed": null,
       "error": "HTTP 403",
-      "consecutive_errors": 7342,
+      "consecutive_errors": 7343,
       "sources": [
         {
           "kind": "press listing",
@@ -1443,12 +1444,12 @@
         "end_date": null
       },
       "source_url": "https://governor.ohio.gov/flag-honors",
-      "checked_at": "2026-12-08T19:59:13+00:00",
+      "checked_at": "2026-12-09T04:37:20+00:00",
       "last_changed_at": "2026-12-08T07:49:15+00:00",
-      "content_changed": true,
+      "content_changed": false,
       "error": null,
       "source_last_modified": "2026-12-07",
-      "source_age_days": 1,
+      "source_age_days": 2,
       "declared": "full",
       "sources": [
         {
@@ -1481,11 +1482,11 @@
       "state_status": "full",
       "state_order": null,
       "source_url": "https://oklahoma.gov/governor/newsroom.html",
-      "checked_at": "2026-12-08T19:59:06+00:00",
+      "checked_at": "2026-12-09T04:37:13+00:00",
       "last_changed_at": "2026-12-08T07:49:08+00:00",
       "content_changed": false,
       "error": null,
-      "rendered_at": "2026-12-08T19:59:06+00:00",
+      "rendered_at": "2026-12-09T04:37:13+00:00",
       "listing_evidence": "10 dated cards",
       "last_expired_order": null,
       "items_parsed": 10,
@@ -1516,9 +1517,9 @@
       "state_status": "full",
       "state_order": null,
       "source_url": "https://apps.oregon.gov/oregon-newsroom/OR/GOV/Posts",
-      "checked_at": "2026-12-08T19:59:13+00:00",
+      "checked_at": "2026-12-09T04:37:20+00:00",
       "last_changed_at": "2026-12-08T07:49:15+00:00",
-      "content_changed": true,
+      "content_changed": false,
       "error": null,
       "listing_evidence": "11 headline-length links to this site",
       "last_expired_order": {
@@ -1562,7 +1563,7 @@
         "end_date": null
       },
       "source_url": "https://www.pa.gov/agencies/dgs/flag-notices.html",
-      "checked_at": "2026-12-08T19:59:13+00:00",
+      "checked_at": "2026-12-09T04:37:20+00:00",
       "last_changed_at": "2026-12-08T07:49:15+00:00",
       "content_changed": false,
       "error": null,
@@ -1600,7 +1601,7 @@
       "state_status": "full",
       "state_order": null,
       "source_url": "https://governor.ri.gov/press-releases.xml",
-      "checked_at": "2026-12-08T19:59:13+00:00",
+      "checked_at": "2026-12-09T04:37:20+00:00",
       "last_changed_at": "2026-12-08T07:49:15+00:00",
       "content_changed": false,
       "error": null,
@@ -1613,7 +1614,7 @@
       "flag_items": 2,
       "dated_items": 6,
       "source_last_modified": "2026-12-03",
-      "source_age_days": 5,
+      "source_age_days": 6,
       "sources": [
         {
           "kind": "press feed",
@@ -1639,9 +1640,9 @@
       "state_status": "full",
       "state_order": null,
       "source_url": "https://governor.sc.gov/news",
-      "checked_at": "2026-12-08T19:59:13+00:00",
+      "checked_at": "2026-12-09T04:37:20+00:00",
       "last_changed_at": "2026-12-08T07:49:15+00:00",
-      "content_changed": true,
+      "content_changed": false,
       "error": null,
       "listing_evidence": "18 headline-length links to this site",
       "last_expired_order": null,
@@ -1673,11 +1674,11 @@
       "state_status": "full",
       "state_order": null,
       "source_url": "https://governor.sd.gov/news/press-releases.aspx",
-      "checked_at": "2026-12-08T19:59:10+00:00",
+      "checked_at": "2026-12-09T04:37:16+00:00",
       "last_changed_at": "2026-12-08T07:49:13+00:00",
-      "content_changed": true,
+      "content_changed": false,
       "error": null,
-      "rendered_at": "2026-12-08T19:59:10+00:00",
+      "rendered_at": "2026-12-09T04:37:16+00:00",
       "listing_evidence": "50 dated cards",
       "last_expired_order": null,
       "items_parsed": 51,
@@ -1707,11 +1708,12 @@
       "confidence": "medium",
       "state_status": "full",
       "state_order": null,
-      "source_url": "https://www.tn.gov/governor/news.html",
-      "checked_at": "2026-12-08T19:59:13+00:00",
+      "source_url": "https://www.tn.gov/governor/news",
+      "checked_at": "2026-12-09T04:37:20+00:00",
       "last_changed_at": "2026-12-08T07:49:15+00:00",
       "content_changed": false,
       "error": null,
+      "used_alternate_url": true,
       "listing_evidence": "12 headline-length links to this site",
       "last_expired_order": null,
       "items_parsed": 60,
@@ -1720,7 +1722,7 @@
       "sources": [
         {
           "kind": "press listing",
-          "url": "https://www.tn.gov/governor/news.html",
+          "url": "https://www.tn.gov/governor/news",
           "status": "full",
           "evidence": null
         }
@@ -1750,7 +1752,7 @@
         "end_date": null
       },
       "source_url": "https://gov.texas.gov/flag-status",
-      "checked_at": "2026-12-08T19:59:14+00:00",
+      "checked_at": "2026-12-09T04:37:20+00:00",
       "last_changed_at": "2026-12-08T07:49:15+00:00",
       "content_changed": false,
       "error": null,
@@ -1788,12 +1790,12 @@
       "state_status": "unknown",
       "state_order": null,
       "source_url": "https://governor.utah.gov/flag-status",
-      "checked_at": "2026-12-08T19:59:14+00:00",
+      "checked_at": "2026-12-09T04:37:20+00:00",
       "last_changed_at": "2026-12-07T00:01:18+00:00",
       "content_changed": false,
       "error": "page still declares half-staff, but the order it lists ended 2026-08-28",
       "source_last_modified": "2026-12-04",
-      "source_age_days": 4,
+      "source_age_days": 5,
       "declared": "unknown",
       "last_expired_order": {
         "why": "listed order ended 2026-08-28",
@@ -1838,12 +1840,12 @@
         "end_date": null
       },
       "source_url": "https://www.governor.virginia.gov/constituent-services/flag-information/",
-      "checked_at": "2026-12-08T19:59:14+00:00",
+      "checked_at": "2026-12-09T04:37:20+00:00",
       "last_changed_at": "2026-12-08T19:59:14+00:00",
-      "content_changed": true,
+      "content_changed": false,
       "error": null,
       "source_last_modified": "2026-12-08",
-      "source_age_days": 0,
+      "source_age_days": 1,
       "declared": "full",
       "sources": [
         {
@@ -1858,7 +1860,7 @@
       "reason": null,
       "reason_source": null,
       "scope": null,
-      "changed": true,
+      "changed": false,
       "authority": "governor"
     },
     "VT": {
@@ -1870,16 +1872,16 @@
       "state_status": "full",
       "state_order": null,
       "source_url": "https://governor.vermont.gov/taxonomy/term/3/feed",
-      "checked_at": "2026-12-08T19:59:14+00:00",
+      "checked_at": "2026-12-09T04:37:20+00:00",
       "last_changed_at": "2026-12-08T07:49:15+00:00",
-      "content_changed": true,
+      "content_changed": false,
       "error": null,
       "last_expired_order": null,
       "items_parsed": 10,
       "flag_items": 0,
       "dated_items": 10,
       "source_last_modified": "2026-12-08",
-      "source_age_days": 0,
+      "source_age_days": 1,
       "sources": [
         {
           "kind": "press feed",
@@ -1905,7 +1907,7 @@
       "state_status": "full",
       "state_order": null,
       "source_url": "https://governor.wa.gov/rss.xml",
-      "checked_at": "2026-12-08T19:59:14+00:00",
+      "checked_at": "2026-12-09T04:37:20+00:00",
       "last_changed_at": "2026-12-08T07:49:15+00:00",
       "content_changed": true,
       "error": null,
@@ -1914,7 +1916,7 @@
       "flag_items": 0,
       "dated_items": 10,
       "source_last_modified": "2026-12-08",
-      "source_age_days": 0,
+      "source_age_days": 1,
       "sources": [
         {
           "kind": "press feed",
@@ -1940,7 +1942,7 @@
       "state_status": "unknown",
       "state_order": null,
       "source_url": "https://service.govdelivery.com/accounts/WIDMA/subscriber/new?topic_id=WIDMA_17",
-      "checked_at": "2026-12-08T19:59:14+00:00",
+      "checked_at": "2026-12-09T04:37:20+00:00",
       "last_changed_at": "2026-12-07T00:01:18+00:00",
       "content_changed": false,
       "error": "subscription pending - no flag bulletin received from this channel yet",
@@ -1970,7 +1972,7 @@
       "state_status": "full",
       "state_order": null,
       "source_url": "https://governor.wv.gov/rss.xml",
-      "checked_at": "2026-12-08T19:59:14+00:00",
+      "checked_at": "2026-12-09T04:37:20+00:00",
       "last_changed_at": "2026-12-08T07:49:15+00:00",
       "content_changed": true,
       "error": null,
@@ -1990,7 +1992,7 @@
       "flag_items": 5,
       "dated_items": 80,
       "source_last_modified": "2026-12-08",
-      "source_age_days": 0,
+      "source_age_days": 1,
       "sources": [
         {
           "kind": "press feed",
@@ -2016,7 +2018,7 @@
       "state_status": "full",
       "state_order": null,
       "source_url": "https://public.govdelivery.com/accounts/WYGOV/subscriber/new",
-      "checked_at": "2026-12-08T19:59:14+00:00",
+      "checked_at": "2026-12-09T04:37:20+00:00",
       "last_changed_at": "2026-12-08T07:49:15+00:00",
       "content_changed": false,
       "error": null,
@@ -2046,11 +2048,11 @@
   },
   "meta": {
     "covered": 45,
-    "answered": 40,
+    "answered": 41,
     "not_covered": 5,
     "stale": 0,
     "frozen": 1,
-    "errors": 11,
+    "errors": 10,
     "total": 51
   }
 }
