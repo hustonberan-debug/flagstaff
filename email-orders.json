@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T18:39:53+00:00",
+  "generated_at": "2026-12-10T08:02:06+00:00",
   "orders": {
     "AZ": {
       "state_code": "AZ",
@@ -115,10 +115,21 @@
     "ME": "2026-10-25"
   },
   "unattributed_senders": {
-    "flagsexpress.com": {
-      "count": 12,
+    "service.govdelivery.com": {
+      "count": 3,
       "subjects": [
-        "West Virginia - Half-Staff Alert - Sarah Beckstrom and Andrew Wolfe",
+        "NEW Flag-Lowering Order - Executive Order #307 Gov. Evers Orders Flags",
+        "NEW Flag-Lowering Order - Executive Order #308 Gov. Evers Orders Flags",
+        "Flags to Fly at Half-Staff for Pearl Harbor Remembrance Day"
+      ],
+      "senders": [
+        "dma_wi@service.govdelivery.com",
+        "govnebraska@service.govdelivery.com"
+      ]
+    },
+    "flagsexpress.com": {
+      "count": 11,
+      "subjects": [
         "Wisconsin - Half-Staff Alert - Kenneth Mace Gift",
         "Pearl Harbor Day: Why Does a Flag Still Fly from USS Arizona?",
         "Rhode Island - Half-Staff Alert - Paul MacDonald",
@@ -133,18 +144,6 @@
       ],
       "senders": [
         "halfstaff@flagsexpress.com"
-      ]
-    },
-    "service.govdelivery.com": {
-      "count": 3,
-      "subjects": [
-        "NEW Flag-Lowering Order - Executive Order #307 Gov. Evers Orders Flags",
-        "NEW Flag-Lowering Order - Executive Order #308 Gov. Evers Orders Flags",
-        "Flags to Fly at Half-Staff for Pearl Harbor Remembrance Day"
-      ],
-      "senders": [
-        "dma_wi@service.govdelivery.com",
-        "govnebraska@service.govdelivery.com"
       ]
     }
   },
