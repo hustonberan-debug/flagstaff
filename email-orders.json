@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T17:32:33+00:00",
+  "generated_at": "2026-12-12T09:06:13+00:00",
   "orders": {
     "AZ": {
       "state_code": "AZ",
@@ -128,7 +128,7 @@
       ]
     },
     "flagsexpress.com": {
-      "count": 12,
+      "count": 13,
       "subjects": [
         "Wisconsin - Half-Staff Alert - Kenneth Mace Gift",
         "Pearl Harbor Day: Why Does a Flag Still Fly from USS Arizona?",
@@ -141,7 +141,8 @@
         "Alaska - Half-Staff Alert - Ken Lancaster",
         "Why did Philadelphia hold a funeral for George Washington?",
         "Update - New York - Half-Staff Alert - Andrea Stewart-Cousins",
-        "New Jersey - Half-Staff Alert - Evan Sands"
+        "New Jersey - Half-Staff Alert - Evan Sands",
+        "Connecticut - Half-Staff Alert - Sandy Hook Remembrance"
       ],
       "senders": [
         "halfstaff@flagsexpress.com"
