@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-15T16:54:51+00:00",
+  "generated_at": "2026-12-16T07:51:05+00:00",
   "orders": {
     "AZ": {
       "state_code": "AZ",
       "identified_by": "sender domain azdoa.gov, dkim=pass azdoa.gov",
       "status": "half",
       "authority": "governor",
-      "subject": "Gov. Hobbs Orders Flags to Half-Staff for the 85th Anniversary of the\r\n Attack on Pearl Harbor",
+      "subject": "Gov. Hobbs Orders Flags to Half-Staff for Navajo Code Talker Thomas\r\n H. Begay",
       "from": "Half-Staff Notification <communications@azdoa.gov>",
-      "sent_date": "2026-12-03",
-      "start_date": "2026-12-07",
-      "end_date": "2026-12-07",
+      "sent_date": "2026-12-15",
+      "start_date": "2026-12-16",
+      "end_date": "2026-12-16",
       "until_noon": false,
       "evidence": "to Half-Staff",
       "scope": "statewide",
@@ -98,7 +98,7 @@
     "MO": "2026-12-07",
     "WY": "2026-09-10",
     "KS": "2026-12-04",
-    "AZ": "2026-12-03",
+    "AZ": "2026-12-15",
     "IA": "2026-12-07",
     "ME": "2026-10-25"
   },
@@ -107,7 +107,7 @@
     "MI": "2026-12-07",
     "KS": "2026-12-04",
     "KY": "2026-12-04",
-    "AZ": "2026-12-03",
+    "AZ": "2026-12-15",
     "WI": "2026-09-15",
     "MO": "2026-12-07",
     "OR": "2026-09-23",
@@ -118,7 +118,6 @@
     "flagsexpress.com": {
       "count": 14,
       "subjects": [
-        "Pearl Harbor Day: Why Does a Flag Still Fly from USS Arizona?",
         "Rhode Island - Half-Staff Alert - Paul MacDonald",
         "Missouri - Half-Staff Alert - Joshua Phillip Kerr",
         "Massachusetts - Half-Staff Alert - William A. Gervais, Jr.",
@@ -131,7 +130,8 @@
         "New Jersey - Half-Staff Alert - Evan Sands",
         "Connecticut - Half-Staff Alert - Sandy Hook Remembrance",
         "Ohio - Half-Staff Alert - Bill Hayes",
-        "A Christmas Call From Gemini 6"
+        "A Christmas Call From Gemini 6",
+        "Arizona - Half-Staff Alert - Thomas H. Begay"
       ],
       "senders": [
         "halfstaff@flagsexpress.com"

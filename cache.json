@@ -18,8 +18,8 @@
       "start_date": null,
       "end_date": null
     },
-    "last_parsed": "2026-12-15T16:55:14+00:00",
-    "last_checked": "2026-12-15T16:55:14+00:00",
+    "last_parsed": "2026-12-16T07:51:34+00:00",
+    "last_checked": "2026-12-16T07:51:34+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "diff|https://os.dc.gov/service/flag-status|fetch"
@@ -27,14 +27,14 @@
   "CA": {
     "last_known_status": "full",
     "last_status_change_at": "2026-12-08T07:49:13+00:00",
-    "hash_changed_at": "2026-12-14T23:06:48+00:00",
+    "hash_changed_at": "2026-12-16T07:51:34+00:00",
     "order_first_seen": null,
     "order_sig": null,
-    "hash": "5c972914b8089c02",
+    "hash": "07068104c3214642",
     "state_status": "full",
     "state_order": null,
-    "last_parsed": "2026-12-15T16:55:14+00:00",
-    "last_checked": "2026-12-15T16:55:14+00:00",
+    "last_parsed": "2026-12-16T07:51:34+00:00",
+    "last_checked": "2026-12-16T07:51:34+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "feed|https://www.gov.ca.gov/feed/|fetch"
@@ -48,8 +48,8 @@
     "hash": "f456a098f0cdd9ce",
     "state_status": "unknown",
     "state_order": null,
-    "last_parsed": "2026-12-15T16:55:14+00:00",
-    "last_checked": "2026-12-15T16:55:14+00:00",
+    "last_parsed": "2026-12-16T07:51:34+00:00",
+    "last_checked": "2026-12-16T07:51:34+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "diff|https://governor.alabama.gov/flag-status/|fetch"
@@ -63,15 +63,15 @@
     "hash": "82ee733f2034fb11",
     "state_status": "unknown",
     "state_order": null,
-    "last_parsed": "2026-12-15T16:55:14+00:00",
-    "last_checked": "2026-12-15T16:55:14+00:00",
+    "last_parsed": "2026-12-16T07:51:34+00:00",
+    "last_checked": "2026-12-16T07:51:34+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "diff|https://governorsoffice.colorado.gov/governor/flag-status|fetch"
   },
   "AZ": {
-    "last_known_status": "full",
-    "last_status_change_at": "2026-12-08T07:49:13+00:00",
+    "last_known_status": "half",
+    "last_status_change_at": "2026-12-16T07:51:34+00:00",
     "hash_changed_at": "2026-10-15T21:31:25+00:00",
     "order_first_seen": null,
     "order_sig": null,
@@ -79,18 +79,18 @@
     "state_status": "unknown",
     "state_order": null,
     "last_parsed": "2026-10-16T16:16:23+00:00",
-    "last_checked": "2026-12-15T16:55:14+00:00",
+    "last_checked": "2026-12-16T07:51:34+00:00",
     "articles": {},
-    "consecutive_errors": 5144,
+    "consecutive_errors": 5145,
     "source": "diff|https://az.gov/half-staff-notices|fetch"
   },
   "AK": {
     "last_known_status": "full",
     "last_status_change_at": "2026-12-08T07:49:13+00:00",
-    "hash_changed_at": "2026-12-12T09:06:38+00:00",
+    "hash_changed_at": "2026-12-16T07:51:34+00:00",
     "order_first_seen": "2026-12-09",
     "order_sig": "https://gov.alaska.gov/services/status-of-the-flag/||declaration: 'flag to be flown at half staff'||",
-    "hash": "54b081d4e882db95",
+    "hash": "2b1dbeef30abd5ac",
     "state_status": "full",
     "state_order": {
       "title": null,
@@ -101,8 +101,8 @@
       "start_date": null,
       "end_date": null
     },
-    "last_parsed": "2026-12-15T16:55:14+00:00",
-    "last_checked": "2026-12-15T16:55:14+00:00",
+    "last_parsed": "2026-12-16T07:51:34+00:00",
+    "last_checked": "2026-12-16T07:51:34+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "diff|https://gov.alaska.gov/services/status-of-the-flag/|fetch"
@@ -116,8 +116,8 @@
     "hash": "ebfe8f0d4237d5a0",
     "state_status": "full",
     "state_order": null,
-    "last_parsed": "2026-12-15T16:55:14+00:00",
-    "last_checked": "2026-12-15T16:55:14+00:00",
+    "last_parsed": "2026-12-16T07:51:35+00:00",
+    "last_checked": "2026-12-16T07:51:35+00:00",
     "articles": {
       "https://governor.iowa.gov/press-release/2026-12-07/gov-reynolds-orders-flags-half-staff-tuesday-honor-and-remembrance-steve-olson": {
         "opening_status": "half",
@@ -148,14 +148,14 @@
   "HI": {
     "last_known_status": "full",
     "last_status_change_at": "2026-12-08T07:49:13+00:00",
-    "hash_changed_at": "2026-12-14T23:06:48+00:00",
+    "hash_changed_at": "2026-12-16T07:51:34+00:00",
     "order_first_seen": null,
     "order_sig": null,
-    "hash": "4a4524cf0efe605f",
+    "hash": "ddeba1c717bdefd7",
     "state_status": "full",
     "state_order": null,
-    "last_parsed": "2026-12-15T16:55:14+00:00",
-    "last_checked": "2026-12-15T16:55:14+00:00",
+    "last_parsed": "2026-12-16T07:51:34+00:00",
+    "last_checked": "2026-12-16T07:51:34+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "feed|https://governor.hawaii.gov/category/newsroom/feed/|fetch"
@@ -169,8 +169,8 @@
     "hash": "5c76b88ea746f5a6",
     "state_status": "full",
     "state_order": null,
-    "last_parsed": "2026-12-15T16:55:14+00:00",
-    "last_checked": "2026-12-15T16:55:14+00:00",
+    "last_parsed": "2026-12-16T07:51:34+00:00",
+    "last_checked": "2026-12-16T07:51:34+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "feed|https://gov.ga.gov/rss.xml|fetch"
@@ -178,10 +178,10 @@
   "DE": {
     "last_known_status": "full",
     "last_status_change_at": "2026-12-08T07:49:13+00:00",
-    "hash_changed_at": "2026-12-15T16:55:14+00:00",
+    "hash_changed_at": "2026-12-16T07:51:34+00:00",
     "order_first_seen": "2026-12-07",
     "order_sig": "https://news.delaware.gov/flag-status/||declaration: 'Flag Status - FULL STAFF'||",
-    "hash": "fb7b69a8f2be33e3",
+    "hash": "e3ab2c63131b5a36",
     "state_status": "full",
     "state_order": {
       "title": null,
@@ -192,8 +192,8 @@
       "start_date": null,
       "end_date": null
     },
-    "last_parsed": "2026-12-15T16:55:14+00:00",
-    "last_checked": "2026-12-15T16:55:14+00:00",
+    "last_parsed": "2026-12-16T07:51:34+00:00",
+    "last_checked": "2026-12-16T07:51:34+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "diff|https://news.delaware.gov/flag-status/|fetch"
@@ -201,14 +201,14 @@
   "FL": {
     "last_known_status": "full",
     "last_status_change_at": "2026-12-08T07:49:13+00:00",
-    "hash_changed_at": "2026-12-14T23:06:48+00:00",
+    "hash_changed_at": "2026-12-16T07:51:34+00:00",
     "order_first_seen": null,
     "order_sig": null,
-    "hash": "946b079707889a7f",
+    "hash": "ab1560fe2de14719",
     "state_status": "unknown",
     "state_order": null,
-    "last_parsed": "2026-12-15T16:55:14+00:00",
-    "last_checked": "2026-12-15T16:55:14+00:00",
+    "last_parsed": "2026-12-16T07:51:34+00:00",
+    "last_checked": "2026-12-16T07:51:34+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "diff|https://www.flgov.com/eog/info/flag-information|fetch"
@@ -216,14 +216,14 @@
   "AR": {
     "last_known_status": "full",
     "last_status_change_at": "2026-12-08T07:49:13+00:00",
-    "hash_changed_at": "2026-12-12T09:06:38+00:00",
+    "hash_changed_at": "2026-12-16T07:51:34+00:00",
     "order_first_seen": null,
     "order_sig": null,
-    "hash": "edf289ff5cf9a647",
+    "hash": "4dd6a167b486cfb3",
     "state_status": "full",
     "state_order": null,
-    "last_parsed": "2026-12-15T16:55:14+00:00",
-    "last_checked": "2026-12-15T16:55:14+00:00",
+    "last_parsed": "2026-12-16T07:51:34+00:00",
+    "last_checked": "2026-12-16T07:51:34+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "index|https://governor.arkansas.gov/newsroom/|fetch"
@@ -245,8 +245,8 @@
       "start_date": null,
       "end_date": null
     },
-    "last_parsed": "2026-12-15T16:55:14+00:00",
-    "last_checked": "2026-12-15T16:55:14+00:00",
+    "last_parsed": "2026-12-16T07:51:35+00:00",
+    "last_checked": "2026-12-16T07:51:35+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "diff|https://gov.louisiana.gov/page/flag-status|fetch"
@@ -259,8 +259,8 @@
     "hash": "74234e98afe7498f",
     "state_status": "full",
     "state_order": null,
-    "last_parsed": "2026-12-15T16:55:15+00:00",
-    "last_checked": "2026-12-15T16:55:15+00:00"
+    "last_parsed": "2026-12-16T07:51:35+00:00",
+    "last_checked": "2026-12-16T07:51:35+00:00"
   },
   "MD": {
     "last_known_status": "full",
@@ -272,22 +272,22 @@
     "state_status": "full",
     "state_order": null,
     "last_parsed": "2026-12-15T16:55:14+00:00",
-    "last_checked": "2026-12-15T16:55:14+00:00",
+    "last_checked": "2026-12-16T07:51:35+00:00",
     "articles": {},
-    "consecutive_errors": 0,
+    "consecutive_errors": 1,
     "source": "index|https://governor.maryland.gov/news/press-releases|fetch"
   },
   "NC": {
     "last_known_status": "full",
     "last_status_change_at": "2026-12-08T07:49:14+00:00",
-    "hash_changed_at": "2026-12-15T16:55:15+00:00",
+    "hash_changed_at": "2026-12-16T07:51:36+00:00",
     "order_first_seen": null,
     "order_sig": null,
-    "hash": "019c4d1e735c69e1",
+    "hash": "173df84c5bb49694",
     "state_status": "full",
     "state_order": null,
-    "last_parsed": "2026-12-15T16:55:15+00:00",
-    "last_checked": "2026-12-15T16:55:15+00:00",
+    "last_parsed": "2026-12-16T07:51:36+00:00",
+    "last_checked": "2026-12-16T07:51:36+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "feed|https://governor.nc.gov/news/feed|fetch"
@@ -301,8 +301,8 @@
     "hash": "a8b9d29246f777bf",
     "state_status": "full",
     "state_order": null,
-    "last_parsed": "2026-12-15T16:55:14+00:00",
-    "last_checked": "2026-12-15T16:55:14+00:00",
+    "last_parsed": "2026-12-16T07:51:35+00:00",
+    "last_checked": "2026-12-16T07:51:35+00:00",
     "articles": {
       "https://www.maine.gov/governor/mills/news/governor-mills-directs-flags-lowered-sunday-honor-three-year-anniversary-lewiston-tragedy-2026": {
         "opening_status": "half",
@@ -322,14 +322,14 @@
   "NE": {
     "last_known_status": "full",
     "last_status_change_at": "2026-12-08T07:49:14+00:00",
-    "hash_changed_at": "2026-12-11T01:51:20+00:00",
+    "hash_changed_at": "2026-12-16T07:51:36+00:00",
     "order_first_seen": null,
     "order_sig": null,
-    "hash": "60aacce08c2c7812",
+    "hash": "6d2f27f8f755b2de",
     "state_status": "full",
     "state_order": null,
-    "last_parsed": "2026-12-15T16:55:15+00:00",
-    "last_checked": "2026-12-15T16:55:15+00:00",
+    "last_parsed": "2026-12-16T07:51:36+00:00",
+    "last_checked": "2026-12-16T07:51:36+00:00",
     "articles": {
       "https://governor.nebraska.gov/flags-fly-half-staff-pearl-harbor-remembrance-day-1": {
         "opening_status": "half",
@@ -354,20 +354,20 @@
     "hash": "0b38cad85694dc43",
     "state_status": "full",
     "state_order": null,
-    "last_parsed": "2026-12-15T16:55:14+00:00",
-    "last_checked": "2026-12-15T16:55:14+00:00"
+    "last_parsed": "2026-12-16T07:51:35+00:00",
+    "last_checked": "2026-12-16T07:51:35+00:00"
   },
   "CT": {
     "last_known_status": "full",
     "last_status_change_at": "2026-12-08T07:49:13+00:00",
-    "hash_changed_at": "2026-12-14T23:06:48+00:00",
+    "hash_changed_at": "2026-12-16T07:51:34+00:00",
     "order_first_seen": null,
     "order_sig": null,
-    "hash": "6e00206c957bccec",
+    "hash": "342a3028ccbcdde9",
     "state_status": "full",
     "state_order": null,
-    "last_parsed": "2026-12-15T16:55:14+00:00",
-    "last_checked": "2026-12-15T16:55:14+00:00",
+    "last_parsed": "2026-12-16T07:51:34+00:00",
+    "last_checked": "2026-12-16T07:51:34+00:00",
     "articles": {
       "https://portal.ct.gov/governor/news/press-releases/2026/12-2026/governor-lamont-directs-flags-to-half-staff-monday-for-the-anniversary-of-the-tragedy-in-sandy-hook": {
         "opening_status": "half",
@@ -379,17 +379,6 @@
         "opening": "Governor Lamont Directs Flags To Half-Staff Monday for the Anniversary of the Tragedy in Sandy Hook webpages Governor Lamont Directs Flags To Half-Staff Monday for the Anniversary of the Tragedy in Sandy Hook --> --> Skip to Content Skip to Chat Report an accessibility issue. NOTICE: Updates on CT.gov Users may experience intermittent slowness on CT.gov and some state services over the next several days as system updates are deployed. All major services remain available.",
         "scope": "unknown",
         "scope_evidence": "no scope stated in: Governor Lamont Directs Flags To Half-Staff Monday for the Anniversary of the Tragedy in S"
-      },
-      "https://portal.ct.gov/governor/news/press-releases/2026/12-2026/governor-lamont-directs-flags-to-half-staff-monday-for-national-pearl-harbor-remembrance-day": {
-        "opening_status": "half",
-        "opening_evidence": "To Half-Staff",
-        "opening_authority": "governor",
-        "opening_authority_evidence": "Governor Lamont Directs",
-        "body_start": "2026-12-07",
-        "body_end": "2026-12-07",
-        "opening": "Governor Lamont Directs Flags To Half-Staff Monday for National Pearl Harbor Remembrance Day webpages Governor Lamont Directs Flags To Half-Staff Monday for National Pearl Harbor Remembrance Day --> --> Skip to Content Skip to Chat Report an accessibility issue. NOTICE: Updates on CT.gov Users may experience intermittent slowness on CT.gov and some state services over the next several days as system updates are deployed. We appreciate your patience as we enhance the security and reliability of state technology services.",
-        "scope": "unknown",
-        "scope_evidence": "no scope stated in: Governor Lamont Directs Flags To Half-Staff Monday for National Pearl Harbor Remembrance D"
       }
     },
     "consecutive_errors": 0,
@@ -405,18 +394,18 @@
     "state_status": "full",
     "state_order": null,
     "last_parsed": "2026-12-14T05:25:08+00:00",
-    "last_checked": "2026-12-15T16:55:14+00:00",
+    "last_checked": "2026-12-16T07:51:35+00:00",
     "articles": {},
-    "consecutive_errors": 2,
+    "consecutive_errors": 3,
     "source": "index|https://events.in.gov/group/gov|fetch"
   },
   "MS": {
     "last_known_status": "full",
     "last_status_change_at": "2026-12-08T07:49:14+00:00",
-    "hash_changed_at": "2026-12-15T16:55:15+00:00",
+    "hash_changed_at": "2026-12-16T07:51:35+00:00",
     "order_first_seen": "2026-09-23",
     "order_sig": "https://governorreeves.ms.gov/flag-status/||declaration: 'Flag Status: Full-Staff'||",
-    "hash": "e1903fa91a59fb38",
+    "hash": "dca5f06062dc0741",
     "state_status": "full",
     "state_order": {
       "title": null,
@@ -427,8 +416,8 @@
       "start_date": null,
       "end_date": null
     },
-    "last_parsed": "2026-12-15T16:55:15+00:00",
-    "last_checked": "2026-12-15T16:55:15+00:00",
+    "last_parsed": "2026-12-16T07:51:35+00:00",
+    "last_checked": "2026-12-16T07:51:35+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "diff|https://governorreeves.ms.gov/flag-status/|fetch"
@@ -450,8 +439,8 @@
       "start_date": null,
       "end_date": null
     },
-    "last_parsed": "2026-12-15T16:55:14+00:00",
-    "last_checked": "2026-12-15T16:55:14+00:00",
+    "last_parsed": "2026-12-16T07:51:35+00:00",
+    "last_checked": "2026-12-16T07:51:35+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "diff|https://gov.idaho.gov/flag-status/|fetch"
@@ -465,8 +454,8 @@
     "hash": "da0a860d1c31e42c",
     "state_status": "full",
     "state_order": null,
-    "last_parsed": "2026-12-15T16:55:16+00:00",
-    "last_checked": "2026-12-15T16:55:16+00:00",
+    "last_parsed": "2026-12-16T07:51:36+00:00",
+    "last_checked": "2026-12-16T07:51:36+00:00",
     "articles": {
       "https://governor.ri.gov/press-releases/governor-mckee-directs-state-flags-be-lowered-honor-paul-macdonald": {
         "opening_status": "unknown",
@@ -505,10 +494,10 @@
       "scope": "statewide",
       "scope_evidence": "North Dakota flags",
       "date": "2026-12-13",
-      "coverage_reason": "order dated 2026-12-13 (2d ago), no stated end - treated as live"
+      "coverage_reason": "order dated 2026-12-13 (3d ago), no stated end - treated as live"
     },
-    "last_parsed": "2026-12-15T16:55:15+00:00",
-    "last_checked": "2026-12-15T16:55:15+00:00",
+    "last_parsed": "2026-12-16T07:51:36+00:00",
+    "last_checked": "2026-12-16T07:51:36+00:00",
     "articles": {
       "https://www.governor.nd.gov/news/armstrong-issues-statement-passing-rep-jared-hendrix-flags-fly-half-staff-day-interment": {
         "opening_status": "half",
@@ -528,10 +517,10 @@
   "NV": {
     "last_known_status": "full",
     "last_status_change_at": "2026-12-08T07:49:15+00:00",
-    "hash_changed_at": "2026-12-15T16:55:15+00:00",
+    "hash_changed_at": "2026-12-16T07:51:36+00:00",
     "order_first_seen": "2026-12-08",
     "order_sig": "https://www.gov.nv.gov/constituent-services/flag-status/||declaration: 'Flag Status Flags at Full-Staff'||",
-    "hash": "ffb8eb9f76c5dd0d",
+    "hash": "d079d77fb0acc6d4",
     "state_status": "full",
     "state_order": {
       "title": null,
@@ -542,8 +531,8 @@
       "start_date": null,
       "end_date": null
     },
-    "last_parsed": "2026-12-15T16:55:15+00:00",
-    "last_checked": "2026-12-15T16:55:15+00:00",
+    "last_parsed": "2026-12-16T07:51:36+00:00",
+    "last_checked": "2026-12-16T07:51:36+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "diff|https://www.gov.nv.gov/constituent-services/flag-status/|fetch"
@@ -557,8 +546,8 @@
     "hash": "e467223aa3c9de9d",
     "state_status": "full",
     "state_order": null,
-    "last_parsed": "2026-12-15T16:55:16+00:00",
-    "last_checked": "2026-12-15T16:55:16+00:00",
+    "last_parsed": "2026-12-16T07:51:36+00:00",
+    "last_checked": "2026-12-16T07:51:36+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "index|https://www.tn.gov/governor/news.html|fetch"
@@ -566,14 +555,14 @@
   "SC": {
     "last_known_status": "full",
     "last_status_change_at": "2026-12-08T07:49:15+00:00",
-    "hash_changed_at": "2026-12-15T16:55:16+00:00",
+    "hash_changed_at": "2026-12-16T07:51:36+00:00",
     "order_first_seen": null,
     "order_sig": null,
-    "hash": "b11145790949551d",
+    "hash": "fbdde8a69641b593",
     "state_status": "full",
     "state_order": null,
-    "last_parsed": "2026-12-15T16:55:16+00:00",
-    "last_checked": "2026-12-15T16:55:16+00:00",
+    "last_parsed": "2026-12-16T07:51:36+00:00",
+    "last_checked": "2026-12-16T07:51:36+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "index|https://governor.sc.gov/news|fetch"
@@ -581,15 +570,26 @@
   "NJ": {
     "last_known_status": "full",
     "last_status_change_at": "2026-12-08T07:49:14+00:00",
-    "hash_changed_at": "2026-12-14T23:06:49+00:00",
+    "hash_changed_at": "2026-12-16T07:51:36+00:00",
     "order_first_seen": null,
     "order_sig": null,
-    "hash": "49d1eb243d0ee93b",
+    "hash": "10dc2c2d265d9eda",
     "state_status": "full",
     "state_order": null,
-    "last_parsed": "2026-12-15T16:55:15+00:00",
-    "last_checked": "2026-12-15T16:55:15+00:00",
+    "last_parsed": "2026-12-16T07:51:36+00:00",
+    "last_checked": "2026-12-16T07:51:36+00:00",
     "articles": {
+      "https://www.nj.gov/governor/news/2026/approved/20261215a.shtml": {
+        "opening_status": "unknown",
+        "opening_evidence": null,
+        "opening_authority": "governor",
+        "opening_authority_evidence": "Governor Sherrill Directs",
+        "body_start": "2026-12-16",
+        "body_end": "2026-12-16",
+        "opening": "Governor Sherrill Directs the Lowering of U.S. and New Jersey Flags in Honor of Barnegat Township Police Officer Evan Sands --> Skip to Content Official Site of The State of New Jersey Governor Mikie Sherrill &bull; Lt. Governor Shirley U.",
+        "scope": "statewide",
+        "scope_evidence": "New Jersey flags"
+      },
       "https://www.nj.gov/governor/news/2026/approved/20261207e.shtml": {
         "opening_status": "half",
         "opening_evidence": "at Half-Staff",
@@ -614,8 +614,8 @@
     "hash": "44d8ab284d572148",
     "state_status": "full",
     "state_order": null,
-    "last_parsed": "2026-12-15T16:55:15+00:00",
-    "last_checked": "2026-12-15T16:55:15+00:00",
+    "last_parsed": "2026-12-16T07:51:35+00:00",
+    "last_checked": "2026-12-16T07:51:35+00:00",
     "articles": {
       "https://revisor.mo.gov/main/OneSection.aspx?section=9.110": {
         "opening_status": "unknown",
@@ -635,10 +635,10 @@
   "OH": {
     "last_known_status": "full",
     "last_status_change_at": "2026-12-08T07:49:15+00:00",
-    "hash_changed_at": "2026-12-14T23:06:50+00:00",
+    "hash_changed_at": "2026-12-16T07:51:36+00:00",
     "order_first_seen": "2026-12-08",
     "order_sig": "https://governor.ohio.gov/flag-honors||declaration: 'Flag Status Full Staff'||",
-    "hash": "6f4d1fdff4a320ed",
+    "hash": "d09fead79b9ca880",
     "state_status": "full",
     "state_order": {
       "title": null,
@@ -649,8 +649,8 @@
       "start_date": null,
       "end_date": null
     },
-    "last_parsed": "2026-12-15T16:55:15+00:00",
-    "last_checked": "2026-12-15T16:55:15+00:00",
+    "last_parsed": "2026-12-16T07:51:36+00:00",
+    "last_checked": "2026-12-16T07:51:36+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "diff|https://governor.ohio.gov/flag-honors|fetch"
@@ -664,8 +664,8 @@
     "hash": "290449e7aad816ad",
     "state_status": "full",
     "state_order": null,
-    "last_parsed": "2026-12-15T16:55:16+00:00",
-    "last_checked": "2026-12-15T16:55:16+00:00",
+    "last_parsed": "2026-12-16T07:51:37+00:00",
+    "last_checked": "2026-12-16T07:51:37+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "feed|https://governor.vermont.gov/taxonomy/term/3/feed|fetch"
@@ -673,10 +673,10 @@
   "VA": {
     "last_known_status": "full",
     "last_status_change_at": "2026-12-08T19:59:14+00:00",
-    "hash_changed_at": "2026-12-14T23:06:50+00:00",
+    "hash_changed_at": "2026-12-16T07:51:37+00:00",
     "order_first_seen": "2026-12-08",
     "order_sig": "https://www.governor.virginia.gov/constituent-services/flag-information/||declaration: 'National Flag: Full Staff'||",
-    "hash": "b6acf8e50a24e258",
+    "hash": "4f12ed73489e20e3",
     "state_status": "full",
     "state_order": {
       "title": null,
@@ -687,8 +687,8 @@
       "start_date": null,
       "end_date": null
     },
-    "last_parsed": "2026-12-15T16:55:16+00:00",
-    "last_checked": "2026-12-15T16:55:16+00:00",
+    "last_parsed": "2026-12-16T07:51:37+00:00",
+    "last_checked": "2026-12-16T07:51:37+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "diff|https://www.governor.virginia.gov/constituent-services/flag-information/|fetch"
@@ -696,14 +696,14 @@
   "WA": {
     "last_known_status": "full",
     "last_status_change_at": "2026-12-08T07:49:15+00:00",
-    "hash_changed_at": "2026-12-13T01:24:43+00:00",
+    "hash_changed_at": "2026-12-16T07:51:37+00:00",
     "order_first_seen": null,
     "order_sig": null,
-    "hash": "ceedd5853d512fad",
+    "hash": "c7369687f52db43f",
     "state_status": "full",
     "state_order": null,
-    "last_parsed": "2026-12-15T16:55:16+00:00",
-    "last_checked": "2026-12-15T16:55:16+00:00",
+    "last_parsed": "2026-12-16T07:51:37+00:00",
+    "last_checked": "2026-12-16T07:51:37+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "feed|https://governor.wa.gov/rss.xml|fetch"
@@ -717,8 +717,8 @@
     "hash": "6e3155927355f62e",
     "state_status": "full",
     "state_order": null,
-    "last_parsed": "2026-12-15T16:55:16+00:00",
-    "last_checked": "2026-12-15T16:55:16+00:00",
+    "last_parsed": "2026-12-16T07:51:37+00:00",
+    "last_checked": "2026-12-16T07:51:37+00:00",
     "articles": {
       "https://governor.wv.gov/article/governor-morrisey-orders-flags-half-staff-honor-national-pearl-harbor-remembrance-day": {
         "opening_status": "half",
@@ -755,8 +755,8 @@
     "hash": "01d541db58b23b13",
     "state_status": "full",
     "state_order": null,
-    "last_parsed": "2026-12-15T16:55:15+00:00",
-    "last_checked": "2026-12-15T16:55:15+00:00",
+    "last_parsed": "2026-12-16T07:51:35+00:00",
+    "last_checked": "2026-12-16T07:51:35+00:00",
     "articles": {
       "https://mn.gov/governor/newsroom/flag-status/index.jsp?id=1055-776623": {
         "opening_status": "half",
@@ -790,8 +790,8 @@
       "start_date": null,
       "end_date": null
     },
-    "last_parsed": "2026-12-15T16:55:16+00:00",
-    "last_checked": "2026-12-15T16:55:16+00:00",
+    "last_parsed": "2026-12-16T07:51:36+00:00",
+    "last_checked": "2026-12-16T07:51:36+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "diff|https://www.pa.gov/agencies/dgs/flag-notices.html|fetch"
@@ -804,20 +804,20 @@
     "hash": "74234e98afe7498f",
     "state_status": "unknown",
     "state_order": null,
-    "last_parsed": "2026-12-15T16:55:16+00:00",
-    "last_checked": "2026-12-15T16:55:16+00:00"
+    "last_parsed": "2026-12-16T07:51:37+00:00",
+    "last_checked": "2026-12-16T07:51:37+00:00"
   },
   "OR": {
     "last_known_status": "full",
     "last_status_change_at": "2026-12-08T07:49:15+00:00",
-    "hash_changed_at": "2026-12-12T09:06:40+00:00",
+    "hash_changed_at": "2026-12-16T07:51:36+00:00",
     "order_first_seen": null,
     "order_sig": null,
-    "hash": "448bde3c88870d70",
+    "hash": "a74e0176f5b22123",
     "state_status": "full",
     "state_order": null,
-    "last_parsed": "2026-12-15T16:55:16+00:00",
-    "last_checked": "2026-12-15T16:55:16+00:00",
+    "last_parsed": "2026-12-16T07:51:36+00:00",
+    "last_checked": "2026-12-16T07:51:36+00:00",
     "articles": {
       "https://apps.oregon.gov/oregon-newsroom/OR/GOV/Posts/Post/governor-kotek-orders-flags-lowered-to-half-staff-in-remembrance-of-rosalynn-carter-76395": {
         "opening_status": "half",
@@ -848,10 +848,10 @@
   "UT": {
     "last_known_status": "full",
     "last_status_change_at": "2026-12-09T18:41:02+00:00",
-    "hash_changed_at": "2026-12-09T18:41:02+00:00",
+    "hash_changed_at": "2026-12-16T07:51:36+00:00",
     "order_first_seen": "2026-12-09",
     "order_sig": "https://governor.utah.gov/flag-status||declaration: 'are currently at Full Staff'||",
-    "hash": "c9759f3d022dda8d",
+    "hash": "313f6102cf66fde3",
     "state_status": "full",
     "state_order": {
       "title": null,
@@ -862,8 +862,8 @@
       "start_date": null,
       "end_date": null
     },
-    "last_parsed": "2026-12-15T16:55:16+00:00",
-    "last_checked": "2026-12-15T16:55:16+00:00",
+    "last_parsed": "2026-12-16T07:51:36+00:00",
+    "last_checked": "2026-12-16T07:51:36+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "diff|https://governor.utah.gov/flag-status|fetch"
@@ -871,14 +871,14 @@
   "SD": {
     "last_known_status": "full",
     "last_status_change_at": "2026-12-08T07:49:13+00:00",
-    "hash_changed_at": "2026-12-15T16:55:13+00:00",
+    "hash_changed_at": "2026-12-16T07:51:33+00:00",
     "order_first_seen": null,
     "order_sig": null,
-    "hash": "8f1650cb0f844d4d",
+    "hash": "0dc9a3fb38e940ad",
     "state_status": "full",
     "state_order": null,
-    "last_parsed": "2026-12-15T16:55:13+00:00",
-    "last_checked": "2026-12-15T16:55:13+00:00",
+    "last_parsed": "2026-12-16T07:51:33+00:00",
+    "last_checked": "2026-12-16T07:51:33+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "cards|https://governor.sd.gov/news/press-releases.aspx|render"
@@ -886,14 +886,14 @@
   "NM": {
     "last_known_status": "full",
     "last_status_change_at": "2026-12-08T07:49:14+00:00",
-    "hash_changed_at": "2026-12-15T16:55:15+00:00",
+    "hash_changed_at": "2026-12-16T07:51:36+00:00",
     "order_first_seen": null,
     "order_sig": null,
-    "hash": "4f567ab102e5701c",
+    "hash": "b0d6d89d7d33a281",
     "state_status": "full",
     "state_order": null,
-    "last_parsed": "2026-12-15T16:55:15+00:00",
-    "last_checked": "2026-12-15T16:55:15+00:00",
+    "last_parsed": "2026-12-16T07:51:36+00:00",
+    "last_checked": "2026-12-16T07:51:36+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "index|https://governor.nm.gov/newsroom|fetch"
@@ -916,9 +916,9 @@
       "end_date": null
     },
     "last_parsed": "2026-12-15T16:55:16+00:00",
-    "last_checked": "2026-12-15T16:55:16+00:00",
+    "last_checked": "2026-12-16T07:51:36+00:00",
     "articles": {},
-    "consecutive_errors": 0,
+    "consecutive_errors": 1,
     "source": "diff|https://gov.texas.gov/flag-status|fetch"
   },
   "KS": {
@@ -929,8 +929,8 @@
     "hash": "769a6ce666b4861c",
     "state_status": "full",
     "state_order": null,
-    "last_parsed": "2026-12-15T16:55:14+00:00",
-    "last_checked": "2026-12-15T16:55:14+00:00"
+    "last_parsed": "2026-12-16T07:51:35+00:00",
+    "last_checked": "2026-12-16T07:51:35+00:00"
   },
   "WY": {
     "last_known_status": "full",
@@ -940,8 +940,8 @@
     "hash": "74234e98afe7498f",
     "state_status": "unknown",
     "state_order": null,
-    "last_parsed": "2026-12-15T16:55:16+00:00",
-    "last_checked": "2026-12-15T16:55:16+00:00"
+    "last_parsed": "2026-12-16T07:51:37+00:00",
+    "last_checked": "2026-12-16T07:51:37+00:00"
   },
   "IL": {
     "last_known_status": "half",
@@ -951,8 +951,8 @@
     "hash": "74234e98afe7498f",
     "state_status": "unknown",
     "state_order": null,
-    "last_parsed": "2026-12-15T16:55:14+00:00",
-    "last_checked": "2026-12-15T16:55:14+00:00"
+    "last_parsed": "2026-12-16T07:51:35+00:00",
+    "last_checked": "2026-12-16T07:51:35+00:00"
   },
   "MA": {
     "last_known_status": "half",
@@ -962,20 +962,20 @@
     "hash": "74234e98afe7498f",
     "state_status": "unknown",
     "state_order": null,
-    "last_parsed": "2026-12-15T16:55:14+00:00",
-    "last_checked": "2026-12-15T16:55:14+00:00"
+    "last_parsed": "2026-12-16T07:51:35+00:00",
+    "last_checked": "2026-12-16T07:51:35+00:00"
   },
   "MT": {
     "last_known_status": "full",
     "last_status_change_at": "2026-12-08T07:49:06+00:00",
-    "hash_changed_at": "2026-12-15T16:55:07+00:00",
+    "hash_changed_at": "2026-12-16T07:51:24+00:00",
     "order_first_seen": null,
     "order_sig": null,
-    "hash": "c58b3cc56d77b454",
+    "hash": "aad580d0f0cd470d",
     "state_status": "full",
     "state_order": null,
-    "last_parsed": "2026-12-15T16:55:07+00:00",
-    "last_checked": "2026-12-15T16:55:07+00:00",
+    "last_parsed": "2026-12-16T07:51:24+00:00",
+    "last_checked": "2026-12-16T07:51:24+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "cards|https://news.mt.gov/Governors-Office|render"
@@ -988,8 +988,8 @@
     "hash": "74234e98afe7498f",
     "state_status": "unknown",
     "state_order": null,
-    "last_parsed": "2026-12-15T16:55:15+00:00",
-    "last_checked": "2026-12-15T16:55:15+00:00"
+    "last_parsed": "2026-12-16T07:51:36+00:00",
+    "last_checked": "2026-12-16T07:51:36+00:00"
   },
   "OK": {
     "last_known_status": "full",
@@ -1000,8 +1000,8 @@
     "state_order": null,
     "order_first_seen": null,
     "order_sig": null,
-    "last_parsed": "2026-12-15T16:55:10+00:00",
-    "last_checked": "2026-12-15T16:55:10+00:00",
+    "last_parsed": "2026-12-16T07:51:29+00:00",
+    "last_checked": "2026-12-16T07:51:29+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "cards|https://oklahoma.gov/governor/newsroom.html|render"
@@ -1009,14 +1009,14 @@
   "NY": {
     "last_known_status": "half",
     "last_status_change_at": null,
-    "last_checked": "2026-12-15T16:55:15+00:00",
-    "consecutive_errors": 7353
+    "last_checked": "2026-12-16T07:51:36+00:00",
+    "consecutive_errors": 7354
   },
   "AL~2": {
-    "hash_changed_at": "2026-12-14T23:06:48+00:00",
+    "hash_changed_at": "2026-12-16T07:51:34+00:00",
     "order_first_seen": "2026-12-04",
     "order_sig": "https://governor.alabama.gov/newsroom/2026/12/flags-lowered-for-national-pearl-harbor-remembrance-day-85th-anniversary-of-japanese-attack-on-pearl-harbor-hawaii/|Flags Lowered for National Pearl Harbor Remembrance Day, 85th Anniversary of Japanese Attack on Pearl Harbor, Hawaii|||",
-    "hash": "a7f9f5b47bf4e8fe",
+    "hash": "a9425515c775295e",
     "state_status": "unknown",
     "state_order": {
       "title": "Flags Lowered for National Pearl Harbor Remembrance Day, 85th Anniversary of Japanese Attack on Pearl Harbor, Hawaii",
@@ -1035,8 +1035,8 @@
       "date": null,
       "coverage_reason": "order page could not be read to date it"
     },
-    "last_parsed": "2026-12-15T16:55:14+00:00",
-    "last_checked": "2026-12-15T16:55:14+00:00",
+    "last_parsed": "2026-12-16T07:51:34+00:00",
+    "last_checked": "2026-12-16T07:51:34+00:00",
     "articles": {
       "https://governor.alabama.gov/newsroom/2026/12/flags-lowered-for-national-pearl-harbor-remembrance-day-85th-anniversary-of-japanese-attack-on-pearl-harbor-hawaii/": {
         "opening_status": "unknown",
@@ -1060,8 +1060,8 @@
     "hash": "a4fcf949baa4b93a",
     "state_status": "unknown",
     "state_order": null,
-    "last_parsed": "2026-12-15T16:55:14+00:00",
-    "last_checked": "2026-12-15T16:55:14+00:00",
+    "last_parsed": "2026-12-16T07:51:34+00:00",
+    "last_checked": "2026-12-16T07:51:34+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "index|https://gov.alaska.gov/newsroom/|fetch"
@@ -1073,8 +1073,8 @@
     "hash": "4458acf78514ded3",
     "state_status": "full",
     "state_order": null,
-    "last_parsed": "2026-12-15T16:55:14+00:00",
-    "last_checked": "2026-12-15T16:55:14+00:00",
+    "last_parsed": "2026-12-16T07:51:34+00:00",
+    "last_checked": "2026-12-16T07:51:34+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "index|https://mayor.dc.gov/newsroom|fetch"
@@ -1086,61 +1086,49 @@
     "hash": "4e5e4ba33e1e76c4",
     "state_status": "full",
     "state_order": null,
-    "last_parsed": "2026-12-15T16:55:14+00:00",
-    "last_checked": "2026-12-15T16:55:14+00:00",
+    "last_parsed": "2026-12-16T07:51:35+00:00",
+    "last_checked": "2026-12-16T07:51:35+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "index|https://governorsoffice.colorado.gov/governor/news|fetch"
   },
   "AZ~2": {
     "hash_changed_at": "2026-09-23T03:27:12+00:00",
-    "order_first_seen": null,
-    "order_sig": null,
-    "hash": "0df86eb5ac88024e",
-    "state_status": "full",
-    "state_order": null,
-    "last_parsed": "2026-12-15T16:55:15+00:00",
-    "last_checked": "2026-12-15T16:55:15+00:00"
+    "order_first_seen": "2026-12-16",
+    "order_sig": "https://az.gov/half-staff-notices|Gov. Hobbs Orders Flags to Half-Staff for Navajo Code Talker Thomas\r\n H. Begay||2026-12-16|2026-12-16",
+    "hash": "0019167b038ef86d",
+    "state_status": "half",
+    "state_order": {
+      "title": "Gov. Hobbs Orders Flags to Half-Staff for Navajo Code Talker Thomas\r\n H. Begay",
+      "url": "https://az.gov/half-staff-notices",
+      "status": "half",
+      "authority": "governor",
+      "start_date": "2026-12-16",
+      "end_date": "2026-12-16",
+      "until_noon": false,
+      "coverage_reason": "window 2026-12-16..2026-12-16",
+      "via": "official notification email",
+      "email_senders": 1
+    },
+    "last_parsed": "2026-12-16T07:51:35+00:00",
+    "last_checked": "2026-12-16T07:51:35+00:00"
   },
   "FL~2": {
-    "hash_changed_at": "2026-12-14T23:06:48+00:00",
+    "hash_changed_at": "2026-12-16T07:51:35+00:00",
     "order_first_seen": null,
     "order_sig": null,
-    "hash": "0d531f788eb2aa98",
-    "state_status": "full",
+    "hash": "ab1560fe2de14719",
+    "state_status": "unknown",
     "state_order": null,
-    "last_parsed": "2026-12-15T16:55:15+00:00",
-    "last_checked": "2026-12-15T16:55:15+00:00",
-    "articles": {
-      "https://www.flgov.com/eog/news/press/2026/flags-half-staff-honor-pearl-harbor-remembrance-day": {
-        "opening_status": "unknown",
-        "opening_evidence": "ambiguous: 'at Half-Staff' and 'Full Staff' both present",
-        "opening_authority": "unknown",
-        "opening_authority_evidence": null,
-        "body_start": "2026-12-04",
-        "body_end": "2026-12-07",
-        "opening": "Flags at Half-Staff in Honor of Pearl Harbor Remembrance Day | Executive Office of the Governor Skip to main content Executive Office of the Governor Ron DeSantis 46\u1d40\u1d34 Governor of Florida Flag Status: Full Staff Main Governor First Lady Lieutenant Governor Leadership Newsroom Info Center Search Newsroom Home Newsroom Press Releases 2026 Flags At Half-Staff In Honor of Pearl... Flags at Half-Staff in Honor of Pearl Harbor Remembrance Day December 7 2026 TO: Brian Fienemann, Director of Real Estate Development and Management FROM: Governor Ron DeSantis DATE: Friday, December 4, 2026 RE: Flags at Half-Staff in Honor of Pearl Harbor Remembrance Day On December 7, 1941, over two thousand American",
-        "scope": "statewide",
-        "scope_evidence": "throughout the State"
-      },
-      "https://www.flgov.com/eog/news/press/2026/flags-half-staff-honor-naval-air-station-pensacola-remembrance-day": {
-        "opening_status": "unknown",
-        "opening_evidence": "ambiguous: 'at Half-Staff' and 'Full Staff' both present",
-        "opening_authority": "unknown",
-        "opening_authority_evidence": null,
-        "body_start": "2026-12-04",
-        "body_end": "2026-12-04",
-        "opening": "Flags at Half-Staff in Honor of Naval Air Station Pensacola Remembrance Day | Executive Office of the Governor Skip to main content Executive Office of the Governor Ron DeSantis 46\u1d40\u1d34 Governor of Florida Flag Status: Full Staff Main Governor First Lady Lieutenant Governor Leadership Newsroom Info Center Search Newsroom Home Newsroom Press Releases 2026 Flags At Half-Staff In Honor of Naval... Flags at Half-Staff in Honor of Naval Air Station Pensacola Remembrance Day December 4 2026 TO: Brian Fienemann, Director of Real Estate Development and Management FROM: Governor Ron DeSantis DATE: Friday, December 4, 2026 RE: Flags at Half-Staff in Honor of Naval Air Station Pensacola Remembrance Day On",
-        "scope": "statewide",
-        "scope_evidence": "throughout the State"
-      }
-    },
+    "last_parsed": "2026-12-16T07:51:35+00:00",
+    "last_checked": "2026-12-16T07:51:35+00:00",
+    "articles": {},
     "consecutive_errors": 0,
     "source": "index|https://www.flgov.com/eog/news|fetch"
   },
   "KS~2": {
-    "last_checked": "2026-12-15T16:55:14+00:00",
-    "consecutive_errors": 7353
+    "last_checked": "2026-12-16T07:51:35+00:00",
+    "consecutive_errors": 7354
   },
   "LA~2": {
     "hash_changed_at": "2026-11-25T00:00:36+00:00",
@@ -1149,8 +1137,8 @@
     "hash": "208d2265943336e2",
     "state_status": "unknown",
     "state_order": null,
-    "last_parsed": "2026-12-15T16:55:14+00:00",
-    "last_checked": "2026-12-15T16:55:14+00:00",
+    "last_parsed": "2026-12-16T07:51:35+00:00",
+    "last_checked": "2026-12-16T07:51:35+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "index|https://gov.louisiana.gov/news|fetch"
@@ -1162,8 +1150,8 @@
     "hash": "60f3712a492810d2",
     "state_status": "unknown",
     "state_order": null,
-    "last_parsed": "2026-12-15T16:55:14+00:00",
-    "last_checked": "2026-12-15T16:55:14+00:00",
+    "last_parsed": "2026-12-16T07:51:35+00:00",
+    "last_checked": "2026-12-16T07:51:35+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "diff|https://governor.ky.gov/flag-status|fetch"
@@ -1175,8 +1163,8 @@
     "hash": "7c91310d012c4d91",
     "state_status": "unknown",
     "state_order": null,
-    "last_parsed": "2026-12-15T16:55:15+00:00",
-    "last_checked": "2026-12-15T16:55:15+00:00",
+    "last_parsed": "2026-12-16T07:51:35+00:00",
+    "last_checked": "2026-12-16T07:51:35+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "diff|https://www.michigan.gov/whitmer/news/flag-honors|fetch"
@@ -1188,28 +1176,28 @@
     "hash": "7913eaae5d34bfc7",
     "state_status": "unknown",
     "state_order": null,
-    "last_parsed": "2026-12-15T16:55:16+00:00",
-    "last_checked": "2026-12-15T16:55:16+00:00",
+    "last_parsed": "2026-12-16T07:51:36+00:00",
+    "last_checked": "2026-12-16T07:51:36+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "diff|https://portal.ct.gov/governor/flag-status|fetch"
   },
   "DE~2": {
-    "hash_changed_at": "2026-12-11T01:51:19+00:00",
+    "hash_changed_at": "2026-12-16T07:51:35+00:00",
     "order_first_seen": null,
     "order_sig": null,
-    "hash": "4867956f1e1c73a7",
+    "hash": "9aaf4cc818c5d637",
     "state_status": "unknown",
     "state_order": null,
-    "last_parsed": "2026-12-15T16:55:14+00:00",
-    "last_checked": "2026-12-15T16:55:14+00:00",
+    "last_parsed": "2026-12-16T07:51:35+00:00",
+    "last_checked": "2026-12-16T07:51:35+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "index|https://governor.delaware.gov/press-releases/|fetch"
   },
   "MT~2": {
-    "last_checked": "2026-12-15T16:55:15+00:00",
-    "consecutive_errors": 1840,
+    "last_checked": "2026-12-16T07:51:35+00:00",
+    "consecutive_errors": 1841,
     "hash": "1d59234b2cf4accb",
     "hash_changed_at": null,
     "state_status": "unknown",
@@ -1227,8 +1215,8 @@
     "hash": "cd3446bac9a0c681",
     "state_status": "full",
     "state_order": null,
-    "last_parsed": "2026-12-15T16:55:15+00:00",
-    "last_checked": "2026-12-15T16:55:15+00:00",
+    "last_parsed": "2026-12-16T07:51:36+00:00",
+    "last_checked": "2026-12-16T07:51:36+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "index|https://gov.idaho.gov/pressrelease/|fetch"
@@ -1240,21 +1228,21 @@
     "hash": "1a05ff5651fd07a3",
     "state_status": "full",
     "state_order": null,
-    "last_parsed": "2026-12-15T16:55:15+00:00",
-    "last_checked": "2026-12-15T16:55:15+00:00",
+    "last_parsed": "2026-12-16T07:51:36+00:00",
+    "last_checked": "2026-12-16T07:51:36+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "index|https://governorreeves.ms.gov/newsroom/|fetch"
   },
   "MN~2": {
-    "hash_changed_at": "2026-12-13T14:44:45+00:00",
+    "hash_changed_at": "2026-12-16T07:51:36+00:00",
     "order_first_seen": null,
     "order_sig": null,
-    "hash": "dfe595f52519866b",
+    "hash": "122b87a462085722",
     "state_status": "unknown",
     "state_order": null,
-    "last_parsed": "2026-12-15T16:55:16+00:00",
-    "last_checked": "2026-12-15T16:55:16+00:00",
+    "last_parsed": "2026-12-16T07:51:36+00:00",
+    "last_checked": "2026-12-16T07:51:36+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "diff|https://mn.gov/governor/newsroom/flag-status/index.jsp|fetch"
@@ -1266,47 +1254,47 @@
     "hash": "61d26cfd47861b52",
     "state_status": "full",
     "state_order": null,
-    "last_parsed": "2026-12-15T16:55:17+00:00",
-    "last_checked": "2026-12-15T16:55:17+00:00",
+    "last_parsed": "2026-12-16T07:51:37+00:00",
+    "last_checked": "2026-12-16T07:51:37+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "index|https://governor.ohio.gov/media/news-and-media|fetch"
   },
   "NJ~2": {
-    "hash_changed_at": "2026-12-14T23:06:50+00:00",
+    "hash_changed_at": "2026-12-16T07:51:39+00:00",
     "order_first_seen": null,
     "order_sig": null,
-    "hash": "49d1eb243d0ee93b",
+    "hash": "10dc2c2d265d9eda",
     "state_status": "unknown",
     "state_order": null,
-    "last_parsed": "2026-12-15T16:55:16+00:00",
-    "last_checked": "2026-12-15T16:55:16+00:00",
+    "last_parsed": "2026-12-16T07:51:39+00:00",
+    "last_checked": "2026-12-16T07:51:39+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "diff|https://www.nj.gov/governor/news/2026/approved/news_archive.shtml|fetch"
   },
   "NV~2": {
-    "hash_changed_at": "2026-12-15T16:55:16+00:00",
+    "hash_changed_at": "2026-12-16T07:51:36+00:00",
     "order_first_seen": null,
     "order_sig": null,
-    "hash": "a5783a5500511c64",
+    "hash": "bfc2d0ea940694d0",
     "state_status": "full",
     "state_order": null,
-    "last_parsed": "2026-12-15T16:55:16+00:00",
-    "last_checked": "2026-12-15T16:55:16+00:00",
+    "last_parsed": "2026-12-16T07:51:36+00:00",
+    "last_checked": "2026-12-16T07:51:36+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "index|https://www.gov.nv.gov/press-releases|fetch"
   },
   "UT~2": {
-    "hash_changed_at": "2026-12-15T16:55:16+00:00",
+    "hash_changed_at": "2026-12-16T07:51:37+00:00",
     "order_first_seen": null,
     "order_sig": null,
-    "hash": "6c20484efaa90571",
+    "hash": "e321436dcfb266bf",
     "state_status": "unknown",
     "state_order": null,
-    "last_parsed": "2026-12-15T16:55:16+00:00",
-    "last_checked": "2026-12-15T16:55:16+00:00",
+    "last_parsed": "2026-12-16T07:51:37+00:00",
+    "last_checked": "2026-12-16T07:51:37+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "index|https://governor.utah.gov/news|fetch"
@@ -1318,8 +1306,8 @@
     "hash": "c7e1c2dff19a2d4f",
     "state_status": "unknown",
     "state_order": null,
-    "last_parsed": "2026-12-15T16:55:16+00:00",
-    "last_checked": "2026-12-15T16:55:16+00:00",
+    "last_parsed": "2026-12-16T07:51:37+00:00",
+    "last_checked": "2026-12-16T07:51:37+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "diff|https://governor.wyo.gov/flag-status|fetch"
@@ -1331,8 +1319,8 @@
     "hash": "7d906cde02299a08",
     "state_status": "unknown",
     "state_order": null,
-    "last_parsed": "2026-12-15T16:55:16+00:00",
-    "last_checked": "2026-12-15T16:55:16+00:00",
+    "last_parsed": "2026-12-16T07:51:37+00:00",
+    "last_checked": "2026-12-16T07:51:37+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "index|https://www.pa.gov/governor/newsroom.html|fetch"
@@ -1344,8 +1332,8 @@
     "hash": "ec713b002e662792",
     "state_status": "unknown",
     "state_order": null,
-    "last_parsed": "2026-12-15T16:55:14+00:00",
-    "last_checked": "2026-12-15T16:55:14+00:00",
+    "last_parsed": "2026-12-16T07:51:35+00:00",
+    "last_checked": "2026-12-16T07:51:35+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "diff|https://governor.hawaii.gov/flag-orders|fetch"
@@ -1358,9 +1346,9 @@
     "state_status": "full",
     "state_order": null,
     "last_parsed": "2026-12-15T16:55:16+00:00",
-    "last_checked": "2026-12-15T16:55:16+00:00",
+    "last_checked": "2026-12-16T07:51:37+00:00",
     "articles": {},
-    "consecutive_errors": 0,
+    "consecutive_errors": 1,
     "source": "index|https://gov.texas.gov/news|fetch"
   },
   "MO~2": {
@@ -1369,8 +1357,8 @@
     "hash": "ef2a479dd5b73ebc",
     "state_status": "full",
     "state_order": null,
-    "last_parsed": "2026-12-15T16:55:15+00:00",
-    "last_checked": "2026-12-15T16:55:15+00:00"
+    "last_parsed": "2026-12-16T07:51:36+00:00",
+    "last_checked": "2026-12-16T07:51:36+00:00"
   },
   "_federal_articles_v2": {
     "https://www.whitehouse.gov/presidential-actions/2026/09/restriction-on-entry-of-certain-nonimmigrant-workers-faad/": "Restriction on Entry of Certain Nonimmigrant Workers &#8211; The White House Skip to content Menu Search Search for: Scroll Left News Gallery Livestream Election Integrity SAVE America Trump Accounts Ratepayer Protection Contact News Contact Election Integrity SAVE America Trump Accounts Gallery Livestream Investments Scroll Right Close News Featured Releases Aliens Lab Leak: The True Origins of Covid-19 January 6: A Date Which Will Live in Infamy Arrested: Worst of the Worst This Is Our Why Criminal Aliens Receiving Medicaid The JFK Files The RFK Files Briefings & Statements Fact Sheets Presidential Actions Executive Orders Nominations & Appointments Presidential Memoranda Proclamations Remarks Research Administration President Donald J. Trump First Lady Melania Trump Vice President JD Vance Second Lady Usha Vance The Cabinet Executive Office of The President Office of Management and Budget Office of Science and Technology Policy Council of Economic Advisors Office of the National Cyber Director Office of National Drug Control Policy Council on Environmental Quality Media Photo Gallery Video Library Livestream White House Wire Media Offenders Arcade Priorities Top Priorities Lead the World in AI Grow the Economy Strengthen National Security Reform Government (DOGE) Make America Healthy Again Secure the Border Unleash American Energy Support Public Safety Protect Religious Liberty Key Initiatives Election Integrity The SAVE America Act Working Families Tax Cuts Ratepayer Protection Pledge Fraud Task Force Science: A New Golden Age School Choice Freedom 250 AI.Gov Crypto FIFA Agriculture Restoring Maritime Dominance Fostering the Future Summer Reading Challenge Make America Healthy Again The MAHA Report The Great Healthcare Plan TrumpRx Eat Real Food Presidential Physical Fitness Test Council on Sports, Fitness, and Nutrition Investments Major Investments in America Trump Accounts for Children Trump IRA The Trump Gold Card Pledge to America\u2019s Youth Wins and Achievements About The White House A Timeline History of the United States Our Government America&#8217;s Founding Freedom 250 The Founders Museum America&#8217;s Founding Fathers The Story of America: Video Series Road to Liberty: Video Series Signers of the Declaration of Independence Presidential Walk of Fame Holidays at The White House Christmas at The White House The White House Easter Egg Roll Get Involved Contact The White House Presidential Greetings Visit The White House Download the White House App Apply for an Internship Find Your Representative SAVE America Stay Informed Email Updates Text WIN to 45470 for Alerts Download the White House App Follow on Social Media Featured Featured Official White House App 365 Days of Wins About President Trump About Vice President Vance 365 Days of Wins Official White House App The Great Healthcare Plan INVESTMENT ANNOUNCEMENTS White House Wire First Year in Office America&#039;s Founding East Wing Expansion View Full Video Contact The White House X Instagram TikTok Share Icon Share Icon Facebook YouTube Presidential Actions RESTRICTION ON ENTRY OF CERTAIN NONIMMIGRANT WORKERS Proclamations September 18, 2026 BY THE PRESIDENT OF THE UNITED STATES OF AMERICA A PROCLAMATION On September 19, 2025, Proclamation 10973 (Restriction on Entry of Certain Nonimmigrant Workers) (2025 Proclamation), was issued to address significant abuses of the H-1B nonimmigrant visa program. The restrictions enacted by the 2025 Proclamation have proven to be highly effective but the underlying conditions necessitating the restrictions persist. It is therefore in the interests of the United States to extend the 2025 Proclamation for an additional 12 months, until 12:00 a.m. eastern daylight time on September 21, 2027. As explained in the 2025 Proclamation, the H-1B nonimmigrant visa program was created to bring temporary workers in high-skilled functions into the United States, but it has been exploited to replace, not supplement, American workers with lower-paid labor. Certain employers, including information technology (IT) staffing and outsourcing firms, have abused the system to suppress wages and displace American workers, and this has both harmed the labor market for American workers while also making it difficult to attract and retain the most highly skilled temporary workers. IT staffing and outsourcing firms were found to supply a large volume of entry-level temporary H\u20111B workers, generally at a much lower salary compared to full\u2011time, traditional workers, and some of these firms later outsourced IT roles to cheap labor markets overseas. This has led to a proliferation of lower-paid foreign labor flooding the American labor market and making it difficult for American workers and recent graduates, especially in science, technology, engineering, and math (STEM) fields, to find employment. To combat these abuses, the 2025 Proclamation set forth a restriction on entry of certain H-1B nonimmigrant workers, except for those petitions that were accompanied or supplemented by a $100,000 payment, subject to very limited exceptions. The 2025 Proclamation went into effect on September 21, 2025, and, since then, the $100,000 payment has been made for over 700 petitions. Additionally, the 2025 Proclamation required initiation of rulemakings by the Department of Homeland Security (DHS) and the Department of Labor (DOL) to address systemic H-1B program concerns. On December 29, 2025, DHS published a final rule, titled Weighted Selection Process for Registrants and Petitioners Seeking to File Cap-Subject H-1B Petitions, 90 Fed. Reg. 60864 (DHS final rule), to address the policy goals consistent with section 4(b) of the 2025 Proclamation. Through this rule, DHS created and implemented a weighted selection process that prioritizes the allocation of visas to higher-skilled and higher-paid aliens to better protect the wages, working conditions, and job opportunities for American workers. This policy better serves the intent of the H-1B statutory scheme, incentivizes employers to recruit temporary workers for roles at the highest pay and skill levels, and was in effect for the Fiscal Year (FY) 2027 H-1B cap season. On March 27, 2026, DOL published a notice of proposed rulemaking, titled Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals in the United States, 91 Fed. Reg. 15454, to address the policy goals consistent with section 4(a) of the 2025 Proclamation. The DOL&#8217;s analysis of labor condition application data found that the average wage actually paid to H-1B workers, and the prevailing wage assigned to their positions, both remain well below the average wage earned by comparable American workers. The rule, once finalized, will better align prevailing wage levels with wages paid to similarly employed and located American workers and will strengthen overall program integrity. Finally, my Administration continues to explore other complementary efforts that would, among other things, reform the H-1B program and assist with cost-recovery for immigration program administration. Since the effective date of the 2025 Proclamation and subsequent promulgation of the DHS final rule, there have been several measurable impacts on the H-1B program, including a significant reduction in H-1B registrations filed by large IT outsourcing firms, with the largest IT staffing and outsourcing firms reducing their combined H-1B registrations from 24,946 to 2,055, a 92 percent decrease. There has also been a large reduction in consular processing requests, which are used to bring workers into the United States, noting a nearly 97 percent decrease from the FY 2025 to FY 2027 cap seasons. Finally, there has been a positive shift in FY 2027 H-1B registration and selection data toward higher-skilled and higher-paid workers, with registrations for beneficiaries with at least a U.S. Master&#8217;s degree rising from 45.1 percent of total registrants for FY 2026 to 66.1 percent for FY 2027. Job offers with wages corresponding to the two highest wage levels accounted for approximately 46.3 percent of H-1B registration selections while those corresponding with the lowest wage level accounted for only 17.8 percent. It is reasonable to conclude that the required $100,000 payment and newly implemented weighted selection process have had the combined effect of deterring low-wage and low-skilled recruitment while increasing access for high-skilled and high-wage workers, as intended by the 2025 Proclamation. Although the 2025 Proclamation and subsequent rulemaking have had the desired effects, the underlying conditions precipitating their issuance persist and, without an extension of the 2025 Proclamation, it is highly likely that progress will halt and program abuse will resume, undermining American workers and posing a threat to the labor market that would be detrimental to the interests of the United States. The 2025 Proclamation highlighted a number of concerns, including high unemployment rates for recent graduates, wage suppression, fraud, and national security threats. Currently, these issues continue to undermine our economy, with unemployment rates for recent college graduates standing at 5.7 percent as of June 2026, a marginal decrease from September 2025, when the rate was 5.8 percent. Underemployment for recent college graduates also continues to cause concern, having risen from 41.8 percent in September 2025 to 42 percent as of June 2026. Additionally, while DOL is actively in the process of promulgating a rule to restore integrity to the prevailing wage system, it will take a significant amount of time to correct and balance the labor market. Finally, while fraud and abuse continue to be identified and investigated, these are ongoing and pervasive concerns that require a sustained, comprehensive response reflected in the entry restriction imposed by the 2025 Proclamation. A review of the 2025 Proclamation&#8217;s impacts and other recent policy changes has shown significant measurable changes in H-1B filing patterns that demonstrate the effectiveness of the 2025 Proclamation and a need for its extension. An extension of the 2025 Proclamation will continue to protect the economic and national security interests of the United States, improve labor market access for American workers and graduates, and ensure that employers recruit only the most highly-skilled and essential alien workers when needed in line with the original intent of the program. As a result, the Secretary of State, the Attorney General, the Secretary of Labor, and the Secretary of Homeland Security have jointly recommended an extension of the 2025 Proclamation. As a result of these reviews and considerations, I have decided to continue to impose the limitations set forth in Proclamation 10973 on the entry into the United States by certain nonimmigrant workers. Accordingly, by the authority vested in me as President by the Constitution and the laws of the United States of America, it is hereby ordered: Section 1 . Restriction on Entry . (a) Pursuant to sections 212(f) and 215(a) of the Immigration and Nationality Act (INA) (8 U.S.C. 1182(f) and 1185(a)), the entry into the United States of aliens as nonimmigrants to perform services in a specialty occupation under section 101(a)(15)(H)(i)(b) of the INA (8 U.S.C. 1101(a)(15)(H)(i)(b)), is restricted, except for those aliens whose petitions are accompanied or supplemented by a payment of $100,000 &#8212; subject to the exceptions set forth in subsection (c) of this section. This restriction shall expire, absent extension, 12 months after the effective date of this proclamation, which shall be 12:01 a.m. eastern daylight time on September 21, 2026. (b) The Secretary of Homeland Security shall restrict decisions on petitions not accompanied by a $100,000 payment for H-1B specialty occupation workers under section 101(a)(15)(H)(i)(b) of the INA, who are currently outside the United States, for 12 months following the effective date of this proclamation as set forth in subsection (a) of this section. (c) The restriction imposed pursuant to subsections (a) and (b) of this section shall not apply to any individual alien, all aliens working for a company, or all aliens working in an industry, if the Secretary of Homeland Security determines, in the Secretary&#8217;s discretion, that the hiring of such aliens to be employed as H-1B specialty occupation workers is in the national interest and does not pose a threat to the security or welfare of the United States. Sec . 2 . Compliance . (a) Employers shall, prior to filing an H-1B petition on behalf of an alien outside the United States, obtain and retain documentation showing that the payment described in section 1 of this proclamation has been made. (b) The Secretary of State shall verify receipt of payment of the amount described in section 1 of this proclamation during the H-1B visa petition process and shall approve only those visa applications for which the filing employer has made the payment described in section 1 of this proclamation. (c) The Department of State and the Department of Homeland Security shall coordinate to take all necessary and appropriate action to implement this proclamation and to deny entry to the United States to any H-1B nonimmigrant for whom the prospective employer has not made the payment described in section 1 of this proclamation. Sec . 3 . Scope and Implementation of Restriction on Entry . (a) The restriction on entry pursuant to section 1 of this proclamation shall apply only to aliens who enter or attempt to enter the United States after the effective date of this proclamation as set forth in section 1(a) of this proclamation. This restriction applies to aliens who must seek admission to the United States to effectuate the approval of a petition described in section 1 of this proclamation, including through consular notification, notification at a port of entry, pre\u2011flight inspection, or pre-clearance. (b) No later than 30 days following the completion of the H-1B lottery that immediately follows this proclamation, the Secretary of State, the Attorney General, the Secretary of Labor, and the Secretary of Homeland Security shall jointly submit to the President, through the Assistant to the President and Homeland Security Advisor, a recommendation on whether an additional extension or renewal of the restriction on entry pursuant to section 1 of this proclamation is in the interests of the United States. Sec . 4 . General Provisions . (a) Nothing in this proclamation shall be construed to impair or otherwise affect: (i) the authority granted by law to an executive department or agency, or the head thereof; or (ii) the functions of the Director of the Office of Management and Budget relating to budgetary, administrative, or legislative proposals. (b) This proclamation shall be implemented consistent with applicable law and subject to the availability of appropriations. (c) This proclamation is not intended to, and does not, create any right or benefit, substantive or procedural, enforceable at law or in equity by any party against the United States, its departments, agencies, or entities, its officers, employees, or agents, or any other person. IN WITNESS WHEREOF, I have hereunto set my hand this eighteenth day of September, in the year of our Lord two thousand twenty-six, and of the Independence of the United States of America the two hundred and fifty-first. DONALD J. TRUMP Related Restriction on Entry of Certain Nonimmigrant Workers Presidential Actions , Proclamations September 19, 2025 Fact Sheet: President Donald J. Trump Suspends the Entry of Certain Alien Nonimmigrant Workers Fact Sheets September 19, 2025 Enhancing Program Integrity and Integrity and Interagency Coordination in the Administration of the H-1B Nonimmigrant Visa Program Presidential Actions , Executive Orders September 18, 2026 H-1B FAQ Releases September 21, 2025 Fact Sheet: President Donald J. Trump Further Enhances Program Integrity and Interagency Coordination in the H-1B Visa Program Fact Sheets September 18, 2026 1 2 3 &hellip; 86 Next Page About Administration Contact Internships Stay Informed Privacy Policy Media News Gallery Video Library Media Offenders White House Wire Initiatives Freedom 250 Investments Working Families Tax Cuts AI.Gov DOGE Subscribe to the WH Newsletter Please leave blank. Click here or text 45470 to receive updates Download The White House App: Available On The App Store Get It On Google Play Get Updates Straight to Your Desktop Available On Download Browser Extension Enable Desktop Notifications X Instagram TikTok Share Icon Share Icon Facebook YouTube Your browser does not support the audio element. Click to listen 0:00 11:35 0.75\u00d7 1\u00d7 1.5\u00d7 2\u00d7 Notifications",
@@ -1407,7 +1395,8 @@
     "https://www.whitehouse.gov/presidential-actions/2026/11/thanksgiving-day-2026/": "Thanksgiving Day, 2026 &#8211; The White House Skip to content Menu Search Search for: Scroll Left News Gallery Livestream Transparency SAVE America Trump Accounts Trump TV Contact News Contact Transparency SAVE America Trump Accounts Gallery Trump TV Livestream Investments Scroll Right Close News Featured Releases Aliens Lab Leak: The True Origins of Covid-19 January 6: A Date Which Will Live in Infamy Arrested: Worst of the Worst This Is Our Why Criminal Aliens Receiving Medicaid The JFK Files The RFK Files Sail On: Columbus Day Briefings & Statements Fact Sheets Presidential Actions Executive Orders Nominations & Appointments Presidential Memoranda Proclamations Remarks Research Administration President Donald J. Trump First Lady Melania Trump Vice President JD Vance Second Lady Usha Vance The Cabinet Executive Office of The President Office of Management and Budget Office of Science and Technology Policy Council of Economic Advisors Office of the National Cyber Director Office of National Drug Control Policy Council on Environmental Quality Media Trump TV Photo Gallery Video Library Livestream White House Wire Media Offenders Arcade Priorities Top Priorities Lead the World in SI Grow the Economy Strengthen National Security Reform Government (DOGE) Make America Healthy Again Secure the Border Unleash American Energy Support Public Safety Protect Religious Liberty Key Initiatives Election Integrity & Government Transparency The SAVE America Act Working Families Tax Cuts Ratepayer Protection Pledge Fraud Task Force Science: A New Golden Age School Choice Freedom 250 AI.Gov Crypto FIFA Agriculture Restoring Maritime Dominance Fostering the Future Summer Reading Challenge Make America Healthy Again The MAHA Report The Great Healthcare Plan TrumpRx Eat Real Food Presidential Physical Fitness Test Council on Sports, Fitness, and Nutrition Investments Major Investments in America Trump Accounts for Children Trump IRA The Trump Gold Card Manufacturing Investments Map Pledge to America\u2019s Youth Wins and Achievements About The White House A Timeline History of the United States The Presidents Our Government America&#8217;s Founding Freedom 250 The Founders Museum America&#8217;s Founding Fathers The Story of America: Video Series Road to Liberty: Video Series Signers of the Declaration of Independence Presidential Walk of Fame Holidays at The White House Christmas at The White House The White House Easter Egg Roll Get Involved Contact The White House Presidential Greetings Visit The White House Download the White House App Apply for an Internship Find Your Representative SAVE America Stay Informed Email Updates Text WIN to 45470 for Alerts Download the White House App Follow on Social Media Featured Featured Official White House App 365 Days of Wins About President Trump About Vice President Vance 365 Days of Wins Official White House App The Great Healthcare Plan INVESTMENT ANNOUNCEMENTS White House Wire First Year in Office America&#039;s Founding East Wing Expansion X Instagram TikTok Share Icon Share Icon Facebook YouTube Presidential Actions THANKSGIVING DAY, 2026 Proclamations November 25, 2026 As families and friends gather across our country to celebrate Thanksgiving in this 250th anniversary year of American Independence, we pledge to carry forward the spirit of faith and fellowship that marked the first Thanksgiving feast, and we renew our mission to continue ushering in the Golden Age of America so that every citizen has the opportunity to achieve their American Dream. More than four centuries ago, 102 passengers set sail aboard the Mayflower on a daring voyage across the Atlantic Ocean that would forever change the course of humanity. Fleeing religious persecution and seeking the promise of freedom found in the New World, these brave Pilgrims endured a treacherous journey and reached the shores of New England in November of 1620. A brutal winter followed, bringing unimaginable hardship and claiming the lives of nearly half of the souls who had made the crossing. Sustained only by their unfailing faith in Jesus Christ and the bonds they formed in caring for one another, this small community persisted with remarkable strength of spirit and laid the foundations for our civilization &#8212; forging a friendship with the Wampanoag people, learning to cultivate the land, and gathering a successful harvest in the following autumn. Filled with gratitude to our Lord for these magnificent blessings, the Pilgrims joined the Wampanoag in a celebration that became the first Thanksgiving. The faith and gratitude that sustained our forebears still remain at the heart of our Thanksgiving traditions and national character. In every generation since, these enduring values have inspired proud citizens to persevere through adversity, build a land of opportunity, and pass the blessings of liberty to their children &#8212; making our Nation stronger, our future brighter, and the promise of America greater than ever before. On this blessed day, we celebrate the glorious land that has allowed all people to worship freely and openly since its founding, and we remember that this solemn conviction anchors our national identity: America is &#8212; and always will be &#8212; one Nation under the eternal providence and goodness of God. Through every trial and triumph, our trust in Him has strengthened our people and inspired us to carry the flame of liberty forward. As we gather with our loved ones to celebrate the innumerable blessings of our Republic, we also pay special tribute to the brave men and women of our Armed Forces whose commitment to duty draws them far from home and family. Their courage and sacrifice secure the way of life we cherish, and we salute them for their unwavering dedication to defending our Nation and keeping the American People safe throughout this holiday season. This Thanksgiving, we uphold a beloved American tradition older than our Nation itself. May we remain steadfast in our mission to restore American greatness, faithful in our devotion to Almighty God, and united in our resolve to preserve His blessings of freedom and prosperity for centuries to come. NOW, THEREFORE, I, DONALD J. TRUMP, President of the United States of America, by virtue of the authority vested in me by the Constitution and the laws of the United States, do hereby proclaim Thursday, November 26, 2026, as a National Day of Thanksgiving. I encourage all Americans to gather in homes and places of worship and offer a prayer of thanks to God for our many blessings. IN WITNESS WHEREOF, I have hereunto set my hand this twenty-fourth day of November, in the year of our Lord two thousand twenty-six, and of the Independence of the United States of America the two hundred and fifty-first. DONALD J. TRUMP Related Thanksgiving Day, 2025 Presidential Actions , Proclamations November 25, 2025 Religious Freedom Day, 2026 Presidential Actions , Proclamations January 16, 2026 Year of Celebration and Rededication, 2026 Presidential Actions , Proclamations January 29, 2026 Presidential Message on National Day of Prayer Briefings & Statements May 6, 2026 Greek Independence Day: A National Day of Celebration of Greek and American Democracy, 2026 Presidential Actions , Proclamations March 24, 2026 1 2 3 &hellip; 98 Next Page About Administration Contact Internships Stay Informed Privacy Policy Media News Gallery Video Library Media Offenders White House Wire Initiatives Freedom 250 Investments Working Families Tax Cuts SI.gov DOGE Subscribe to the WH Newsletter Please leave blank. Click here or text 45470 to receive updates Download The White House App: Available On The App Store Get It On Google Play Get Updates Straight to Your Desktop Available On Download Browser Extension Enable Desktop Notifications X Instagram TikTok Share Icon Share Icon Facebook YouTube Notifications",
     "https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/": "NATIONAL PEARL HARBOR REMEMBRANCE DAY, 2026 &#8211; The White House Skip to content Menu Search Search for: Scroll Left News Gallery Livestream Transparency SAVE America Trump Accounts Trump TV Contact News Contact Transparency SAVE America Trump Accounts Gallery Trump TV Livestream Investments Scroll Right Close News Featured Releases Aliens Lab Leak: The True Origins of Covid-19 January 6: A Date Which Will Live in Infamy Arrested: Worst of the Worst This Is Our Why Criminal Aliens Receiving Medicaid The JFK Files The RFK Files Sail On: Columbus Day Briefings & Statements Fact Sheets Presidential Actions Executive Orders Nominations & Appointments Presidential Memoranda Proclamations Remarks Research Administration President Donald J. Trump First Lady Melania Trump Vice President JD Vance Second Lady Usha Vance The Cabinet Executive Office of The President Office of Management and Budget Office of Science and Technology Policy Council of Economic Advisors Office of the National Cyber Director Office of National Drug Control Policy Council on Environmental Quality Media Trump TV Photo Gallery Video Library Livestream White House Wire Media Offenders Arcade Priorities Top Priorities Lead the World in SI Grow the Economy Strengthen National Security Reform Government (DOGE) Make America Healthy Again Secure the Border Unleash American Energy Support Public Safety Protect Religious Liberty Key Initiatives Election Integrity & Government Transparency The SAVE America Act Working Families Tax Cuts Ratepayer Protection Pledge Fraud Task Force Science: A New Golden Age School Choice Freedom 250 AI.Gov Crypto FIFA Agriculture Restoring Maritime Dominance Fostering the Future Summer Reading Challenge Make America Healthy Again The MAHA Report The Great Healthcare Plan TrumpRx Eat Real Food Presidential Physical Fitness Test Council on Sports, Fitness, and Nutrition Investments Major Investments in America Trump Accounts for Children Trump IRA The Trump Gold Card Manufacturing Investments Map Pledge to America\u2019s Youth Wins and Achievements About The White House A Timeline History of the United States The Presidents Our Government America&#8217;s Founding Freedom 250 The Founders Museum America&#8217;s Founding Fathers The Story of America: Video Series Road to Liberty: Video Series Signers of the Declaration of Independence Presidential Walk of Fame Holidays at The White House Christmas at The White House The White House Easter Egg Roll Get Involved Contact The White House Presidential Greetings Visit The White House Download the White House App Apply for an Internship Find Your Representative SAVE America Stay Informed Email Updates Text WIN to 45470 for Alerts Download the White House App Follow on Social Media Featured Featured Official White House App 365 Days of Wins About President Trump About Vice President Vance 365 Days of Wins Official White House App The Great Healthcare Plan INVESTMENT ANNOUNCEMENTS White House Wire First Year in Office America&#039;s Founding East Wing Expansion X Instagram TikTok Share Icon Share Icon Facebook YouTube Presidential Actions NATIONAL PEARL HARBOR REMEMBRANCE DAY, 2026 Proclamations December 4, 2026 Eighty-five years ago, a peaceful Sunday morning on the Hawaiian island of Oahu was shattered when Imperial Japanese air and naval forces launched an unprovoked surprise attack on the United States Pacific Fleet at Pearl Harbor. That fateful day tragically claimed the lives of more than 2,400 souls and wounded more than 1,100 service members and civilians in the most infamous military assault our Nation has ever faced. Today, we pay tribute to the Americans who fought and perished during the attack on Pearl Harbor, salute the veterans who bravely served our Nation during World War II, and reaffirm our commitment to securing lasting peace through unquestioned strength for generations to come. The horrific events of December 7, 1941, were defined not only by unrelenting chaos and destruction but also by innumerable acts of heroism, selflessness, and devotion to duty by our noble defenders. During the course of less than 2 harrowing hours, hundreds of enemy warplanes descended upon Oahu in 2 ferocious waves, striking airfields from Hickam Field to Kaneohe Bay and putting more than 300 American aircraft out of action. Along Battleship Row and beyond, bombs and torpedoes sank or damaged 21 vessels of our Pacific Fleet, including the USS ARIZONA, which to this day remains the eternal resting place of more than 900 of her crew entombed within her hull. Amid burning oil and enemy fire, sailors and Marines pulled wounded shipmates from the water and manned their guns aboard stricken ships with a valor that would earn 15 of them the Medal of Honor. In the aftermath, as thick black smoke still hung over the harbor, our entire Nation was shell-shocked, yet from the depths of grief and horror America&#8217;s exceptionalism and fighting spirit emerged. The attack propelled us into the Second World War with unwavering determination to defend our founding ideals &#8212; a righteous fight against tyranny that would take nearly 4 long years to vanquish. Today, our former adversary stands as one of our closest friends, and the United States\u2013Japan alliance represents the cornerstone of peace, security, and prosperity in the Indo\u2011Pacific. Though decades have passed, America must remain vigilant against evil forces that would threaten our way of life. Our Nation depends upon its warfighters to safeguard our glorious liberty when duty calls, and my Administration is dedicated to ensuring our military remains the most powerful fighting force on Earth. This National Pearl Harbor Remembrance Day, we honor the brave patriots who perished on that &#8220;date which will live in infamy&#8221; and the warfighters of the Greatest Generation, whose unbreakable resolve, courage, and grit led to our ultimate victory in World War II. These champions of freedom secured our future and changed the course of history, and our grateful Nation will never forget their immeasurable sacrifices. The Congress, by Public Law 103-308, as amended, has designated December 7 of each year as &#8220;National Pearl Harbor Remembrance Day.&#8221; NOW, THEREFORE, I, DONALD J. TRUMP, President of the United States of America, by virtue of the authority vested in me by the Constitution and the laws of the United States, do hereby proclaim December 7, 2026, as National Pearl Harbor Remembrance Day. I encourage all Americans to observe this solemn day and to honor our military, past and present, with appropriate ceremonies and activities. I urge all Federal agencies and interested organizations, groups, and individuals to fly the flag of the United States at half-staff in honor of those American patriots who died as a result of their service at Pearl Harbor. IN WITNESS WHEREOF, I have hereunto set my hand this fourth day of December, in the year of our Lord two thousand twenty-six, and of the Independence of the United States of America the two hundred and fifty-first. DONALD J. TRUMP Related National Pearl Harbor Remembrance Day, 2025 Presidential Actions , Proclamations December 5, 2025 Victory Day for World War II, 2025 Presidential Actions , Proclamations May 8, 2025 Presidential Message on the 83rd Anniversary of the Battle of Midway Briefings & Statements June 4, 2025 Presidential Message on National Korean War Veterans Armistice Day Briefings & Statements July 28, 2025 Presidential Message on the 80th Anniversary of Winning World War II Briefings & Statements August 14, 2025 1 2 3 &hellip; 136 Next Page About Administration Contact Internships Stay Informed Privacy Policy Media News Gallery Video Library Media Offenders White House Wire Initiatives Freedom 250 Investments Working Families Tax Cuts SI.gov DOGE Subscribe to the WH Newsletter Please leave blank. Click here or text 45470 to receive updates Download The White House App: Available On The App Store Get It On Google Play Get Updates Straight to Your Desktop Available On Download Browser Extension Enable Desktop Notifications X Instagram TikTok Share Icon Share Icon Facebook YouTube Your browser does not support the audio element. Click to listen 0:00 3:10 0.75\u00d7 1\u00d7 1.5\u00d7 2\u00d7 Notifications",
     "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-americans-from-foreign-extremism/": "Protecting Americans from Foreign Extremism &#8211; The White House Skip to content Menu Search Search for: Scroll Left News Gallery Livestream Transparency SAVE America Trump Accounts Trump TV Contact News Contact Transparency SAVE America Trump Accounts Gallery Trump TV Livestream Investments Scroll Right Close News Featured Releases Aliens Lab Leak: The True Origins of Covid-19 January 6: A Date Which Will Live in Infamy Arrested: Worst of the Worst This Is Our Why Criminal Aliens Receiving Medicaid The JFK Files The RFK Files Sail On: Columbus Day Briefings & Statements Fact Sheets Presidential Actions Executive Orders Nominations & Appointments Presidential Memoranda Proclamations Remarks Research Administration President Donald J. Trump First Lady Melania Trump Vice President JD Vance Second Lady Usha Vance The Cabinet Executive Office of The President Office of Management and Budget Office of Science and Technology Policy Council of Economic Advisors Office of the National Cyber Director Office of National Drug Control Policy Council on Environmental Quality Media Trump TV Photo Gallery Video Library Livestream White House Wire Media Offenders Arcade Priorities Top Priorities Lead the World in SI Grow the Economy Strengthen National Security Reform Government (DOGE) Make America Healthy Again Secure the Border Unleash American Energy Support Public Safety Protect Religious Liberty Key Initiatives Election Integrity & Government Transparency The SAVE America Act Working Families Tax Cuts Ratepayer Protection Pledge Fraud Task Force Science: A New Golden Age School Choice Freedom 250 AI.Gov Crypto FIFA Agriculture Restoring Maritime Dominance Fostering the Future Summer Reading Challenge Make America Healthy Again The MAHA Report The Great Healthcare Plan TrumpRx Eat Real Food Presidential Physical Fitness Test Council on Sports, Fitness, and Nutrition Investments Major Investments in America Trump Accounts for Children Trump IRA The Trump Gold Card Manufacturing Investments Map Pledge to America\u2019s Youth Wins and Achievements About The White House A Timeline History of the United States The Presidents Our Government America&#8217;s Founding Freedom 250 The Founders Museum America&#8217;s Founding Fathers The Story of America: Video Series Road to Liberty: Video Series Signers of the Declaration of Independence Presidential Walk of Fame Holidays at The White House Christmas at The White House The White House Easter Egg Roll Get Involved Contact The White House Presidential Greetings Visit The White House Download the White House App Apply for an Internship Find Your Representative SAVE America Stay Informed Email Updates Text WIN to 45470 for Alerts Download the White House App Follow on Social Media Featured Featured Official White House App 365 Days of Wins About President Trump About Vice President Vance 365 Days of Wins Official White House App The Great Healthcare Plan INVESTMENT ANNOUNCEMENTS White House Wire First Year in Office America&#039;s Founding East Wing Expansion X Instagram TikTok Share Icon Share Icon Facebook YouTube Presidential Actions PROTECTING AMERICANS FROM FOREIGN EXTREMISM Proclamations December 10, 2026 By the authority vested in me as President by the Constitution and the laws of the United States of America, it is hereby ordered: Section 1. Purpose and Policy. The Federal Government has a fundamental obligation to guarantee the safety and security of the American people. Every day, malicious actors around the world seek to enter our Nation to commit crime, fraud, and terrorism. The United States must continue to ensure that aliens do not pose threats to the safety, rights, and freedoms of the American people. Our Nation should not welcome aliens who are likely to take hostile actions against the citizens, culture, Government, institutions, or founding principles of the United States. Nor should our Nation welcome aliens who even advocate for abhorrent practices such as sex crimes against women and children, human or sex trafficking, and violence against law enforcement officers. Aliens who advocate for such heinous and anti-American conduct and positions are more likely to incite and engage in unlawful conduct once they enter the United States. Foreign governments should be aware that such conduct by their citizens may result in the exclusion from the United States of their citizens engaged in such conduct. It is therefore necessary for officials who adjudicate whether aliens may enter the United States to take additional measures to preclude the entry of aliens who engage in nefarious conduct; espouse extremist beliefs; or otherwise threaten the security, safety, or well-being of the United States or its people. Sec . 2 . Authorities . Pursuant to section 301 of title 3, United States Code, the authority granted to the President under section 215(a) of the Immigration and Nationality Act, 8 U.S.C. 1185(a), is hereby delegated to the Secretary of State to the extent necessary to implement this order, including the authority to issue or adopt rules, policies, operational guidance, or other guidance to carry out this order. Sec . 3 . Considerations for Visa Issuance. (a) In adjudicating applications for visas to enter the United States, the Secretary of State shall ensure that consular officers consider whether an alien has engaged in, incited, solicited, threatened, or otherwise encouraged, advocated, endorsed, promoted, or expressed support for any of the following: (i) sex crimes against women or children; (ii) chemical or surgical mutilation of children; (iii) human or sex trafficking; (iv) violence against women; (v) violence against law enforcement officers or other public officials; (vi) making false statements to obtain Government services or benefits, or to otherwise defraud the United States Government or taxpayers; (vii) the belief that they or other persons present in the United States, regardless of their legal status, are entitled to financial support from the United States Government or taxpayers; and (viii) hostility to Americans as a group, nationality, or historical people. (b) In adjudicating applications for immigrant visas to enter the United States, the Secretary of State shall ensure that consular officers consider whether an alien bears any animus towards the citizens, culture, Government, institutions, or founding principles of the United States. Sec . 4 . Guidance. To the extent consistent with applicable law, United States Citizenship and Immigration Services shall adjust its guidance under section 103(a)(3) and section 245(a) of the Immigration and Nationality Act, 8 U.S.C. 1103(a) and 8 U.S.C. 1255(a), to further the objectives of this order. Sec . 5 . Severability . If any provision of this order, or the application of any provision to any person or circumstance, is held to be invalid, the remainder of this order and the application of its provisions to any other persons or circumstances shall not be affected thereby. Sec . 6 . General Provisions . (a) Nothing in this order shall be construed to impair or otherwise affect: (i) the authority granted by law to an executive department or agency, or the head thereof; or (ii) the functions of the Director of the Office of Management and Budget relating to budgetary, administrative, or legislative proposals. (b) This order shall be implemented consistent with applicable law and subject to the availability of appropriations. (c) This order is not intended to, and does not, create any right or benefit, substantive or procedural, enforceable at law or in equity by any party against the United States, its departments, agencies, or entities, its officers, employees, or agents, or any other person. (d) The costs for publication of this order shall be borne by the Department of State. DONALD J. TRUMP THE WHITE HOUSE, December 9, 2026. Related Fact Sheet: President Donald J. Trump Protects Americans from Foreign Extremism Entering Our Country Fact Sheets December 10, 2026 Protecting The United States From Foreign Terrorists And Other National Security And Public Safety Threats Presidential Actions January 20, 2025 Protecting American Communities from Criminal Aliens Presidential Actions , Executive Orders April 28, 2025 Ending Birth Tourism Presidential Actions , Executive Orders August 6, 2026 Restricting The Entry of Foreign Nationals to Protect the United States from Foreign Terrorists and Other National Security and Public Safety Threats Presidential Actions , Proclamations June 4, 2025 1 2 3 &hellip; 143 Next Page About Administration Contact Internships Stay Informed Privacy Policy Media News Gallery Video Library Media Offenders White House Wire Initiatives Freedom 250 Investments Working Families Tax Cuts SI.gov DOGE Subscribe to the WH Newsletter Please leave blank. Click here or text 45470 to receive updates Download The White House App: Available On The App Store Get It On Google Play Get Updates Straight to Your Desktop Available On Download Browser Extension Enable Desktop Notifications X Instagram TikTok Share Icon Share Icon Facebook YouTube Your browser does not support the audio element. Click to listen 0:00 4:01 0.75\u00d7 1\u00d7 1.5\u00d7 2\u00d7 Notifications",
-    "https://www.whitehouse.gov/presidential-actions/2026/12/the-trump-route-for-international-peace-and-prosperity-accords-declaration/": "The Trump Route for International Peace and Prosperity Accords Declaration &#8211; The White House Skip to content Menu Search Search for: Scroll Left News Gallery Livestream Transparency SAVE America Trump Accounts Trump TV Contact News Contact Transparency SAVE America Trump Accounts Gallery Trump TV Livestream Investments Scroll Right Close News Featured Releases Aliens Lab Leak: The True Origins of Covid-19 January 6: A Date Which Will Live in Infamy Arrested: Worst of the Worst This Is Our Why Criminal Aliens Receiving Medicaid The JFK Files The RFK Files Sail On: Columbus Day Army-Navy Briefings & Statements Fact Sheets Presidential Actions Executive Orders Nominations & Appointments Presidential Memoranda Proclamations Remarks Research Administration President Donald J. Trump First Lady Melania Trump Vice President JD Vance Second Lady Usha Vance The Cabinet Executive Office of The President Office of Management and Budget Office of Science and Technology Policy Council of Economic Advisors Office of the National Cyber Director Office of National Drug Control Policy Council on Environmental Quality Media Trump TV Photo Gallery Video Library Livestream White House Wire Media Offenders Arcade Priorities Top Priorities Lead the World in SI Grow the Economy Strengthen National Security Reform Government (DOGE) Make America Healthy Again Secure the Border Unleash American Energy Support Public Safety Protect Religious Liberty Key Initiatives Election Integrity & Government Transparency The SAVE America Act Working Families Tax Cuts Ratepayer Protection Pledge Fraud Task Force Science: A New Golden Age School Choice Freedom 250 SI.gov Crypto FIFA Agriculture Restoring Maritime Dominance Fostering the Future Summer Reading Challenge Make America Healthy Again The MAHA Report The Great Healthcare Plan TrumpRx Eat Real Food Presidential Physical Fitness Test Council on Sports, Fitness, and Nutrition Investments Major Investments in America Trump Accounts for Children Trump IRA The Trump Gold Card Manufacturing Investments Map Pledge to America\u2019s Youth Wins and Achievements About The White House A Timeline History of the United States The Presidents Our Government America&#8217;s Founding Freedom 250 The Founders Museum America&#8217;s Founding Fathers The Story of America: Video Series Road to Liberty: Video Series Signers of the Declaration of Independence Presidential Walk of Fame Holidays at The White House Christmas at The White House Advent Calendar The White House Easter Egg Roll National Thanksgiving Turkey Pardon Get Involved Contact The White House Presidential Greetings Visit The White House Download the White House App Apply for an Internship Find Your Representative SAVE America Stay Informed Email Updates Text WIN to 45470 for Alerts Download the White House App Follow on Social Media Featured Featured Official White House App 365 Days of Wins About President Trump About Vice President Vance 365 Days of Wins Official White House App The Great Healthcare Plan INVESTMENT ANNOUNCEMENTS White House Wire First Year in Office America&#039;s Founding East Wing Expansion X Instagram TikTok Share Icon Share Icon Facebook YouTube Presidential Actions The Trump Route for International Peace and Prosperity Accords Declaration Proclamations December 15, 2026 We, the undersigned, recognize the importance of building lasting peace, cooperation, and prosperity across the South Caucasus and Central Asia, and between Asia and Europe. We honor the courage of Armenia and Azerbaijan in choosing peace, which has made this moment possible. We respect the sovereignty, independence, territorial integrity, and internationally recognized borders of each of our nations, and we commit to resolve our differences peacefully. We believe that investment, trade, and shared prosperity are the strongest foundations of peace and normalization between neighbors. We recognize that chokepoints endanger the world economy. This unique moment reopens a route between Asia and Europe that has been closed for decades. We welcome the Trump Route for International Peace and Prosperity (hereafter, \u201cthe Trump Route\u201d), open to all who respect the sovereignty and laws of the states through which it passes. We commit to work with our best efforts to make the most of the Trump Route, and to share best practices so that it transforms our region and improves the lives of its people. We encourage exchanges between our peoples in business, education, and culture to deepen understanding and friendship. We welcome other nations that share these principles to join the Trump Route Accords. We pursue a vision of a region joined by open roads, where neighbors become partners and prosperity reaches all its peoples. Signed at Doral, Florida on December 15, 2026. For the Government of the For the Government of the United States of America Republic of Azerbaijan For the Government of the For the Government of the Republic of Armenia Republic of Kazakhstan For the Government of the For the Government of the Republic of Uzbekistan Republic of T\u00fcrkiye Related President Trump Brokers Another Historic Peace Deal Releases August 8, 2025 The Trump Declaration for Enduring Peace and Prosperity Presidential Actions , Presidential Memoranda October 13, 2025 First Lady Melania Trump and IAEA Partner to Advance Nuclear Technology Education for Peaceful Purposes Briefings & Statements December 14, 2026 First Lady Melania Trump Unites Russia and Ukraine at The White House Following Historic Ceasefire Briefings & Statements November 5, 2026 Joint Declaration by the Prime Minister of the Kingdom of Cambodia and the Prime Minister of the Kingdom of Thailand on the outcomes of their meeting in Kuala Lampur, Malaysia Briefings & Statements October 26, 2025 1 2 3 &hellip; 22 Next Page About Administration Contact Internships Stay Informed Privacy Policy Media News Gallery Video Library Media Offenders White House Wire Initiatives Freedom 250 Investments Working Families Tax Cuts SI.gov DOGE Subscribe to the WH Newsletter Please leave blank. Click here or text 45470 to receive updates Download The White House App: Available On The App Store Get It On Google Play Get Updates Straight to Your Desktop Available On Download Browser Extension Enable Desktop Notifications X Instagram TikTok Share Icon Share Icon Facebook YouTube Your browser does not support the audio element. Click to listen 0:00 1:26 0.75\u00d7 1\u00d7 1.5\u00d7 2\u00d7 Notifications"
+    "https://www.whitehouse.gov/presidential-actions/2026/12/the-trump-route-for-international-peace-and-prosperity-accords-declaration/": "The Trump Route for International Peace and Prosperity Accords Declaration &#8211; The White House Skip to content Menu Search Search for: Scroll Left News Gallery Livestream Transparency SAVE America Trump Accounts Trump TV Contact News Contact Transparency SAVE America Trump Accounts Gallery Trump TV Livestream Investments Scroll Right Close News Featured Releases Aliens Lab Leak: The True Origins of Covid-19 January 6: A Date Which Will Live in Infamy Arrested: Worst of the Worst This Is Our Why Criminal Aliens Receiving Medicaid The JFK Files The RFK Files Sail On: Columbus Day Army-Navy Briefings & Statements Fact Sheets Presidential Actions Executive Orders Nominations & Appointments Presidential Memoranda Proclamations Remarks Research Administration President Donald J. Trump First Lady Melania Trump Vice President JD Vance Second Lady Usha Vance The Cabinet Executive Office of The President Office of Management and Budget Office of Science and Technology Policy Council of Economic Advisors Office of the National Cyber Director Office of National Drug Control Policy Council on Environmental Quality Media Trump TV Photo Gallery Video Library Livestream White House Wire Media Offenders Arcade Priorities Top Priorities Lead the World in SI Grow the Economy Strengthen National Security Reform Government (DOGE) Make America Healthy Again Secure the Border Unleash American Energy Support Public Safety Protect Religious Liberty Key Initiatives Election Integrity & Government Transparency The SAVE America Act Working Families Tax Cuts Ratepayer Protection Pledge Fraud Task Force Science: A New Golden Age School Choice Freedom 250 SI.gov Crypto FIFA Agriculture Restoring Maritime Dominance Fostering the Future Summer Reading Challenge Make America Healthy Again The MAHA Report The Great Healthcare Plan TrumpRx Eat Real Food Presidential Physical Fitness Test Council on Sports, Fitness, and Nutrition Investments Major Investments in America Trump Accounts for Children Trump IRA The Trump Gold Card Manufacturing Investments Map Pledge to America\u2019s Youth Wins and Achievements About The White House A Timeline History of the United States The Presidents Our Government America&#8217;s Founding Freedom 250 The Founders Museum America&#8217;s Founding Fathers The Story of America: Video Series Road to Liberty: Video Series Signers of the Declaration of Independence Presidential Walk of Fame Holidays at The White House Christmas at The White House Advent Calendar The White House Easter Egg Roll National Thanksgiving Turkey Pardon Get Involved Contact The White House Presidential Greetings Visit The White House Download the White House App Apply for an Internship Find Your Representative SAVE America Stay Informed Email Updates Text WIN to 45470 for Alerts Download the White House App Follow on Social Media Featured Featured Official White House App 365 Days of Wins About President Trump About Vice President Vance 365 Days of Wins Official White House App The Great Healthcare Plan INVESTMENT ANNOUNCEMENTS White House Wire First Year in Office America&#039;s Founding East Wing Expansion X Instagram TikTok Share Icon Share Icon Facebook YouTube Presidential Actions The Trump Route for International Peace and Prosperity Accords Declaration Proclamations December 15, 2026 We, the undersigned, recognize the importance of building lasting peace, cooperation, and prosperity across the South Caucasus and Central Asia, and between Asia and Europe. We honor the courage of Armenia and Azerbaijan in choosing peace, which has made this moment possible. We respect the sovereignty, independence, territorial integrity, and internationally recognized borders of each of our nations, and we commit to resolve our differences peacefully. We believe that investment, trade, and shared prosperity are the strongest foundations of peace and normalization between neighbors. We recognize that chokepoints endanger the world economy. This unique moment reopens a route between Asia and Europe that has been closed for decades. We welcome the Trump Route for International Peace and Prosperity (hereafter, \u201cthe Trump Route\u201d), open to all who respect the sovereignty and laws of the states through which it passes. We commit to work with our best efforts to make the most of the Trump Route, and to share best practices so that it transforms our region and improves the lives of its people. We encourage exchanges between our peoples in business, education, and culture to deepen understanding and friendship. We welcome other nations that share these principles to join the Trump Route Accords. We pursue a vision of a region joined by open roads, where neighbors become partners and prosperity reaches all its peoples. Signed at Doral, Florida on December 15, 2026. For the Government of the For the Government of the United States of America Republic of Azerbaijan For the Government of the For the Government of the Republic of Armenia Republic of Kazakhstan For the Government of the For the Government of the Republic of Uzbekistan Republic of T\u00fcrkiye Related President Trump Brokers Another Historic Peace Deal Releases August 8, 2025 The Trump Declaration for Enduring Peace and Prosperity Presidential Actions , Presidential Memoranda October 13, 2025 First Lady Melania Trump and IAEA Partner to Advance Nuclear Technology Education for Peaceful Purposes Briefings & Statements December 14, 2026 First Lady Melania Trump Unites Russia and Ukraine at The White House Following Historic Ceasefire Briefings & Statements November 5, 2026 Joint Declaration by the Prime Minister of the Kingdom of Cambodia and the Prime Minister of the Kingdom of Thailand on the outcomes of their meeting in Kuala Lampur, Malaysia Briefings & Statements October 26, 2025 1 2 3 &hellip; 22 Next Page About Administration Contact Internships Stay Informed Privacy Policy Media News Gallery Video Library Media Offenders White House Wire Initiatives Freedom 250 Investments Working Families Tax Cuts SI.gov DOGE Subscribe to the WH Newsletter Please leave blank. Click here or text 45470 to receive updates Download The White House App: Available On The App Store Get It On Google Play Get Updates Straight to Your Desktop Available On Download Browser Extension Enable Desktop Notifications X Instagram TikTok Share Icon Share Icon Facebook YouTube Your browser does not support the audio element. Click to listen 0:00 1:26 0.75\u00d7 1\u00d7 1.5\u00d7 2\u00d7 Notifications",
+    "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/": "Doral Declaration &#8211; The White House Skip to content Menu Search Search for: Scroll Left News Gallery Livestream Transparency SAVE America Trump Accounts Trump TV Contact News Contact Transparency SAVE America Trump Accounts Gallery Trump TV Livestream Investments Scroll Right Close News Featured Releases Aliens Lab Leak: The True Origins of Covid-19 January 6: A Date Which Will Live in Infamy Arrested: Worst of the Worst This Is Our Why Criminal Aliens Receiving Medicaid The JFK Files The RFK Files Sail On: Columbus Day Army-Navy Briefings & Statements Fact Sheets Presidential Actions Executive Orders Nominations & Appointments Presidential Memoranda Proclamations Remarks Research Administration President Donald J. Trump First Lady Melania Trump Vice President JD Vance Second Lady Usha Vance The Cabinet Executive Office of The President Office of Management and Budget Office of Science and Technology Policy Council of Economic Advisors Office of the National Cyber Director Office of National Drug Control Policy Council on Environmental Quality Media Trump TV Photo Gallery Video Library Livestream White House Wire Media Offenders Arcade Priorities Top Priorities Lead the World in SI Grow the Economy Strengthen National Security Reform Government (DOGE) Make America Healthy Again Secure the Border Unleash American Energy Support Public Safety Protect Religious Liberty Key Initiatives Election Integrity & Government Transparency The SAVE America Act Working Families Tax Cuts Ratepayer Protection Pledge Fraud Task Force Science: A New Golden Age School Choice Freedom 250 SI.gov Crypto FIFA Agriculture Restoring Maritime Dominance Fostering the Future Summer Reading Challenge Make America Healthy Again The MAHA Report The Great Healthcare Plan TrumpRx Eat Real Food Presidential Physical Fitness Test Council on Sports, Fitness, and Nutrition Investments Major Investments in America Trump Accounts for Children Trump IRA The Trump Gold Card Manufacturing Investments Map Pledge to America\u2019s Youth Wins and Achievements About The White House A Timeline History of the United States The Presidents Our Government America&#8217;s Founding Freedom 250 The Founders Museum America&#8217;s Founding Fathers The Story of America: Video Series Road to Liberty: Video Series Signers of the Declaration of Independence Presidential Walk of Fame Holidays at The White House Christmas at The White House Advent Calendar The White House Easter Egg Roll National Thanksgiving Turkey Pardon Get Involved Contact The White House Presidential Greetings Visit The White House Download the White House App Apply for an Internship Find Your Representative SAVE America Stay Informed Email Updates Text WIN to 45470 for Alerts Download the White House App Follow on Social Media Featured Featured Official White House App 365 Days of Wins About President Trump About Vice President Vance 365 Days of Wins Official White House App The Great Healthcare Plan INVESTMENT ANNOUNCEMENTS White House Wire First Year in Office America&#039;s Founding East Wing Expansion X Instagram TikTok Share Icon Share Icon Facebook YouTube Presidential Actions DORAL DECLARATION Proclamations December 15, 2026 We, Leaders of the G20 who assembled in Miami, Florida, for a historic summit hosted by President Donald J. Trump in the 250th year of the United States\u2019 independence, discussed ways to promote prosperity and development through regulatory modernization, energy abundance, innovation, and trade. We welcome the back-to-basics approach of the U.S. G20 host year and applaud its positive contribution to making the G20 great again by facilitating meaningful dialogue and concrete action, while ensuring it remains fit-for-purpose and responsive. We reaffirm the G20\u2019s role as the premier, leader-led, consensus-based forum for international economic cooperation. The G20 was founded to advance durable economic growth, financial stability, and prosperity for all. Promoting Global Economic Growth Advancing stronger and more durable economic growth is a key priority across our economies. Pro-growth economic policies raise living standards, enhance productivity, and create greater prosperity. We affirm the private sector\u2019s critical role in driving broad-based economic growth, high-quality job creation, and innovation, as well as the importance of effective public-private collaboration. We will address impediments to robust growth, including by simplifying and reducing red tape and regulations that are overly burdensome, boosting labor force participation, reducing labor market frictions, enhancing human capital, encouraging quality investment and reducing high costs of capital, promoting tax systems that support growth, and embracing innovation to support stronger, more durable, and balanced growth. Our fiscal policies will safeguard fiscal sustainability and rebuild buffers, promote growth, and catalyze productivity-enhancing investment. We reaffirm the April 2021 exchange rate commitment made by our Finance Ministers and Central Bank Governors. The global economy has remained resilient in the face of multiple shocks, including ongoing wars and conflicts. Ensuring the efficient and smooth functioning of key value chains, such as energy, food, fertilizer, and critical minerals, is essential to supporting global growth. We are concerned about continued disruptions to energy and agriculture trade, and we stress that free, safe, and predictable navigation, including through the Strait of Hormuz, the Bab al-Mandab Strait, and in the Black Sea, and the resolution of ongoing wars and conflicts are essential to sustaining durable growth. We urge countries to avoid unnecessary export restrictions to ensure global supply chains continue to function normally, and we welcome the Multilateral Development Bank (MDB) joint statement affirming their efforts to strengthen fertilizer supply chains. We recognize that a stable and predictable macroeconomic environment plays an important role in supporting growth and jobs, particularly for developing countries. Micro, small, and medium-sized enterprises (MSMEs) are vital drivers of growth and employment. We commit to policy actions that encourage their development and prosperity, including improved access to finance, markets, and digital tools, and their integration into global value chains. Our respective efforts to simplify and reduce overly burdensome regulations and red tape will give particular attention to removing impediments to business formation, investment, and expansion. Boosting labor force participation enhances economic growth. We embrace policies that drive upskilling, reskilling, and lifelong learning, reduce labor market frictions, and expand opportunities to participate in the workforce and access high-quality jobs. We recognize that advancing the empowerment and economic participation of our people is a key driver of economic growth and development. We recognize the importance of addressing global irregular migration flows through cooperation and comprehensive approaches. Financial literacy is foundational to financial health and wellbeing. Encouraging savings and responsible investment boosts growth and promotes personal responsibility and financial independence. Consumer education interventions help individuals make informed decisions about saving, investing, and building wealth throughout their lives by encouraging objectivity, quality, and broad access to financial literacy programs. We welcome progress made this year toward more predictable, timely, orderly, and coordinated sovereign debt treatments under the G20 Common Framework, as well as improvements in debt data transparency. We acknowledge the need for faster and more predictable debt treatments to improve debt sustainability. We remain committed to supporting vulnerable countries as they address their ongoing challenges to debt sustainability. We welcome initiatives by the IMF and World Bank to support countries with sustainable debt burdens and strong reform agendas facing high debt service payments that crowd out growth-enhancing investments. We recognize the importance for relevant stakeholders, including official bilateral creditors, where appropriate, of continuing to support these efforts. To secure the broad benefits of economic growth for all, we must ensure the safety and wellbeing of our people. To that end, we recognize the role of international cooperation to counter and combat terrorism, transnational organized crime, human trafficking, cybercrime, fraud, and illicit drug trafficking. We commit to addressing all forms of illicit financial flows, including by combatting money laundering, terrorist financing, and proliferation financing, in accordance with the recommendations of the Financial Action Task Force. We condemn terrorism in all its forms and manifestations. Innovation and entrepreneurship are critical drivers of growth. We call on international standard-setting bodies to support private sector-led innovation. We commit to the principle that regulation should be well-calibrated and fit-for-purpose. We are committed to modernizing our regulatory and supervisory frameworks to ensure financial stability and promote the resilience and efficiency of our financial systems in order to support strong and durable economic growth. To advance these goals, standard-setting bodies should engage with the private sector and other relevant stakeholders to help improve policy design, remove unnecessary impediments, and accelerate innovation and economic growth. We recognize that global imbalances have persisted, creating risks to growth and stability. We welcome the work of the G20 Study Group on Global Imbalances, and look forward to continued G20 cooperation as addressing these imbalances is important to both surplus and deficit countries. We call on the International Monetary Fund (IMF), consistent with its mandate, to enhance the consistency, objectivity, and evenhandedness of its analysis and policy engagement on the macroeconomic, structural, and other relevant drivers of excessive and persistent global imbalances. Recognizing the Essential Role of Energy in Advancing Growth Energy security is fundamental to economic growth, national security, and human flourishing. Promoting access to affordable, reliable, and secure energy is essential for energy abundance, economic transformation, industrialization, and shared prosperity. We underscore the importance of timely efforts to support stable, diversified, affordable, and reliable energy supplies and technologies, including by encouraging cooperation to strengthen supply chain resilience. We further encourage sustained investment across the energy value chain, including in infrastructure and a diverse range of energy sources and technologies, to meet growing demand. Reaffirming our domestic priorities and respective international commitments, we reiterate that each G20 member has a sovereign right to select an energy mix that best serves the needs of its citizens. Domestic energy mixes will vary based on levels of economic development, geography, resource endowments, technological capabilities, and other national circumstances and technologically neutral approaches, and will reflect domestic policies, as well as respective international commitments. We recognize that countries are pursuing diverse energy strategies. This is inclusive of a broad range of energy sources and technologies, including, but not limited to, conventional sources and zero- and low-emission technologies, as well as the advancement and integration of transformative energy technologies. We note that members are pursuing the modernization and transformation of existing energy systems to improve efficiency, reliability, affordability, accessibility, and sustainability. Robust reserve systems for crude oil and petroleum products enable countries to withstand unexpected supply disruptions and maintain stable energy supplies. Recognizing the significant effects of current global energy disruptions in 2026, we reaffirm the importance of secure, affordable, resilient, and uninterrupted energy flows. Safe navigation and transit passage through international waterways and the security of critical infrastructure are essential to global economic stability and energy security. Ensuring the safety of seafarers is vital to the uninterrupted flow of energy and to stable economic growth. Sustained dialogue and cooperation among producers, consumers, and transit countries across all regions are critical to strengthening energy system resilience. Diversifying supply chains, promoting market stability, and supporting the reliable and diverse flow of energy can contribute to improving people\u2019s livelihoods, health, and economic prosperity. We encourage cooperation to strengthen supply chain resilience, address regional vulnerabilities; including energy disruptions, natural disasters, and extreme weather events; and foster durable partnerships. Some countries acknowledge advances in civil nuclear energy technology as contributing to meeting growing global electricity demand and enhancing energy security, while recognizing that, for others, nuclear energy may not be a desired option for their energy mix. We call for partnerships that promote voluntary emerging energy technology transfer on mutually agreed terms, skills development, and local value addition. Energy systems built on a diversified energy mix require adequate infrastructure and networks that optimally connect energy production to consumers. Robust grid infrastructure strengthens reliability and enables the integration of energy sources and technologies. Secure, efficient, and diversified energy systems call for enhanced flexibility, timely expansion, and modernization of transmission, storage, and distribution infrastructure, including cross-border interconnections, supported by sound long-term planning and investment. Building on previous G20 clean cooking efforts, including this year\u2019s G20 Energy Ministers&#8217; Statement on Advancing Clean Cooking Access, we pledge to make clean cooking a priority and enhance efforts towards achieving energy access for all. For developing countries, these efforts include practical, affordable, scalable, and context-specific clean cooking solutions, including liquefied petroleum gas (LPG), electric cooking, natural gas, biofuels, and advanced biomass technologies. We encourage the development finance institutions to ensure access to financing for all qualifying clean cooking solutions in line with national circumstances, respective international commitments, and a technology-neutral, merit-based approach. Effective, efficient, and predictable permitting processes are essential to facilitating economic growth and resilience. We endeavor to streamline these processes, consistent with domestic priorities and regulatory frameworks, to support timely energy development and quality infrastructure, while maintaining regulatory effectiveness and ensuring energy security, economic development, and environmental protections. We welcome the G20 Water Reuse Initiative and will collaborate on a voluntary basis as decided in the ministerial meeting on domestic, fit-for-purpose approaches for water reuse. Water reuse, alongside desalinization and relevant approaches and technologies, aiming at sustainable usage, can contribute to improving long term water resilience. We will strengthen our efforts to advance the preservation and conservation of our lands, water resources, and natural heritage. We note the key role critical minerals play in energy security, processing and manufacturing, digital infrastructure, emerging technologies, and development sustainability. We support resilient, affordable, secure, and diversified critical mineral value chains. We will build a common understanding of value chain risks and opportunities, including transparency issues, where applicable, as well as the need for a resilient value chain. Recycling, processing, manufacturing, stockpiling, and circularity efforts could increase access to critical minerals. By deepening cooperation in science, technology, and industrial solutions, we can advance exploration, extraction, processing, refining, and recycling techniques thereby improving access to critical minerals. We encourage efforts by the G20 to advance critical minerals circularity in recycling and secondary supply, including urban mining. We support a collaborative, flexible, and voluntary dialogue that respects diverse pathways and national sovereignty over natural resources to increase local value addition. We aim to promote market access, catalyze private capital flows, and help mineral-endowed countries realize greater value retention from extraction, processing, and manufacturing within their own economies and foster value creation throughout the global critical mineral value chain. Innovation as a Driver of Growth Innovation is the defining driver of economic prosperity and transformational development. The rise of emerging technologies, including Super Intelligence (SI) [1] , presents our nations with tremendous potential to enhance productivity, expand opportunity for all our peoples, and strengthen long-term growth and development across our economies when deployed in a secure and reliable manner. The promise of these technologies can be supported by policy frameworks and sector-specific, risk-based approaches to deployment that promote human-centric innovation throughout the technology development lifecycle, where appropriate, consistent with applicable legal frameworks and with respect for fundamental freedoms. We encourage G20 members to support building capacity, including for developing countries, to develop and administer IP frameworks. We recognize the importance of robust IP protection in fostering innovation. It is essential to foster innovation through robust protection of trade secrets and intellectual property rights that support innovators, rightsholders, and creators. We should leverage standards that can unleash innovation, support technical interoperability, and enhance economic growth and development when they foster open, fair, non-discriminatory, and transparent market competition. The continued development of emerging technology will also require strong private sectors with stable, resilient and diversified supply chains to unleash economic growth. As we embrace the rapid development and deployment of SI, we note its enormous potential to transform our economies and the importance of addressing its risks and enabling its safe, secure, and trustworthy deployment to maximize SI\u2019s benefits for all our peoples. We emphasize the importance of addressing SI-related risks, such as cybersecurity risks to our digital systems, including by leveraging SI to improve the resilience of our digital infrastructure and critical infrastructure. SI promises to power a new era of industry by enhancing productivity, competitiveness, and scientific progress. We acknowledge the G20\u2019s previous work on SI including the G20 principles. We will encourage secure and trustworthy deployment and adoption of SI by the public sector, consistent with applicable legal frameworks and domestic circumstances. With effective policies, applicable legal frameworks, investment, and support, emerging technologies can create opportunities for workers, innovators, and students preparing to enter and thrive in the global labor market. The greatest asset of any nation is its people. In the age of SI, we stand firm in our commitment to invest in all our peoples. SI has the potential to allow the rich human capital of our countries to reach new heights, but only if our peoples are equipped to seize the opportunity. When balanced with strong investment in upskilling and reskilling, lifelong learning, and pathways into high-quality employment and career development, humanity can benefit greatly from secure and trustworthy deployment of this new technology. We recognize the transformational role of SI. By prioritizing the growth and prosperity of our workers, supporting secure and trustworthy SI adoption, and promoting broad access to technology, we will ensure that the benefits of human-centric innovation are widely shared by all our peoples. The rapid advancement of SI and other emerging technologies will have implications for the workforce, including by driving demand for new skills and abilities across industries. Through partnerships between the public sector, private sector, research institutions, and educational institutions, we will ensure that our peoples develop the in-demand skills needed to succeed in an SI-powered job market. We encourage nations to leverage the Carolina Principles for Emerging Technologies , as endorsed by our ministers at the G20 Innovation Ministerial, to advance scientific discovery, accelerate commercialization, and enable secure, reliable, trustworthy, and widespread deployment and adoption of emerging technologies. We encourage building public trust to support broad and beneficial adoption and focusing any new regulation on novel technology considerations that existing frameworks cannot address. The Carolina Principles enable nations to intentionally promote innovation, strengthen domestic technological capabilities and competitiveness, improve quality of life and productivity, and maximize the benefits of current and future technologies for their peoples while protecting them from risks. We will each develop our own policies and preserve national sovereignty in the governance of emerging technologies, while allowing for engagement in international discussions. We support voluntary international cooperation, including the sharing of best practices and strengthening capacity building to maximize the benefits of emerging technology for all our peoples. We will strengthen partnerships among the private sector, research institutions, and educational institutions to equip our peoples with the skills needed to harness a more prosperous future. Trade We condemn food weaponization and share concerns regarding measures by which governments take targeted actions to slow, stop, block, or direct the trade of food, agricultural products, and agricultural inputs in order to exert coercive pressure to extract unrelated geopolitical concessions.These actions, taken through a range of formal and informal measures that may affect exports or imports, undermine the functioning of and confidence in international markets and the global trading system, distort competition to the detriment of producers and consumers, and harm relations among countries. We recognize that coercive actions, including when disguised as legitimate, regulatory or public policy measures, can disrupt specific agricultural and food supply chains, threatening food security, particularly for vulnerable populations and livelihoods of producers.We affirm that our concerns do not apply to measures that are adopted and maintained in a transparent manner in respect of relevant international rules and norms, and advance legitimate domestic public policy objectives, including with respect to food security. We affirm that forced labor is a violation of human rights and has no place in global supply chains. We also affirm the elimination of all forms of forced or compulsory labor is essential to protect human rights and promote decent work. We recognize efforts to eradicate forced labor from global supply chains through appropriate domestic measures and international cooperation, informed by international labor standards, including by adopting or maintaining and effectively enforcing measures that prohibit and prevent the importation or sale of goods produced wholly or in part with forced labor. Throughout the year, we also had constructive discussions on other significant issues affecting international trade, as identified by the U.S. Presidency: structural excess capacity and production and the role of the Most Favored Nation principle in today\u2019s global trade environment. We recognize the importance of continued dialogue on these topics, as well as other issues affecting the global trading system. Addressing the Ebola Outbreak We note the efforts made by our governments and partners to accelerate collective action against the Ebola outbreak in the Democratic Republic of the Congo and other affected countries. We commend the health care workers, volunteers, and local communities battling the disease, and we welcome the more than $2.5 billion USD in assistance pledges that have been made during the U.S. G20 presidency. We underscore the importance of ensuring the timely disbursement of pledged resources. Furthermore, we appreciate the efforts by international health organizations to deliver the technical assistance needed to strengthen response efforts, and support affected countries to contain and end the outbreak. Future Presidencies We welcome the upcoming G20 host years of the United Kingdom, the Republic of Korea, Mexico, and Saudi Arabia in 2027, 2028, 2029, and 2030, respectively. These four countries have committed to support Poland\u2019s participation as a guest country during their host years. We look forward to the presidencies of the United Kingdom, the Republic of Korea, Mexico, and Saudi Arabia and extend our full support to their leadership and efforts to host successful summits. We look forward to the 2027 host year of the United Kingdom and welcome their intention to put innovation at the heart of their G20 Presidency. We, the Leaders of the African Union, Argentina, Australia, Canada, China, the European Union, France, Germany, India, Indonesia, Italy, Japan, Mexico, the Republic of Korea, Russia, Saudi Arabia, T\u00fcrkiye, the United Kingdom, and the United States, thank the leaders of guest observer nations who participated in this historic summit for their contributions, and we are pleased to be joined by Armenia, Azerbaijan, Egypt, Finland, Ireland, Kazakhstan, Kenya, the Netherlands, Nigeria, Norway, Poland, Qatar, Singapore, Spain, the United Arab Emirates, Uzbekistan, and Vietnam in endorsing this declaration. [1] Out of respect for the Presidency, this statement refers to Super Intelligence (SI), which some countries refer to as Artificial Intelligence (AI). Related Memorandum of Understanding Between The Government of the United States of America and the Government of Finland Regarding the Technology Prosperity Deal Releases October 29, 2026 Through Strong Leadership, President Trump Delivers American Energy Dominance and Unleashes American Innovation Releases December 15, 2026 Memorandum of Understanding Between The Government of the United States of America and the Government of Sweden Regarding the Technology Prosperity Deal Releases May 22, 2026 U.S. &#8211; Japan Technology Prosperity Deal Releases October 28, 2025 G20 Innovation Ministerial Concludes with Consensus Statement Releases September 2, 2026 1 2 3 &hellip; 176 Next Page About Administration Contact Internships Stay Informed Privacy Policy Media News Gallery Video Library Media Offenders White House Wire Initiatives Freedom 250 Investments Working Families Tax Cuts SI.gov DOGE Subscribe to the WH Newsletter Please leave blank. Click here or text 45470 to receive updates Download The White House App: Available On The App Store Get It On Google Play Get Updates Straight to Your Desktop Available On Download Browser Extension Enable Desktop Notifications X Instagram TikTok Share Icon Share Icon Facebook YouTube Your browser does not support the audio element. Click to listen 0:00 19:17 0.75\u00d7 1\u00d7 1.5\u00d7 2\u00d7 Notifications"
   },
   "_parser_version": "28",
   "IA~2": {
@@ -1416,8 +1405,8 @@
     "state_order": null,
     "order_first_seen": null,
     "order_sig": null,
-    "last_parsed": "2026-12-15T16:55:14+00:00",
-    "last_checked": "2026-12-15T16:55:14+00:00"
+    "last_parsed": "2026-12-16T07:51:35+00:00",
+    "last_checked": "2026-12-16T07:51:35+00:00"
   },
   "ME~2": {
     "hash": "74234e98afe7498f",
@@ -1425,7 +1414,7 @@
     "state_order": null,
     "order_first_seen": null,
     "order_sig": null,
-    "last_parsed": "2026-12-15T16:55:15+00:00",
-    "last_checked": "2026-12-15T16:55:15+00:00"
+    "last_parsed": "2026-12-16T07:51:35+00:00",
+    "last_checked": "2026-12-16T07:51:35+00:00"
   }
 }
