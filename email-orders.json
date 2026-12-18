@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T19:27:21+00:00",
+  "generated_at": "2026-12-18T22:58:46+00:00",
   "orders": {
     "KY": {
       "state_code": "KY",
@@ -127,7 +127,7 @@
       ]
     },
     "flagsexpress.com": {
-      "count": 16,
+      "count": 17,
       "subjects": [
         "Missouri - Half-Staff Alert - Joshua Phillip Kerr",
         "Massachusetts - Half-Staff Alert - William A. Gervais, Jr.",
@@ -144,7 +144,8 @@
         "Arizona - Half-Staff Alert - Thomas H. Begay",
         "New Mexico - Half-Staff Alert - Thomas Begay",
         "Iowa - Half-Staff Alert - Mary Kramer",
-        "Washington - Half-Staff Alert - John Batiste"
+        "Washington - Half-Staff Alert - John Batiste",
+        "Connecticut - Half-Staff Alert - Wick Haylon"
       ],
       "senders": [
         "halfstaff@flagsexpress.com"
