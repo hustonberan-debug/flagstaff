@@ -1,24 +1,6 @@
 {
-  "generated_at": "2026-12-17T22:39:31+00:00",
+  "generated_at": "2026-12-18T01:54:59+00:00",
   "orders": {
-    "AZ": {
-      "state_code": "AZ",
-      "identified_by": "sender domain azdoa.gov, dkim=pass azdoa.gov",
-      "status": "half",
-      "authority": "governor",
-      "subject": "Gov. Hobbs Orders Flags to Half-Staff for Navajo Code Talker Thomas\r\n H. Begay",
-      "from": "Half-Staff Notification <communications@azdoa.gov>",
-      "sent_date": "2026-12-15",
-      "start_date": "2026-12-16",
-      "end_date": "2026-12-16",
-      "until_noon": false,
-      "evidence": "to Half-Staff",
-      "scope": "statewide",
-      "scope_evidence": "at all state buildings",
-      "senders": [
-        "communications@azdoa.gov"
-      ]
-    },
     "KY": {
       "state_code": "KY",
       "identified_by": "sender domain subscriptions.kentucky.gov, dkim=pass subscriptions.kentucky.gov",
@@ -90,6 +72,24 @@
       "senders": [
         "stateofiowa@email.iowa.gov"
       ]
+    },
+    "AZ": {
+      "state_code": "AZ",
+      "identified_by": "sender domain azdoa.gov, dkim=pass azdoa.gov",
+      "status": "half",
+      "authority": "governor",
+      "subject": "Gov. Hobbs Orders Flags to Half-Staff for Navajo Code Talker Thomas\r\n H. Begay",
+      "from": "Half-Staff Notification <communications@azdoa.gov>",
+      "sent_date": "2026-12-15",
+      "start_date": "2026-12-16",
+      "end_date": "2026-12-16",
+      "until_noon": false,
+      "evidence": "to Half-Staff",
+      "scope": "statewide",
+      "scope_evidence": "at all state buildings",
+      "senders": [
+        "communications@azdoa.gov"
+      ]
     }
   },
   "channels_seen": {
@@ -115,10 +115,20 @@
     "ME": "2026-10-25"
   },
   "unattributed_senders": {
-    "flagsexpress.com": {
-      "count": 17,
+    "service.govdelivery.com": {
+      "count": 2,
       "subjects": [
-        "Rhode Island - Half-Staff Alert - Paul MacDonald",
+        "NEW Flag-Lowering Order - Executive Order #308 Gov. Evers Orders Flags",
+        "Flags to Fly at Half-Staff for Pearl Harbor Remembrance Day"
+      ],
+      "senders": [
+        "dma_wi@service.govdelivery.com",
+        "govnebraska@service.govdelivery.com"
+      ]
+    },
+    "flagsexpress.com": {
+      "count": 16,
+      "subjects": [
         "Missouri - Half-Staff Alert - Joshua Phillip Kerr",
         "Massachusetts - Half-Staff Alert - William A. Gervais, Jr.",
         "Florida - Half-Staff Alert - Naval Air Station Pensacola Remembrance D",
@@ -138,17 +148,6 @@
       ],
       "senders": [
         "halfstaff@flagsexpress.com"
-      ]
-    },
-    "service.govdelivery.com": {
-      "count": 2,
-      "subjects": [
-        "NEW Flag-Lowering Order - Executive Order #308 Gov. Evers Orders Flags",
-        "Flags to Fly at Half-Staff for Pearl Harbor Remembrance Day"
-      ],
-      "senders": [
-        "dma_wi@service.govdelivery.com",
-        "govnebraska@service.govdelivery.com"
       ]
     }
   },
