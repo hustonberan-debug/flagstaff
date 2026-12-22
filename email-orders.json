@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-21T19:18:25+00:00",
+  "generated_at": "2026-12-22T01:42:35+00:00",
   "orders": {
-    "MO": {
-      "state_code": "MO",
-      "identified_by": "sender domain mooa.dmarc.public.govdelivery.com, dkim=pass public.govdelivery.com",
+    "AZ": {
+      "state_code": "AZ",
+      "identified_by": "sender domain azdoa.gov, dkim=pass azdoa.gov",
       "status": "half",
       "authority": "governor",
-      "subject": "Governor Kehoe orders flags to fly at half-staff on Dec. 7 for Pearl Harbor Remembrance Day",
-      "from": "Missouri OA \u2013 Facilities Management, Design & Construction <missourioa@mooa.dmarc.public.govdelivery.com>",
-      "sent_date": "2026-12-07",
-      "start_date": "2026-12-07",
-      "end_date": "2026-12-07",
+      "subject": "Gov. Hobbs Orders Flags to Half-Staff for Navajo Code Talker Thomas\r\n H. Begay",
+      "from": "Half-Staff Notification <communications@azdoa.gov>",
+      "sent_date": "2026-12-15",
+      "start_date": "2026-12-16",
+      "end_date": "2026-12-16",
       "until_noon": false,
-      "evidence": "at half-staff",
+      "evidence": "to Half-Staff",
       "scope": "statewide",
-      "scope_evidence": "all government offices",
+      "scope_evidence": "at all state buildings",
       "senders": [
-        "missourioa@mooa.dmarc.public.govdelivery.com"
+        "communications@azdoa.gov"
       ]
     },
     "IA": {
@@ -35,24 +35,6 @@
       "scope_evidence": "flags in Iowa",
       "senders": [
         "stateofiowa@email.iowa.gov"
-      ]
-    },
-    "AZ": {
-      "state_code": "AZ",
-      "identified_by": "sender domain azdoa.gov, dkim=pass azdoa.gov",
-      "status": "half",
-      "authority": "governor",
-      "subject": "Gov. Hobbs Orders Flags to Half-Staff for Navajo Code Talker Thomas\r\n H. Begay",
-      "from": "Half-Staff Notification <communications@azdoa.gov>",
-      "sent_date": "2026-12-15",
-      "start_date": "2026-12-16",
-      "end_date": "2026-12-16",
-      "until_noon": false,
-      "evidence": "to Half-Staff",
-      "scope": "statewide",
-      "scope_evidence": "at all state buildings",
-      "senders": [
-        "communications@azdoa.gov"
       ]
     }
   },
@@ -80,11 +62,8 @@
   },
   "unattributed_senders": {
     "flagsexpress.com": {
-      "count": 15,
+      "count": 14,
       "subjects": [
-        "Iowa - Half-Staff Alert - Steve Olson",
-        "Michigan - Half-Staff Alert - Glenn Anderson",
-        "Alaska - Half-Staff Alert - Ken Lancaster",
         "Why did Philadelphia hold a funeral for George Washington?",
         "Update - New York - Half-Staff Alert - Andrea Stewart-Cousins",
         "New Jersey - Half-Staff Alert - Evan Sands",
@@ -96,7 +75,9 @@
         "Iowa - Half-Staff Alert - Mary Kramer",
         "Washington - Half-Staff Alert - John Batiste",
         "Connecticut - Half-Staff Alert - Wick Haylon",
-        "The Christmas Eve Apollo 8 Saw Earthrise"
+        "The Christmas Eve Apollo 8 Saw Earthrise",
+        "Louisiana - Half-Staff Alert - Juba Diez",
+        "New York - Half-Staff Alert - Jose Serrano"
       ],
       "senders": [
         "halfstaff@flagsexpress.com"
