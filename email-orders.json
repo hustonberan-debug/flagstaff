@@ -1,25 +1,6 @@
 {
-  "generated_at": "2026-12-30T18:38:17+00:00",
-  "orders": {
-    "IA": {
-      "state_code": "IA",
-      "identified_by": "sender domain email.iowa.gov, dkim=pass email.iowa.gov",
-      "status": "half",
-      "authority": "governor",
-      "subject": "FLAGS: Gov. Reynolds orders flags at half-staff Friday in honor and remembrance of Ambassador Mary Kramer\u00a0",
-      "from": "State Of Iowa <StateOfIowa@email.iowa.gov>",
-      "sent_date": "2026-12-16",
-      "start_date": "2026-12-18",
-      "end_date": "2026-12-18",
-      "until_noon": false,
-      "evidence": "at half-staff",
-      "scope": "statewide",
-      "scope_evidence": "flags in Iowa",
-      "senders": [
-        "stateofiowa@email.iowa.gov"
-      ]
-    }
-  },
+  "generated_at": "2026-12-31T00:16:45+00:00",
+  "orders": {},
   "channels_seen": {
     "MI": "2026-10-12",
     "KY": "2026-12-04",
@@ -44,9 +25,8 @@
   },
   "unattributed_senders": {
     "flagsexpress.com": {
-      "count": 12,
+      "count": 11,
       "subjects": [
-        "New Mexico - Half-Staff Alert - Thomas Begay",
         "Iowa - Half-Staff Alert - Mary Kramer",
         "Washington - Half-Staff Alert - John Batiste",
         "Connecticut - Half-Staff Alert - Wick Haylon",
