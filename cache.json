@@ -18,8 +18,8 @@
       "start_date": null,
       "end_date": null
     },
-    "last_parsed": "2026-12-31T00:17:10+00:00",
-    "last_checked": "2026-12-31T00:17:10+00:00",
+    "last_parsed": "2026-12-31T07:01:11+00:00",
+    "last_checked": "2026-12-31T07:01:11+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "diff|https://os.dc.gov/service/flag-status|fetch"
@@ -33,8 +33,8 @@
     "hash": "ecba62267cc01b37",
     "state_status": "full",
     "state_order": null,
-    "last_parsed": "2026-12-31T00:17:10+00:00",
-    "last_checked": "2026-12-31T00:17:10+00:00",
+    "last_parsed": "2026-12-31T07:01:11+00:00",
+    "last_checked": "2026-12-31T07:01:11+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "feed|https://www.gov.ca.gov/feed/|fetch"
@@ -48,8 +48,8 @@
     "hash": "f456a098f0cdd9ce",
     "state_status": "unknown",
     "state_order": null,
-    "last_parsed": "2026-12-31T00:17:10+00:00",
-    "last_checked": "2026-12-31T00:17:10+00:00",
+    "last_parsed": "2026-12-31T07:01:11+00:00",
+    "last_checked": "2026-12-31T07:01:11+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "diff|https://governor.alabama.gov/flag-status/|fetch"
@@ -63,8 +63,8 @@
     "hash": "82ee733f2034fb11",
     "state_status": "unknown",
     "state_order": null,
-    "last_parsed": "2026-12-31T00:17:10+00:00",
-    "last_checked": "2026-12-31T00:17:10+00:00",
+    "last_parsed": "2026-12-31T07:01:11+00:00",
+    "last_checked": "2026-12-31T07:01:11+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "diff|https://governorsoffice.colorado.gov/governor/flag-status|fetch"
@@ -79,9 +79,9 @@
     "state_status": "unknown",
     "state_order": null,
     "last_parsed": "2026-10-16T16:16:23+00:00",
-    "last_checked": "2026-12-31T00:17:10+00:00",
+    "last_checked": "2026-12-31T07:01:11+00:00",
     "articles": {},
-    "consecutive_errors": 5206,
+    "consecutive_errors": 5207,
     "source": "diff|https://az.gov/half-staff-notices|fetch"
   },
   "AK": {
@@ -101,8 +101,8 @@
       "start_date": null,
       "end_date": null
     },
-    "last_parsed": "2026-12-31T00:17:10+00:00",
-    "last_checked": "2026-12-31T00:17:10+00:00",
+    "last_parsed": "2026-12-31T07:01:11+00:00",
+    "last_checked": "2026-12-31T07:01:11+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "diff|https://gov.alaska.gov/services/status-of-the-flag/|fetch"
@@ -117,7 +117,7 @@
     "state_status": "full",
     "state_order": null,
     "last_parsed": "2026-12-30T11:03:31+00:00",
-    "last_checked": "2026-12-31T00:17:10+00:00",
+    "last_checked": "2026-12-31T07:01:11+00:00",
     "articles": {
       "https://governor.iowa.gov/press-release/2026-12-16/gov-reynolds-orders-flags-half-staff-friday-honor-and-remembrance-ambassador-mary-kramer": {
         "opening_status": "half",
@@ -131,7 +131,7 @@
         "scope_evidence": "flags in Iowa"
       }
     },
-    "consecutive_errors": 2,
+    "consecutive_errors": 3,
     "source": "feed|https://governor.iowa.gov/news/all/all/all/rss.xml|fetch"
   },
   "HI": {
@@ -143,8 +143,8 @@
     "hash": "6adb7c70e1ba4019",
     "state_status": "full",
     "state_order": null,
-    "last_parsed": "2026-12-31T00:17:10+00:00",
-    "last_checked": "2026-12-31T00:17:10+00:00",
+    "last_parsed": "2026-12-31T07:01:11+00:00",
+    "last_checked": "2026-12-31T07:01:11+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "feed|https://governor.hawaii.gov/category/newsroom/feed/|fetch"
@@ -158,8 +158,8 @@
     "hash": "a35c24e873487636",
     "state_status": "full",
     "state_order": null,
-    "last_parsed": "2026-12-31T00:17:10+00:00",
-    "last_checked": "2026-12-31T00:17:10+00:00",
+    "last_parsed": "2026-12-31T07:01:11+00:00",
+    "last_checked": "2026-12-31T07:01:11+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "feed|https://gov.ga.gov/rss.xml|fetch"
@@ -181,8 +181,8 @@
       "start_date": null,
       "end_date": null
     },
-    "last_parsed": "2026-12-31T00:17:10+00:00",
-    "last_checked": "2026-12-31T00:17:10+00:00",
+    "last_parsed": "2026-12-31T07:01:11+00:00",
+    "last_checked": "2026-12-31T07:01:11+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "diff|https://news.delaware.gov/flag-status/|fetch"
@@ -190,14 +190,14 @@
   "FL": {
     "last_known_status": "full",
     "last_status_change_at": "2026-12-08T07:49:13+00:00",
-    "hash_changed_at": "2026-12-31T00:17:10+00:00",
+    "hash_changed_at": "2026-12-31T07:01:11+00:00",
     "order_first_seen": null,
     "order_sig": null,
-    "hash": "5e9a671ae154fd40",
+    "hash": "946b079707889a7f",
     "state_status": "unknown",
     "state_order": null,
-    "last_parsed": "2026-12-31T00:17:10+00:00",
-    "last_checked": "2026-12-31T00:17:10+00:00",
+    "last_parsed": "2026-12-31T07:01:11+00:00",
+    "last_checked": "2026-12-31T07:01:11+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "diff|https://www.flgov.com/eog/info/flag-information|fetch"
@@ -211,8 +211,8 @@
     "hash": "453fa77b80087333",
     "state_status": "full",
     "state_order": null,
-    "last_parsed": "2026-12-31T00:17:10+00:00",
-    "last_checked": "2026-12-31T00:17:10+00:00",
+    "last_parsed": "2026-12-31T07:01:11+00:00",
+    "last_checked": "2026-12-31T07:01:11+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "index|https://governor.arkansas.gov/newsroom/|fetch"
@@ -235,9 +235,9 @@
       "end_date": null
     },
     "last_parsed": "2026-12-29T09:50:41+00:00",
-    "last_checked": "2026-12-31T00:17:10+00:00",
+    "last_checked": "2026-12-31T07:01:11+00:00",
     "articles": {},
-    "consecutive_errors": 6,
+    "consecutive_errors": 7,
     "source": "diff|https://gov.louisiana.gov/page/flag-status|fetch"
   },
   "MI": {
@@ -248,20 +248,20 @@
     "hash": "74234e98afe7498f",
     "state_status": "full",
     "state_order": null,
-    "last_parsed": "2026-12-31T00:17:10+00:00",
-    "last_checked": "2026-12-31T00:17:10+00:00"
+    "last_parsed": "2026-12-31T07:01:12+00:00",
+    "last_checked": "2026-12-31T07:01:12+00:00"
   },
   "MD": {
     "last_known_status": "full",
     "last_status_change_at": "2026-12-08T07:49:14+00:00",
-    "hash_changed_at": "2026-12-29T23:00:26+00:00",
+    "hash_changed_at": "2026-12-31T07:01:11+00:00",
     "order_first_seen": null,
     "order_sig": null,
-    "hash": "19ab7d4c273437be",
+    "hash": "ebfbed4744f69ba2",
     "state_status": "full",
     "state_order": null,
-    "last_parsed": "2026-12-31T00:17:10+00:00",
-    "last_checked": "2026-12-31T00:17:10+00:00",
+    "last_parsed": "2026-12-31T07:01:11+00:00",
+    "last_checked": "2026-12-31T07:01:11+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "index|https://governor.maryland.gov/news/press-releases|fetch"
@@ -275,8 +275,8 @@
     "hash": "75fb079ab2e694f2",
     "state_status": "full",
     "state_order": null,
-    "last_parsed": "2026-12-31T00:17:11+00:00",
-    "last_checked": "2026-12-31T00:17:11+00:00",
+    "last_parsed": "2026-12-31T07:01:12+00:00",
+    "last_checked": "2026-12-31T07:01:12+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "feed|https://governor.nc.gov/news/feed|fetch"
@@ -290,8 +290,8 @@
     "hash": "115a13fcbeea6230",
     "state_status": "full",
     "state_order": null,
-    "last_parsed": "2026-12-31T00:17:10+00:00",
-    "last_checked": "2026-12-31T00:17:10+00:00",
+    "last_parsed": "2026-12-31T07:01:11+00:00",
+    "last_checked": "2026-12-31T07:01:11+00:00",
     "articles": {
       "https://www.maine.gov/governor/mills/news/governor-mills-directs-flags-lowered-sunday-honor-three-year-anniversary-lewiston-tragedy-2026": {
         "opening_status": "half",
@@ -317,8 +317,8 @@
     "hash": "e5eb9e017e26ecd4",
     "state_status": "full",
     "state_order": null,
-    "last_parsed": "2026-12-31T00:17:11+00:00",
-    "last_checked": "2026-12-31T00:17:11+00:00",
+    "last_parsed": "2026-12-31T07:01:12+00:00",
+    "last_checked": "2026-12-31T07:01:12+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "index|https://governor.nebraska.gov/press-releases|fetch"
@@ -331,8 +331,8 @@
     "hash": "74234e98afe7498f",
     "state_status": "full",
     "state_order": null,
-    "last_parsed": "2026-12-31T00:17:10+00:00",
-    "last_checked": "2026-12-31T00:17:10+00:00"
+    "last_parsed": "2026-12-31T07:01:11+00:00",
+    "last_checked": "2026-12-31T07:01:11+00:00"
   },
   "CT": {
     "last_known_status": "full",
@@ -343,8 +343,8 @@
     "hash": "80e39efa79650b32",
     "state_status": "full",
     "state_order": null,
-    "last_parsed": "2026-12-31T00:17:10+00:00",
-    "last_checked": "2026-12-31T00:17:10+00:00",
+    "last_parsed": "2026-12-31T07:01:11+00:00",
+    "last_checked": "2026-12-31T07:01:11+00:00",
     "articles": {
       "https://portal.ct.gov/governor/news/press-releases/2026/12-2026/governor-lamont-directs-flags-to-half-staff-monday-in-honor-of-east-lyme-firefighter": {
         "opening_status": "half",
@@ -371,9 +371,9 @@
     "state_status": "full",
     "state_order": null,
     "last_parsed": "2026-12-14T05:25:08+00:00",
-    "last_checked": "2026-12-31T00:17:10+00:00",
+    "last_checked": "2026-12-31T07:01:11+00:00",
     "articles": {},
-    "consecutive_errors": 64,
+    "consecutive_errors": 65,
     "source": "index|https://events.in.gov/group/gov|fetch"
   },
   "MS": {
@@ -393,8 +393,8 @@
       "start_date": null,
       "end_date": null
     },
-    "last_parsed": "2026-12-31T00:17:10+00:00",
-    "last_checked": "2026-12-31T00:17:10+00:00",
+    "last_parsed": "2026-12-31T07:01:12+00:00",
+    "last_checked": "2026-12-31T07:01:12+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "diff|https://governorreeves.ms.gov/flag-status/|fetch"
@@ -416,8 +416,8 @@
       "start_date": null,
       "end_date": null
     },
-    "last_parsed": "2026-12-31T00:17:10+00:00",
-    "last_checked": "2026-12-31T00:17:10+00:00",
+    "last_parsed": "2026-12-31T07:01:11+00:00",
+    "last_checked": "2026-12-31T07:01:11+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "diff|https://gov.idaho.gov/flag-status/|fetch"
@@ -431,8 +431,8 @@
     "hash": "ac9348bfd53652f8",
     "state_status": "full",
     "state_order": null,
-    "last_parsed": "2026-12-31T00:17:11+00:00",
-    "last_checked": "2026-12-31T00:17:11+00:00",
+    "last_parsed": "2026-12-31T07:01:13+00:00",
+    "last_checked": "2026-12-31T07:01:13+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "feed|https://governor.ri.gov/press-releases.xml|fetch"
@@ -446,8 +446,8 @@
     "hash": "db827763c210eebe",
     "state_status": "full",
     "state_order": null,
-    "last_parsed": "2026-12-31T00:17:11+00:00",
-    "last_checked": "2026-12-31T00:17:11+00:00",
+    "last_parsed": "2026-12-31T07:01:12+00:00",
+    "last_checked": "2026-12-31T07:01:12+00:00",
     "articles": {
       "https://www.governor.nd.gov/news/armstrong-directs-flags-flown-half-staff-saturday-honor-and-remembrance-state-rep-jared": {
         "opening_status": "half",
@@ -478,10 +478,10 @@
   "NV": {
     "last_known_status": "full",
     "last_status_change_at": "2026-12-08T07:49:15+00:00",
-    "hash_changed_at": "2026-12-31T00:17:11+00:00",
+    "hash_changed_at": "2026-12-31T07:01:12+00:00",
     "order_first_seen": "2026-12-08",
     "order_sig": "https://www.gov.nv.gov/constituent-services/flag-status/||declaration: 'Flag Status Flags at Full-Staff'||",
-    "hash": "c6c1015c177beaa6",
+    "hash": "77f01d3544083df6",
     "state_status": "full",
     "state_order": {
       "title": null,
@@ -492,8 +492,8 @@
       "start_date": null,
       "end_date": null
     },
-    "last_parsed": "2026-12-31T00:17:11+00:00",
-    "last_checked": "2026-12-31T00:17:11+00:00",
+    "last_parsed": "2026-12-31T07:01:12+00:00",
+    "last_checked": "2026-12-31T07:01:12+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "diff|https://www.gov.nv.gov/constituent-services/flag-status/|fetch"
@@ -508,9 +508,9 @@
     "state_status": "full",
     "state_order": null,
     "last_parsed": "2026-12-30T18:38:42+00:00",
-    "last_checked": "2026-12-31T00:17:12+00:00",
+    "last_checked": "2026-12-31T07:01:13+00:00",
     "articles": {},
-    "consecutive_errors": 1,
+    "consecutive_errors": 2,
     "source": "index|https://www.tn.gov/governor/news.html|fetch"
   },
   "SC": {
@@ -522,8 +522,8 @@
     "hash": "8aefae8d912e2d25",
     "state_status": "full",
     "state_order": null,
-    "last_parsed": "2026-12-31T00:17:11+00:00",
-    "last_checked": "2026-12-31T00:17:11+00:00",
+    "last_parsed": "2026-12-31T07:01:13+00:00",
+    "last_checked": "2026-12-31T07:01:13+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "index|https://governor.sc.gov/news|fetch"
@@ -537,8 +537,8 @@
     "hash": "4cdc28c868e1cec9",
     "state_status": "full",
     "state_order": null,
-    "last_parsed": "2026-12-31T00:17:11+00:00",
-    "last_checked": "2026-12-31T00:17:11+00:00",
+    "last_parsed": "2026-12-31T07:01:12+00:00",
+    "last_checked": "2026-12-31T07:01:12+00:00",
     "articles": {
       "https://www.nj.gov/governor/news/2026/approved/20261222c.shtml": {
         "opening_status": "unknown",
@@ -575,8 +575,8 @@
     "hash": "44d8ab284d572148",
     "state_status": "full",
     "state_order": null,
-    "last_parsed": "2026-12-31T00:17:10+00:00",
-    "last_checked": "2026-12-31T00:17:10+00:00",
+    "last_parsed": "2026-12-31T07:01:12+00:00",
+    "last_checked": "2026-12-31T07:01:12+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "archive|https://oa.mo.gov/facilities/facilities-operations/flag-display/flag-notifications|fetch"
@@ -598,8 +598,8 @@
       "start_date": null,
       "end_date": null
     },
-    "last_parsed": "2026-12-31T00:17:11+00:00",
-    "last_checked": "2026-12-31T00:17:11+00:00",
+    "last_parsed": "2026-12-31T07:01:13+00:00",
+    "last_checked": "2026-12-31T07:01:13+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "diff|https://governor.ohio.gov/flag-honors|fetch"
@@ -613,8 +613,8 @@
     "hash": "f4169c641cf07d60",
     "state_status": "full",
     "state_order": null,
-    "last_parsed": "2026-12-31T00:17:12+00:00",
-    "last_checked": "2026-12-31T00:17:12+00:00",
+    "last_parsed": "2026-12-31T07:01:13+00:00",
+    "last_checked": "2026-12-31T07:01:13+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "feed|https://governor.vermont.gov/taxonomy/term/3/feed|fetch"
@@ -636,8 +636,8 @@
       "start_date": null,
       "end_date": null
     },
-    "last_parsed": "2026-12-31T00:17:12+00:00",
-    "last_checked": "2026-12-31T00:17:12+00:00",
+    "last_parsed": "2026-12-31T07:01:13+00:00",
+    "last_checked": "2026-12-31T07:01:13+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "diff|https://www.governor.virginia.gov/constituent-services/flag-information/|fetch"
@@ -651,8 +651,8 @@
     "hash": "f386be5c9609a05c",
     "state_status": "full",
     "state_order": null,
-    "last_parsed": "2026-12-31T00:17:12+00:00",
-    "last_checked": "2026-12-31T00:17:12+00:00",
+    "last_parsed": "2026-12-31T07:01:13+00:00",
+    "last_checked": "2026-12-31T07:01:13+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "feed|https://governor.wa.gov/rss.xml|fetch"
@@ -660,14 +660,14 @@
   "WV": {
     "last_known_status": "full",
     "last_status_change_at": "2026-12-08T07:49:15+00:00",
-    "hash_changed_at": "2026-12-30T18:38:42+00:00",
+    "hash_changed_at": "2026-12-31T07:01:13+00:00",
     "order_first_seen": null,
     "order_sig": null,
-    "hash": "b17bcc4a0228cbb8",
+    "hash": "f3a5f10dc60b296e",
     "state_status": "full",
     "state_order": null,
-    "last_parsed": "2026-12-31T00:17:12+00:00",
-    "last_checked": "2026-12-31T00:17:12+00:00",
+    "last_parsed": "2026-12-31T07:01:13+00:00",
+    "last_checked": "2026-12-31T07:01:13+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "feed|https://governor.wv.gov/rss.xml|fetch"
@@ -681,8 +681,8 @@
     "hash": "01d541db58b23b13",
     "state_status": "full",
     "state_order": null,
-    "last_parsed": "2026-12-31T00:17:10+00:00",
-    "last_checked": "2026-12-31T00:17:10+00:00",
+    "last_parsed": "2026-12-31T07:01:12+00:00",
+    "last_checked": "2026-12-31T07:01:12+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "feed|https://mn.gov/governor/rest/rss/Flags%20Half%20Staff?id=1055-63312&detailPage=/governor/newsroom/flag-status/index.jsp|fetch"
@@ -704,8 +704,8 @@
       "start_date": null,
       "end_date": null
     },
-    "last_parsed": "2026-12-31T00:17:11+00:00",
-    "last_checked": "2026-12-31T00:17:11+00:00",
+    "last_parsed": "2026-12-31T07:01:13+00:00",
+    "last_checked": "2026-12-31T07:01:13+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "diff|https://www.pa.gov/agencies/dgs/flag-notices.html|fetch"
@@ -718,8 +718,8 @@
     "hash": "74234e98afe7498f",
     "state_status": "unknown",
     "state_order": null,
-    "last_parsed": "2026-12-31T00:17:12+00:00",
-    "last_checked": "2026-12-31T00:17:12+00:00"
+    "last_parsed": "2026-12-31T07:01:13+00:00",
+    "last_checked": "2026-12-31T07:01:13+00:00"
   },
   "OR": {
     "last_known_status": "full",
@@ -730,8 +730,8 @@
     "hash": "0bc2973094adb525",
     "state_status": "full",
     "state_order": null,
-    "last_parsed": "2026-12-31T00:17:11+00:00",
-    "last_checked": "2026-12-31T00:17:11+00:00",
+    "last_parsed": "2026-12-31T07:01:13+00:00",
+    "last_checked": "2026-12-31T07:01:13+00:00",
     "articles": {
       "https://apps.oregon.gov/oregon-newsroom/OR/GOV/Posts/Post/governor-kotek-orders-flags-lowered-to-half-staff-in-remembrance-of-rosalynn-carter-76395": {
         "opening_status": "half",
@@ -776,8 +776,8 @@
       "start_date": null,
       "end_date": null
     },
-    "last_parsed": "2026-12-31T00:17:12+00:00",
-    "last_checked": "2026-12-31T00:17:12+00:00",
+    "last_parsed": "2026-12-31T07:01:13+00:00",
+    "last_checked": "2026-12-31T07:01:13+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "diff|https://governor.utah.gov/flag-status|fetch"
@@ -791,8 +791,8 @@
     "hash": "b6b8255e85d61916",
     "state_status": "full",
     "state_order": null,
-    "last_parsed": "2026-12-31T00:17:08+00:00",
-    "last_checked": "2026-12-31T00:17:08+00:00",
+    "last_parsed": "2026-12-31T07:01:10+00:00",
+    "last_checked": "2026-12-31T07:01:10+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "cards|https://governor.sd.gov/news/press-releases.aspx|render"
@@ -806,8 +806,8 @@
     "hash": "39d66f459605fd92",
     "state_status": "full",
     "state_order": null,
-    "last_parsed": "2026-12-31T00:17:11+00:00",
-    "last_checked": "2026-12-31T00:17:11+00:00",
+    "last_parsed": "2026-12-31T07:01:12+00:00",
+    "last_checked": "2026-12-31T07:01:12+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "index|https://governor.nm.gov/newsroom|fetch"
@@ -829,8 +829,8 @@
       "start_date": null,
       "end_date": null
     },
-    "last_parsed": "2026-12-31T00:17:12+00:00",
-    "last_checked": "2026-12-31T00:17:12+00:00",
+    "last_parsed": "2026-12-31T07:01:13+00:00",
+    "last_checked": "2026-12-31T07:01:13+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "diff|https://gov.texas.gov/flag-status|fetch"
@@ -843,8 +843,8 @@
     "hash": "74234e98afe7498f",
     "state_status": "full",
     "state_order": null,
-    "last_parsed": "2026-12-31T00:17:10+00:00",
-    "last_checked": "2026-12-31T00:17:10+00:00"
+    "last_parsed": "2026-12-31T07:01:11+00:00",
+    "last_checked": "2026-12-31T07:01:11+00:00"
   },
   "WY": {
     "last_known_status": "full",
@@ -854,8 +854,8 @@
     "hash": "74234e98afe7498f",
     "state_status": "unknown",
     "state_order": null,
-    "last_parsed": "2026-12-31T00:17:12+00:00",
-    "last_checked": "2026-12-31T00:17:12+00:00"
+    "last_parsed": "2026-12-31T07:01:13+00:00",
+    "last_checked": "2026-12-31T07:01:13+00:00"
   },
   "IL": {
     "last_known_status": "half",
@@ -865,8 +865,8 @@
     "hash": "74234e98afe7498f",
     "state_status": "unknown",
     "state_order": null,
-    "last_parsed": "2026-12-31T00:17:10+00:00",
-    "last_checked": "2026-12-31T00:17:10+00:00"
+    "last_parsed": "2026-12-31T07:01:11+00:00",
+    "last_checked": "2026-12-31T07:01:11+00:00"
   },
   "MA": {
     "last_known_status": "half",
@@ -876,8 +876,8 @@
     "hash": "74234e98afe7498f",
     "state_status": "unknown",
     "state_order": null,
-    "last_parsed": "2026-12-31T00:17:10+00:00",
-    "last_checked": "2026-12-31T00:17:10+00:00"
+    "last_parsed": "2026-12-31T07:01:11+00:00",
+    "last_checked": "2026-12-31T07:01:11+00:00"
   },
   "MT": {
     "last_known_status": "full",
@@ -902,8 +902,8 @@
     "hash": "74234e98afe7498f",
     "state_status": "unknown",
     "state_order": null,
-    "last_parsed": "2026-12-31T00:17:11+00:00",
-    "last_checked": "2026-12-31T00:17:11+00:00"
+    "last_parsed": "2026-12-31T07:01:12+00:00",
+    "last_checked": "2026-12-31T07:01:12+00:00"
   },
   "OK": {
     "last_known_status": "full",
@@ -914,8 +914,8 @@
     "state_order": null,
     "order_first_seen": null,
     "order_sig": null,
-    "last_parsed": "2026-12-31T00:17:04+00:00",
-    "last_checked": "2026-12-31T00:17:04+00:00",
+    "last_parsed": "2026-12-31T07:01:06+00:00",
+    "last_checked": "2026-12-31T07:01:06+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "cards|https://oklahoma.gov/governor/newsroom.html|render"
@@ -923,8 +923,8 @@
   "NY": {
     "last_known_status": "half",
     "last_status_change_at": null,
-    "last_checked": "2026-12-31T00:17:11+00:00",
-    "consecutive_errors": 7415
+    "last_checked": "2026-12-31T07:01:12+00:00",
+    "consecutive_errors": 7416
   },
   "AL~2": {
     "hash_changed_at": "2026-12-29T17:40:41+00:00",
@@ -933,8 +933,8 @@
     "hash": "996799354a07d7e6",
     "state_status": "full",
     "state_order": null,
-    "last_parsed": "2026-12-31T00:17:10+00:00",
-    "last_checked": "2026-12-31T00:17:10+00:00",
+    "last_parsed": "2026-12-31T07:01:11+00:00",
+    "last_checked": "2026-12-31T07:01:11+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "index|https://governor.alabama.gov/newsroom/|fetch"
@@ -946,8 +946,8 @@
     "hash": "0591d0c9a6eb4597",
     "state_status": "unknown",
     "state_order": null,
-    "last_parsed": "2026-12-31T00:17:10+00:00",
-    "last_checked": "2026-12-31T00:17:10+00:00",
+    "last_parsed": "2026-12-31T07:01:11+00:00",
+    "last_checked": "2026-12-31T07:01:11+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "index|https://gov.alaska.gov/newsroom/|fetch"
@@ -959,21 +959,21 @@
     "hash": "64abe0fe04cc18a8",
     "state_status": "full",
     "state_order": null,
-    "last_parsed": "2026-12-31T00:17:10+00:00",
-    "last_checked": "2026-12-31T00:17:10+00:00",
+    "last_parsed": "2026-12-31T07:01:11+00:00",
+    "last_checked": "2026-12-31T07:01:11+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "index|https://mayor.dc.gov/newsroom|fetch"
   },
   "CO~2": {
-    "hash_changed_at": "2026-12-31T00:17:10+00:00",
+    "hash_changed_at": "2026-12-31T07:01:11+00:00",
     "order_first_seen": null,
     "order_sig": null,
-    "hash": "38dc76e3db7adc35",
+    "hash": "e7901a7679dfa0b2",
     "state_status": "full",
     "state_order": null,
-    "last_parsed": "2026-12-31T00:17:10+00:00",
-    "last_checked": "2026-12-31T00:17:10+00:00",
+    "last_parsed": "2026-12-31T07:01:11+00:00",
+    "last_checked": "2026-12-31T07:01:11+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "index|https://governorsoffice.colorado.gov/governor/news|fetch"
@@ -985,8 +985,8 @@
     "hash": "74234e98afe7498f",
     "state_status": "full",
     "state_order": null,
-    "last_parsed": "2026-12-31T00:17:11+00:00",
-    "last_checked": "2026-12-31T00:17:11+00:00"
+    "last_parsed": "2026-12-31T07:01:12+00:00",
+    "last_checked": "2026-12-31T07:01:12+00:00"
   },
   "FL~2": {
     "hash_changed_at": "2026-12-30T03:24:49+00:00",
@@ -995,8 +995,8 @@
     "hash": "a620dc81ef59f116",
     "state_status": "full",
     "state_order": null,
-    "last_parsed": "2026-12-31T00:17:10+00:00",
-    "last_checked": "2026-12-31T00:17:10+00:00",
+    "last_parsed": "2026-12-31T07:01:11+00:00",
+    "last_checked": "2026-12-31T07:01:11+00:00",
     "articles": {
       "https://www.flgov.com/eog/news/press/2026/memorandum-flags-half-staff-honor-city-commissioner-nathaniel-j-birdsong-jr": {
         "opening_status": "unknown",
@@ -1014,8 +1014,8 @@
     "source": "index|https://www.flgov.com/eog/news|fetch"
   },
   "KS~2": {
-    "last_checked": "2026-12-31T00:17:10+00:00",
-    "consecutive_errors": 7415
+    "last_checked": "2026-12-31T07:01:11+00:00",
+    "consecutive_errors": 7416
   },
   "LA~2": {
     "hash_changed_at": "2026-12-22T16:01:53+00:00",
@@ -1025,9 +1025,9 @@
     "state_status": "unknown",
     "state_order": null,
     "last_parsed": "2026-12-29T09:50:41+00:00",
-    "last_checked": "2026-12-31T00:17:10+00:00",
+    "last_checked": "2026-12-31T07:01:12+00:00",
     "articles": {},
-    "consecutive_errors": 6,
+    "consecutive_errors": 7,
     "source": "index|https://gov.louisiana.gov/news|fetch"
   },
   "KY~2": {
@@ -1037,8 +1037,8 @@
     "hash": "60f3712a492810d2",
     "state_status": "unknown",
     "state_order": null,
-    "last_parsed": "2026-12-31T00:17:10+00:00",
-    "last_checked": "2026-12-31T00:17:10+00:00",
+    "last_parsed": "2026-12-31T07:01:11+00:00",
+    "last_checked": "2026-12-31T07:01:11+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "diff|https://governor.ky.gov/flag-status|fetch"
@@ -1050,8 +1050,8 @@
     "hash": "7c91310d012c4d91",
     "state_status": "unknown",
     "state_order": null,
-    "last_parsed": "2026-12-31T00:17:10+00:00",
-    "last_checked": "2026-12-31T00:17:10+00:00",
+    "last_parsed": "2026-12-31T07:01:12+00:00",
+    "last_checked": "2026-12-31T07:01:12+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "diff|https://www.michigan.gov/whitmer/news/flag-honors|fetch"
@@ -1063,8 +1063,8 @@
     "hash": "b658622dc30142de",
     "state_status": "unknown",
     "state_order": null,
-    "last_parsed": "2026-12-31T00:17:11+00:00",
-    "last_checked": "2026-12-31T00:17:11+00:00",
+    "last_parsed": "2026-12-31T07:01:12+00:00",
+    "last_checked": "2026-12-31T07:01:12+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "diff|https://portal.ct.gov/governor/flag-status|fetch"
@@ -1076,15 +1076,15 @@
     "hash": "8732c5bf3faa3c41",
     "state_status": "unknown",
     "state_order": null,
-    "last_parsed": "2026-12-31T00:17:10+00:00",
-    "last_checked": "2026-12-31T00:17:10+00:00",
+    "last_parsed": "2026-12-31T07:01:11+00:00",
+    "last_checked": "2026-12-31T07:01:11+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "index|https://governor.delaware.gov/press-releases/|fetch"
   },
   "MT~2": {
-    "last_checked": "2026-12-31T00:17:11+00:00",
-    "consecutive_errors": 1902,
+    "last_checked": "2026-12-31T07:01:12+00:00",
+    "consecutive_errors": 1903,
     "hash": "1d59234b2cf4accb",
     "hash_changed_at": null,
     "state_status": "unknown",
@@ -1102,8 +1102,8 @@
     "hash": "6d6fe7ec95033227",
     "state_status": "full",
     "state_order": null,
-    "last_parsed": "2026-12-31T00:17:11+00:00",
-    "last_checked": "2026-12-31T00:17:11+00:00",
+    "last_parsed": "2026-12-31T07:01:12+00:00",
+    "last_checked": "2026-12-31T07:01:12+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "index|https://gov.idaho.gov/pressrelease/|fetch"
@@ -1115,8 +1115,8 @@
     "hash": "cda6821bb172d0b4",
     "state_status": "full",
     "state_order": null,
-    "last_parsed": "2026-12-31T00:17:11+00:00",
-    "last_checked": "2026-12-31T00:17:11+00:00",
+    "last_parsed": "2026-12-31T07:01:13+00:00",
+    "last_checked": "2026-12-31T07:01:13+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "index|https://governorreeves.ms.gov/newsroom/|fetch"
@@ -1128,8 +1128,8 @@
     "hash": "dfe595f52519866b",
     "state_status": "unknown",
     "state_order": null,
-    "last_parsed": "2026-12-31T00:17:11+00:00",
-    "last_checked": "2026-12-31T00:17:11+00:00",
+    "last_parsed": "2026-12-31T07:01:13+00:00",
+    "last_checked": "2026-12-31T07:01:13+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "diff|https://mn.gov/governor/newsroom/flag-status/index.jsp|fetch"
@@ -1141,8 +1141,8 @@
     "hash": "61d26cfd47861b52",
     "state_status": "full",
     "state_order": null,
-    "last_parsed": "2026-12-31T00:17:12+00:00",
-    "last_checked": "2026-12-31T00:17:12+00:00",
+    "last_parsed": "2026-12-31T07:01:13+00:00",
+    "last_checked": "2026-12-31T07:01:13+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "index|https://governor.ohio.gov/media/news-and-media|fetch"
@@ -1154,21 +1154,21 @@
     "hash": "4cdc28c868e1cec9",
     "state_status": "unknown",
     "state_order": null,
-    "last_parsed": "2026-12-31T00:17:11+00:00",
-    "last_checked": "2026-12-31T00:17:11+00:00",
+    "last_parsed": "2026-12-31T07:01:14+00:00",
+    "last_checked": "2026-12-31T07:01:14+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "diff|https://www.nj.gov/governor/news/2026/approved/news_archive.shtml|fetch"
   },
   "NV~2": {
-    "hash_changed_at": "2026-12-31T00:17:12+00:00",
+    "hash_changed_at": "2026-12-31T07:01:13+00:00",
     "order_first_seen": null,
     "order_sig": null,
-    "hash": "c643d9c1dbf0b8a4",
+    "hash": "5435d6084c1395f7",
     "state_status": "full",
     "state_order": null,
-    "last_parsed": "2026-12-31T00:17:12+00:00",
-    "last_checked": "2026-12-31T00:17:12+00:00",
+    "last_parsed": "2026-12-31T07:01:13+00:00",
+    "last_checked": "2026-12-31T07:01:13+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "index|https://www.gov.nv.gov/press-releases|fetch"
@@ -1180,8 +1180,8 @@
     "hash": "568ec4df686a3531",
     "state_status": "unknown",
     "state_order": null,
-    "last_parsed": "2026-12-31T00:17:12+00:00",
-    "last_checked": "2026-12-31T00:17:12+00:00",
+    "last_parsed": "2026-12-31T07:01:13+00:00",
+    "last_checked": "2026-12-31T07:01:13+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "index|https://governor.utah.gov/news|fetch"
@@ -1194,9 +1194,9 @@
     "state_status": "unknown",
     "state_order": null,
     "last_parsed": "2026-12-20T09:39:50+00:00",
-    "last_checked": "2026-12-31T00:17:12+00:00",
+    "last_checked": "2026-12-31T07:01:13+00:00",
     "articles": {},
-    "consecutive_errors": 42,
+    "consecutive_errors": 43,
     "source": "diff|https://governor.wyo.gov/flag-status|fetch"
   },
   "PA~2": {
@@ -1206,8 +1206,8 @@
     "hash": "7d906cde02299a08",
     "state_status": "unknown",
     "state_order": null,
-    "last_parsed": "2026-12-31T00:17:12+00:00",
-    "last_checked": "2026-12-31T00:17:12+00:00",
+    "last_parsed": "2026-12-31T07:01:16+00:00",
+    "last_checked": "2026-12-31T07:01:16+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "index|https://www.pa.gov/governor/newsroom.html|fetch"
@@ -1219,8 +1219,8 @@
     "hash": "e38d05bf278ee416",
     "state_status": "unknown",
     "state_order": null,
-    "last_parsed": "2026-12-31T00:17:10+00:00",
-    "last_checked": "2026-12-31T00:17:10+00:00",
+    "last_parsed": "2026-12-31T07:01:11+00:00",
+    "last_checked": "2026-12-31T07:01:11+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "diff|https://governor.hawaii.gov/flag-orders|fetch"
@@ -1232,8 +1232,8 @@
     "hash": "01833c0642f04db9",
     "state_status": "full",
     "state_order": null,
-    "last_parsed": "2026-12-31T00:17:12+00:00",
-    "last_checked": "2026-12-31T00:17:12+00:00",
+    "last_parsed": "2026-12-31T07:01:13+00:00",
+    "last_checked": "2026-12-31T07:01:13+00:00",
     "articles": {},
     "consecutive_errors": 0,
     "source": "index|https://gov.texas.gov/news|fetch"
@@ -1244,8 +1244,8 @@
     "hash": "74234e98afe7498f",
     "state_status": "full",
     "state_order": null,
-    "last_parsed": "2026-12-31T00:17:11+00:00",
-    "last_checked": "2026-12-31T00:17:11+00:00"
+    "last_parsed": "2026-12-31T07:01:12+00:00",
+    "last_checked": "2026-12-31T07:01:12+00:00"
   },
   "_federal_articles_v2": {
     "https://www.whitehouse.gov/presidential-actions/2026/09/restriction-on-entry-of-certain-nonimmigrant-workers-faad/": "Restriction on Entry of Certain Nonimmigrant Workers &#8211; The White House Skip to content Menu Search Search for: Scroll Left News Gallery Livestream Election Integrity SAVE America Trump Accounts Ratepayer Protection Contact News Contact Election Integrity SAVE America Trump Accounts Gallery Livestream Investments Scroll Right Close News Featured Releases Aliens Lab Leak: The True Origins of Covid-19 January 6: A Date Which Will Live in Infamy Arrested: Worst of the Worst This Is Our Why Criminal Aliens Receiving Medicaid The JFK Files The RFK Files Briefings & Statements Fact Sheets Presidential Actions Executive Orders Nominations & Appointments Presidential Memoranda Proclamations Remarks Research Administration President Donald J. Trump First Lady Melania Trump Vice President JD Vance Second Lady Usha Vance The Cabinet Executive Office of The President Office of Management and Budget Office of Science and Technology Policy Council of Economic Advisors Office of the National Cyber Director Office of National Drug Control Policy Council on Environmental Quality Media Photo Gallery Video Library Livestream White House Wire Media Offenders Arcade Priorities Top Priorities Lead the World in AI Grow the Economy Strengthen National Security Reform Government (DOGE) Make America Healthy Again Secure the Border Unleash American Energy Support Public Safety Protect Religious Liberty Key Initiatives Election Integrity The SAVE America Act Working Families Tax Cuts Ratepayer Protection Pledge Fraud Task Force Science: A New Golden Age School Choice Freedom 250 AI.Gov Crypto FIFA Agriculture Restoring Maritime Dominance Fostering the Future Summer Reading Challenge Make America Healthy Again The MAHA Report The Great Healthcare Plan TrumpRx Eat Real Food Presidential Physical Fitness Test Council on Sports, Fitness, and Nutrition Investments Major Investments in America Trump Accounts for Children Trump IRA The Trump Gold Card Pledge to America\u2019s Youth Wins and Achievements About The White House A Timeline History of the United States Our Government America&#8217;s Founding Freedom 250 The Founders Museum America&#8217;s Founding Fathers The Story of America: Video Series Road to Liberty: Video Series Signers of the Declaration of Independence Presidential Walk of Fame Holidays at The White House Christmas at The White House The White House Easter Egg Roll Get Involved Contact The White House Presidential Greetings Visit The White House Download the White House App Apply for an Internship Find Your Representative SAVE America Stay Informed Email Updates Text WIN to 45470 for Alerts Download the White House App Follow on Social Media Featured Featured Official White House App 365 Days of Wins About President Trump About Vice President Vance 365 Days of Wins Official White House App The Great Healthcare Plan INVESTMENT ANNOUNCEMENTS White House Wire First Year in Office America&#039;s Founding East Wing Expansion View Full Video Contact The White House X Instagram TikTok Share Icon Share Icon Facebook YouTube Presidential Actions RESTRICTION ON ENTRY OF CERTAIN NONIMMIGRANT WORKERS Proclamations September 18, 2026 BY THE PRESIDENT OF THE UNITED STATES OF AMERICA A PROCLAMATION On September 19, 2025, Proclamation 10973 (Restriction on Entry of Certain Nonimmigrant Workers) (2025 Proclamation), was issued to address significant abuses of the H-1B nonimmigrant visa program. The restrictions enacted by the 2025 Proclamation have proven to be highly effective but the underlying conditions necessitating the restrictions persist. It is therefore in the interests of the United States to extend the 2025 Proclamation for an additional 12 months, until 12:00 a.m. eastern daylight time on September 21, 2027. As explained in the 2025 Proclamation, the H-1B nonimmigrant visa program was created to bring temporary workers in high-skilled functions into the United States, but it has been exploited to replace, not supplement, American workers with lower-paid labor. Certain employers, including information technology (IT) staffing and outsourcing firms, have abused the system to suppress wages and displace American workers, and this has both harmed the labor market for American workers while also making it difficult to attract and retain the most highly skilled temporary workers. IT staffing and outsourcing firms were found to supply a large volume of entry-level temporary H\u20111B workers, generally at a much lower salary compared to full\u2011time, traditional workers, and some of these firms later outsourced IT roles to cheap labor markets overseas. This has led to a proliferation of lower-paid foreign labor flooding the American labor market and making it difficult for American workers and recent graduates, especially in science, technology, engineering, and math (STEM) fields, to find employment. To combat these abuses, the 2025 Proclamation set forth a restriction on entry of certain H-1B nonimmigrant workers, except for those petitions that were accompanied or supplemented by a $100,000 payment, subject to very limited exceptions. The 2025 Proclamation went into effect on September 21, 2025, and, since then, the $100,000 payment has been made for over 700 petitions. Additionally, the 2025 Proclamation required initiation of rulemakings by the Department of Homeland Security (DHS) and the Department of Labor (DOL) to address systemic H-1B program concerns. On December 29, 2025, DHS published a final rule, titled Weighted Selection Process for Registrants and Petitioners Seeking to File Cap-Subject H-1B Petitions, 90 Fed. Reg. 60864 (DHS final rule), to address the policy goals consistent with section 4(b) of the 2025 Proclamation. Through this rule, DHS created and implemented a weighted selection process that prioritizes the allocation of visas to higher-skilled and higher-paid aliens to better protect the wages, working conditions, and job opportunities for American workers. This policy better serves the intent of the H-1B statutory scheme, incentivizes employers to recruit temporary workers for roles at the highest pay and skill levels, and was in effect for the Fiscal Year (FY) 2027 H-1B cap season. On March 27, 2026, DOL published a notice of proposed rulemaking, titled Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals in the United States, 91 Fed. Reg. 15454, to address the policy goals consistent with section 4(a) of the 2025 Proclamation. The DOL&#8217;s analysis of labor condition application data found that the average wage actually paid to H-1B workers, and the prevailing wage assigned to their positions, both remain well below the average wage earned by comparable American workers. The rule, once finalized, will better align prevailing wage levels with wages paid to similarly employed and located American workers and will strengthen overall program integrity. Finally, my Administration continues to explore other complementary efforts that would, among other things, reform the H-1B program and assist with cost-recovery for immigration program administration. Since the effective date of the 2025 Proclamation and subsequent promulgation of the DHS final rule, there have been several measurable impacts on the H-1B program, including a significant reduction in H-1B registrations filed by large IT outsourcing firms, with the largest IT staffing and outsourcing firms reducing their combined H-1B registrations from 24,946 to 2,055, a 92 percent decrease. There has also been a large reduction in consular processing requests, which are used to bring workers into the United States, noting a nearly 97 percent decrease from the FY 2025 to FY 2027 cap seasons. Finally, there has been a positive shift in FY 2027 H-1B registration and selection data toward higher-skilled and higher-paid workers, with registrations for beneficiaries with at least a U.S. Master&#8217;s degree rising from 45.1 percent of total registrants for FY 2026 to 66.1 percent for FY 2027. Job offers with wages corresponding to the two highest wage levels accounted for approximately 46.3 percent of H-1B registration selections while those corresponding with the lowest wage level accounted for only 17.8 percent. It is reasonable to conclude that the required $100,000 payment and newly implemented weighted selection process have had the combined effect of deterring low-wage and low-skilled recruitment while increasing access for high-skilled and high-wage workers, as intended by the 2025 Proclamation. Although the 2025 Proclamation and subsequent rulemaking have had the desired effects, the underlying conditions precipitating their issuance persist and, without an extension of the 2025 Proclamation, it is highly likely that progress will halt and program abuse will resume, undermining American workers and posing a threat to the labor market that would be detrimental to the interests of the United States. The 2025 Proclamation highlighted a number of concerns, including high unemployment rates for recent graduates, wage suppression, fraud, and national security threats. Currently, these issues continue to undermine our economy, with unemployment rates for recent college graduates standing at 5.7 percent as of June 2026, a marginal decrease from September 2025, when the rate was 5.8 percent. Underemployment for recent college graduates also continues to cause concern, having risen from 41.8 percent in September 2025 to 42 percent as of June 2026. Additionally, while DOL is actively in the process of promulgating a rule to restore integrity to the prevailing wage system, it will take a significant amount of time to correct and balance the labor market. Finally, while fraud and abuse continue to be identified and investigated, these are ongoing and pervasive concerns that require a sustained, comprehensive response reflected in the entry restriction imposed by the 2025 Proclamation. A review of the 2025 Proclamation&#8217;s impacts and other recent policy changes has shown significant measurable changes in H-1B filing patterns that demonstrate the effectiveness of the 2025 Proclamation and a need for its extension. An extension of the 2025 Proclamation will continue to protect the economic and national security interests of the United States, improve labor market access for American workers and graduates, and ensure that employers recruit only the most highly-skilled and essential alien workers when needed in line with the original intent of the program. As a result, the Secretary of State, the Attorney General, the Secretary of Labor, and the Secretary of Homeland Security have jointly recommended an extension of the 2025 Proclamation. As a result of these reviews and considerations, I have decided to continue to impose the limitations set forth in Proclamation 10973 on the entry into the United States by certain nonimmigrant workers. Accordingly, by the authority vested in me as President by the Constitution and the laws of the United States of America, it is hereby ordered: Section 1 . Restriction on Entry . (a) Pursuant to sections 212(f) and 215(a) of the Immigration and Nationality Act (INA) (8 U.S.C. 1182(f) and 1185(a)), the entry into the United States of aliens as nonimmigrants to perform services in a specialty occupation under section 101(a)(15)(H)(i)(b) of the INA (8 U.S.C. 1101(a)(15)(H)(i)(b)), is restricted, except for those aliens whose petitions are accompanied or supplemented by a payment of $100,000 &#8212; subject to the exceptions set forth in subsection (c) of this section. This restriction shall expire, absent extension, 12 months after the effective date of this proclamation, which shall be 12:01 a.m. eastern daylight time on September 21, 2026. (b) The Secretary of Homeland Security shall restrict decisions on petitions not accompanied by a $100,000 payment for H-1B specialty occupation workers under section 101(a)(15)(H)(i)(b) of the INA, who are currently outside the United States, for 12 months following the effective date of this proclamation as set forth in subsection (a) of this section. (c) The restriction imposed pursuant to subsections (a) and (b) of this section shall not apply to any individual alien, all aliens working for a company, or all aliens working in an industry, if the Secretary of Homeland Security determines, in the Secretary&#8217;s discretion, that the hiring of such aliens to be employed as H-1B specialty occupation workers is in the national interest and does not pose a threat to the security or welfare of the United States. Sec . 2 . Compliance . (a) Employers shall, prior to filing an H-1B petition on behalf of an alien outside the United States, obtain and retain documentation showing that the payment described in section 1 of this proclamation has been made. (b) The Secretary of State shall verify receipt of payment of the amount described in section 1 of this proclamation during the H-1B visa petition process and shall approve only those visa applications for which the filing employer has made the payment described in section 1 of this proclamation. (c) The Department of State and the Department of Homeland Security shall coordinate to take all necessary and appropriate action to implement this proclamation and to deny entry to the United States to any H-1B nonimmigrant for whom the prospective employer has not made the payment described in section 1 of this proclamation. Sec . 3 . Scope and Implementation of Restriction on Entry . (a) The restriction on entry pursuant to section 1 of this proclamation shall apply only to aliens who enter or attempt to enter the United States after the effective date of this proclamation as set forth in section 1(a) of this proclamation. This restriction applies to aliens who must seek admission to the United States to effectuate the approval of a petition described in section 1 of this proclamation, including through consular notification, notification at a port of entry, pre\u2011flight inspection, or pre-clearance. (b) No later than 30 days following the completion of the H-1B lottery that immediately follows this proclamation, the Secretary of State, the Attorney General, the Secretary of Labor, and the Secretary of Homeland Security shall jointly submit to the President, through the Assistant to the President and Homeland Security Advisor, a recommendation on whether an additional extension or renewal of the restriction on entry pursuant to section 1 of this proclamation is in the interests of the United States. Sec . 4 . General Provisions . (a) Nothing in this proclamation shall be construed to impair or otherwise affect: (i) the authority granted by law to an executive department or agency, or the head thereof; or (ii) the functions of the Director of the Office of Management and Budget relating to budgetary, administrative, or legislative proposals. (b) This proclamation shall be implemented consistent with applicable law and subject to the availability of appropriations. (c) This proclamation is not intended to, and does not, create any right or benefit, substantive or procedural, enforceable at law or in equity by any party against the United States, its departments, agencies, or entities, its officers, employees, or agents, or any other person. IN WITNESS WHEREOF, I have hereunto set my hand this eighteenth day of September, in the year of our Lord two thousand twenty-six, and of the Independence of the United States of America the two hundred and fifty-first. DONALD J. TRUMP Related Restriction on Entry of Certain Nonimmigrant Workers Presidential Actions , Proclamations September 19, 2025 Fact Sheet: President Donald J. Trump Suspends the Entry of Certain Alien Nonimmigrant Workers Fact Sheets September 19, 2025 Enhancing Program Integrity and Integrity and Interagency Coordination in the Administration of the H-1B Nonimmigrant Visa Program Presidential Actions , Executive Orders September 18, 2026 H-1B FAQ Releases September 21, 2025 Fact Sheet: President Donald J. Trump Further Enhances Program Integrity and Interagency Coordination in the H-1B Visa Program Fact Sheets September 18, 2026 1 2 3 &hellip; 86 Next Page About Administration Contact Internships Stay Informed Privacy Policy Media News Gallery Video Library Media Offenders White House Wire Initiatives Freedom 250 Investments Working Families Tax Cuts AI.Gov DOGE Subscribe to the WH Newsletter Please leave blank. Click here or text 45470 to receive updates Download The White House App: Available On The App Store Get It On Google Play Get Updates Straight to Your Desktop Available On Download Browser Extension Enable Desktop Notifications X Instagram TikTok Share Icon Share Icon Facebook YouTube Your browser does not support the audio element. Click to listen 0:00 11:35 0.75\u00d7 1\u00d7 1.5\u00d7 2\u00d7 Notifications",
@@ -1285,7 +1285,9 @@
     "https://www.whitehouse.gov/presidential-actions/2026/12/the-trump-route-for-international-peace-and-prosperity-accords-declaration/": "The Trump Route for International Peace and Prosperity Accords Declaration &#8211; The White House Skip to content Menu Search Search for: Scroll Left News Gallery Livestream Transparency SAVE America Trump Accounts Trump TV Contact News Contact Transparency SAVE America Trump Accounts Gallery Trump TV Livestream Investments Scroll Right Close News Featured Releases Aliens Lab Leak: The True Origins of Covid-19 January 6: A Date Which Will Live in Infamy Arrested: Worst of the Worst This Is Our Why Criminal Aliens Receiving Medicaid The JFK Files The RFK Files Sail On: Columbus Day Army-Navy Briefings & Statements Fact Sheets Presidential Actions Executive Orders Nominations & Appointments Presidential Memoranda Proclamations Remarks Research Administration President Donald J. Trump First Lady Melania Trump Vice President JD Vance Second Lady Usha Vance The Cabinet Executive Office of The President Office of Management and Budget Office of Science and Technology Policy Council of Economic Advisors Office of the National Cyber Director Office of National Drug Control Policy Council on Environmental Quality Media Trump TV Photo Gallery Video Library Livestream White House Wire Media Offenders Arcade Priorities Top Priorities Lead the World in SI Grow the Economy Strengthen National Security Reform Government (DOGE) Make America Healthy Again Secure the Border Unleash American Energy Support Public Safety Protect Religious Liberty Key Initiatives Election Integrity & Government Transparency The SAVE America Act Working Families Tax Cuts Ratepayer Protection Pledge Fraud Task Force Science: A New Golden Age School Choice Freedom 250 SI.gov Crypto FIFA Agriculture Restoring Maritime Dominance Fostering the Future Summer Reading Challenge Make America Healthy Again The MAHA Report The Great Healthcare Plan TrumpRx Eat Real Food Presidential Physical Fitness Test Council on Sports, Fitness, and Nutrition Investments Major Investments in America Trump Accounts for Children Trump IRA The Trump Gold Card Manufacturing Investments Map Pledge to America\u2019s Youth Wins and Achievements About The White House A Timeline History of the United States The Presidents Our Government America&#8217;s Founding Freedom 250 The Founders Museum America&#8217;s Founding Fathers The Story of America: Video Series Road to Liberty: Video Series Signers of the Declaration of Independence Presidential Walk of Fame Holidays at The White House Christmas at The White House Advent Calendar The White House Easter Egg Roll National Thanksgiving Turkey Pardon Get Involved Contact The White House Presidential Greetings Visit The White House Download the White House App Apply for an Internship Find Your Representative SAVE America Stay Informed Email Updates Text WIN to 45470 for Alerts Download the White House App Follow on Social Media Featured Featured Official White House App 365 Days of Wins About President Trump About Vice President Vance 365 Days of Wins Official White House App The Great Healthcare Plan INVESTMENT ANNOUNCEMENTS White House Wire First Year in Office America&#039;s Founding East Wing Expansion X Instagram TikTok Share Icon Share Icon Facebook YouTube Presidential Actions The Trump Route for International Peace and Prosperity Accords Declaration Proclamations December 15, 2026 We, the undersigned, recognize the importance of building lasting peace, cooperation, and prosperity across the South Caucasus and Central Asia, and between Asia and Europe. We honor the courage of Armenia and Azerbaijan in choosing peace, which has made this moment possible. We respect the sovereignty, independence, territorial integrity, and internationally recognized borders of each of our nations, and we commit to resolve our differences peacefully. We believe that investment, trade, and shared prosperity are the strongest foundations of peace and normalization between neighbors. We recognize that chokepoints endanger the world economy. This unique moment reopens a route between Asia and Europe that has been closed for decades. We welcome the Trump Route for International Peace and Prosperity (hereafter, \u201cthe Trump Route\u201d), open to all who respect the sovereignty and laws of the states through which it passes. We commit to work with our best efforts to make the most of the Trump Route, and to share best practices so that it transforms our region and improves the lives of its people. We encourage exchanges between our peoples in business, education, and culture to deepen understanding and friendship. We welcome other nations that share these principles to join the Trump Route Accords. We pursue a vision of a region joined by open roads, where neighbors become partners and prosperity reaches all its peoples. Signed at Doral, Florida on December 15, 2026. For the Government of the For the Government of the United States of America Republic of Azerbaijan For the Government of the For the Government of the Republic of Armenia Republic of Kazakhstan For the Government of the For the Government of the Republic of Uzbekistan Republic of T\u00fcrkiye Related President Trump Brokers Another Historic Peace Deal Releases August 8, 2025 The Trump Declaration for Enduring Peace and Prosperity Presidential Actions , Presidential Memoranda October 13, 2025 First Lady Melania Trump and IAEA Partner to Advance Nuclear Technology Education for Peaceful Purposes Briefings & Statements December 14, 2026 First Lady Melania Trump Unites Russia and Ukraine at The White House Following Historic Ceasefire Briefings & Statements November 5, 2026 Joint Declaration by the Prime Minister of the Kingdom of Cambodia and the Prime Minister of the Kingdom of Thailand on the outcomes of their meeting in Kuala Lampur, Malaysia Briefings & Statements October 26, 2025 1 2 3 &hellip; 22 Next Page About Administration Contact Internships Stay Informed Privacy Policy Media News Gallery Video Library Media Offenders White House Wire Initiatives Freedom 250 Investments Working Families Tax Cuts SI.gov DOGE Subscribe to the WH Newsletter Please leave blank. Click here or text 45470 to receive updates Download The White House App: Available On The App Store Get It On Google Play Get Updates Straight to Your Desktop Available On Download Browser Extension Enable Desktop Notifications X Instagram TikTok Share Icon Share Icon Facebook YouTube Your browser does not support the audio element. Click to listen 0:00 1:26 0.75\u00d7 1\u00d7 1.5\u00d7 2\u00d7 Notifications",
     "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/": "Doral Declaration &#8211; The White House Skip to content Menu Search Search for: Scroll Left News Gallery Livestream Transparency SAVE America Trump Accounts Trump TV Contact News Contact Transparency SAVE America Trump Accounts Gallery Trump TV Livestream Investments Scroll Right Close News Featured Releases Aliens Lab Leak: The True Origins of Covid-19 January 6: A Date Which Will Live in Infamy Arrested: Worst of the Worst This Is Our Why Criminal Aliens Receiving Medicaid The JFK Files The RFK Files Sail On: Columbus Day Army-Navy Briefings & Statements Fact Sheets Presidential Actions Executive Orders Nominations & Appointments Presidential Memoranda Proclamations Remarks Research Administration President Donald J. Trump First Lady Melania Trump Vice President JD Vance Second Lady Usha Vance The Cabinet Executive Office of The President Office of Management and Budget Office of Science and Technology Policy Council of Economic Advisors Office of the National Cyber Director Office of National Drug Control Policy Council on Environmental Quality Media Trump TV Photo Gallery Video Library Livestream White House Wire Media Offenders Arcade Priorities Top Priorities Lead the World in SI Grow the Economy Strengthen National Security Reform Government (DOGE) Make America Healthy Again Secure the Border Unleash American Energy Support Public Safety Protect Religious Liberty Key Initiatives Election Integrity & Government Transparency The SAVE America Act Working Families Tax Cuts Ratepayer Protection Pledge Fraud Task Force Science: A New Golden Age School Choice Freedom 250 SI.gov Crypto FIFA Agriculture Restoring Maritime Dominance Fostering the Future Summer Reading Challenge Make America Healthy Again The MAHA Report The Great Healthcare Plan TrumpRx Eat Real Food Presidential Physical Fitness Test Council on Sports, Fitness, and Nutrition Investments Major Investments in America Trump Accounts for Children Trump IRA The Trump Gold Card Manufacturing Investments Map Pledge to America\u2019s Youth Wins and Achievements About The White House A Timeline History of the United States The Presidents Our Government America&#8217;s Founding Freedom 250 The Founders Museum America&#8217;s Founding Fathers The Story of America: Video Series Road to Liberty: Video Series Signers of the Declaration of Independence Presidential Walk of Fame Holidays at The White House Christmas at The White House Advent Calendar The White House Easter Egg Roll National Thanksgiving Turkey Pardon Get Involved Contact The White House Presidential Greetings Visit The White House Download the White House App Apply for an Internship Find Your Representative SAVE America Stay Informed Email Updates Text WIN to 45470 for Alerts Download the White House App Follow on Social Media Featured Featured Official White House App 365 Days of Wins About President Trump About Vice President Vance 365 Days of Wins Official White House App The Great Healthcare Plan INVESTMENT ANNOUNCEMENTS White House Wire First Year in Office America&#039;s Founding East Wing Expansion X Instagram TikTok Share Icon Share Icon Facebook YouTube Presidential Actions DORAL DECLARATION Proclamations December 15, 2026 We, Leaders of the G20 who assembled in Miami, Florida, for a historic summit hosted by President Donald J. Trump in the 250th year of the United States\u2019 independence, discussed ways to promote prosperity and development through regulatory modernization, energy abundance, innovation, and trade. We welcome the back-to-basics approach of the U.S. G20 host year and applaud its positive contribution to making the G20 great again by facilitating meaningful dialogue and concrete action, while ensuring it remains fit-for-purpose and responsive. We reaffirm the G20\u2019s role as the premier, leader-led, consensus-based forum for international economic cooperation. The G20 was founded to advance durable economic growth, financial stability, and prosperity for all. Promoting Global Economic Growth Advancing stronger and more durable economic growth is a key priority across our economies. Pro-growth economic policies raise living standards, enhance productivity, and create greater prosperity. We affirm the private sector\u2019s critical role in driving broad-based economic growth, high-quality job creation, and innovation, as well as the importance of effective public-private collaboration. We will address impediments to robust growth, including by simplifying and reducing red tape and regulations that are overly burdensome, boosting labor force participation, reducing labor market frictions, enhancing human capital, encouraging quality investment and reducing high costs of capital, promoting tax systems that support growth, and embracing innovation to support stronger, more durable, and balanced growth. Our fiscal policies will safeguard fiscal sustainability and rebuild buffers, promote growth, and catalyze productivity-enhancing investment. We reaffirm the April 2021 exchange rate commitment made by our Finance Ministers and Central Bank Governors. The global economy has remained resilient in the face of multiple shocks, including ongoing wars and conflicts. Ensuring the efficient and smooth functioning of key value chains, such as energy, food, fertilizer, and critical minerals, is essential to supporting global growth. We are concerned about continued disruptions to energy and agriculture trade, and we stress that free, safe, and predictable navigation, including through the Strait of Hormuz, the Bab al-Mandab Strait, and in the Black Sea, and the resolution of ongoing wars and conflicts are essential to sustaining durable growth. We urge countries to avoid unnecessary export restrictions to ensure global supply chains continue to function normally, and we welcome the Multilateral Development Bank (MDB) joint statement affirming their efforts to strengthen fertilizer supply chains. We recognize that a stable and predictable macroeconomic environment plays an important role in supporting growth and jobs, particularly for developing countries. Micro, small, and medium-sized enterprises (MSMEs) are vital drivers of growth and employment. We commit to policy actions that encourage their development and prosperity, including improved access to finance, markets, and digital tools, and their integration into global value chains. Our respective efforts to simplify and reduce overly burdensome regulations and red tape will give particular attention to removing impediments to business formation, investment, and expansion. Boosting labor force participation enhances economic growth. We embrace policies that drive upskilling, reskilling, and lifelong learning, reduce labor market frictions, and expand opportunities to participate in the workforce and access high-quality jobs. We recognize that advancing the empowerment and economic participation of our people is a key driver of economic growth and development. We recognize the importance of addressing global irregular migration flows through cooperation and comprehensive approaches. Financial literacy is foundational to financial health and wellbeing. Encouraging savings and responsible investment boosts growth and promotes personal responsibility and financial independence. Consumer education interventions help individuals make informed decisions about saving, investing, and building wealth throughout their lives by encouraging objectivity, quality, and broad access to financial literacy programs. We welcome progress made this year toward more predictable, timely, orderly, and coordinated sovereign debt treatments under the G20 Common Framework, as well as improvements in debt data transparency. We acknowledge the need for faster and more predictable debt treatments to improve debt sustainability. We remain committed to supporting vulnerable countries as they address their ongoing challenges to debt sustainability. We welcome initiatives by the IMF and World Bank to support countries with sustainable debt burdens and strong reform agendas facing high debt service payments that crowd out growth-enhancing investments. We recognize the importance for relevant stakeholders, including official bilateral creditors, where appropriate, of continuing to support these efforts. To secure the broad benefits of economic growth for all, we must ensure the safety and wellbeing of our people. To that end, we recognize the role of international cooperation to counter and combat terrorism, transnational organized crime, human trafficking, cybercrime, fraud, and illicit drug trafficking. We commit to addressing all forms of illicit financial flows, including by combatting money laundering, terrorist financing, and proliferation financing, in accordance with the recommendations of the Financial Action Task Force. We condemn terrorism in all its forms and manifestations. Innovation and entrepreneurship are critical drivers of growth. We call on international standard-setting bodies to support private sector-led innovation. We commit to the principle that regulation should be well-calibrated and fit-for-purpose. We are committed to modernizing our regulatory and supervisory frameworks to ensure financial stability and promote the resilience and efficiency of our financial systems in order to support strong and durable economic growth. To advance these goals, standard-setting bodies should engage with the private sector and other relevant stakeholders to help improve policy design, remove unnecessary impediments, and accelerate innovation and economic growth. We recognize that global imbalances have persisted, creating risks to growth and stability. We welcome the work of the G20 Study Group on Global Imbalances, and look forward to continued G20 cooperation as addressing these imbalances is important to both surplus and deficit countries. We call on the International Monetary Fund (IMF), consistent with its mandate, to enhance the consistency, objectivity, and evenhandedness of its analysis and policy engagement on the macroeconomic, structural, and other relevant drivers of excessive and persistent global imbalances. Recognizing the Essential Role of Energy in Advancing Growth Energy security is fundamental to economic growth, national security, and human flourishing. Promoting access to affordable, reliable, and secure energy is essential for energy abundance, economic transformation, industrialization, and shared prosperity. We underscore the importance of timely efforts to support stable, diversified, affordable, and reliable energy supplies and technologies, including by encouraging cooperation to strengthen supply chain resilience. We further encourage sustained investment across the energy value chain, including in infrastructure and a diverse range of energy sources and technologies, to meet growing demand. Reaffirming our domestic priorities and respective international commitments, we reiterate that each G20 member has a sovereign right to select an energy mix that best serves the needs of its citizens. Domestic energy mixes will vary based on levels of economic development, geography, resource endowments, technological capabilities, and other national circumstances and technologically neutral approaches, and will reflect domestic policies, as well as respective international commitments. We recognize that countries are pursuing diverse energy strategies. This is inclusive of a broad range of energy sources and technologies, including, but not limited to, conventional sources and zero- and low-emission technologies, as well as the advancement and integration of transformative energy technologies. We note that members are pursuing the modernization and transformation of existing energy systems to improve efficiency, reliability, affordability, accessibility, and sustainability. Robust reserve systems for crude oil and petroleum products enable countries to withstand unexpected supply disruptions and maintain stable energy supplies. Recognizing the significant effects of current global energy disruptions in 2026, we reaffirm the importance of secure, affordable, resilient, and uninterrupted energy flows. Safe navigation and transit passage through international waterways and the security of critical infrastructure are essential to global economic stability and energy security. Ensuring the safety of seafarers is vital to the uninterrupted flow of energy and to stable economic growth. Sustained dialogue and cooperation among producers, consumers, and transit countries across all regions are critical to strengthening energy system resilience. Diversifying supply chains, promoting market stability, and supporting the reliable and diverse flow of energy can contribute to improving people\u2019s livelihoods, health, and economic prosperity. We encourage cooperation to strengthen supply chain resilience, address regional vulnerabilities; including energy disruptions, natural disasters, and extreme weather events; and foster durable partnerships. Some countries acknowledge advances in civil nuclear energy technology as contributing to meeting growing global electricity demand and enhancing energy security, while recognizing that, for others, nuclear energy may not be a desired option for their energy mix. We call for partnerships that promote voluntary emerging energy technology transfer on mutually agreed terms, skills development, and local value addition. Energy systems built on a diversified energy mix require adequate infrastructure and networks that optimally connect energy production to consumers. Robust grid infrastructure strengthens reliability and enables the integration of energy sources and technologies. Secure, efficient, and diversified energy systems call for enhanced flexibility, timely expansion, and modernization of transmission, storage, and distribution infrastructure, including cross-border interconnections, supported by sound long-term planning and investment. Building on previous G20 clean cooking efforts, including this year\u2019s G20 Energy Ministers&#8217; Statement on Advancing Clean Cooking Access, we pledge to make clean cooking a priority and enhance efforts towards achieving energy access for all. For developing countries, these efforts include practical, affordable, scalable, and context-specific clean cooking solutions, including liquefied petroleum gas (LPG), electric cooking, natural gas, biofuels, and advanced biomass technologies. We encourage the development finance institutions to ensure access to financing for all qualifying clean cooking solutions in line with national circumstances, respective international commitments, and a technology-neutral, merit-based approach. Effective, efficient, and predictable permitting processes are essential to facilitating economic growth and resilience. We endeavor to streamline these processes, consistent with domestic priorities and regulatory frameworks, to support timely energy development and quality infrastructure, while maintaining regulatory effectiveness and ensuring energy security, economic development, and environmental protections. We welcome the G20 Water Reuse Initiative and will collaborate on a voluntary basis as decided in the ministerial meeting on domestic, fit-for-purpose approaches for water reuse. Water reuse, alongside desalinization and relevant approaches and technologies, aiming at sustainable usage, can contribute to improving long term water resilience. We will strengthen our efforts to advance the preservation and conservation of our lands, water resources, and natural heritage. We note the key role critical minerals play in energy security, processing and manufacturing, digital infrastructure, emerging technologies, and development sustainability. We support resilient, affordable, secure, and diversified critical mineral value chains. We will build a common understanding of value chain risks and opportunities, including transparency issues, where applicable, as well as the need for a resilient value chain. Recycling, processing, manufacturing, stockpiling, and circularity efforts could increase access to critical minerals. By deepening cooperation in science, technology, and industrial solutions, we can advance exploration, extraction, processing, refining, and recycling techniques thereby improving access to critical minerals. We encourage efforts by the G20 to advance critical minerals circularity in recycling and secondary supply, including urban mining. We support a collaborative, flexible, and voluntary dialogue that respects diverse pathways and national sovereignty over natural resources to increase local value addition. We aim to promote market access, catalyze private capital flows, and help mineral-endowed countries realize greater value retention from extraction, processing, and manufacturing within their own economies and foster value creation throughout the global critical mineral value chain. Innovation as a Driver of Growth Innovation is the defining driver of economic prosperity and transformational development. The rise of emerging technologies, including Super Intelligence (SI) [1] , presents our nations with tremendous potential to enhance productivity, expand opportunity for all our peoples, and strengthen long-term growth and development across our economies when deployed in a secure and reliable manner. The promise of these technologies can be supported by policy frameworks and sector-specific, risk-based approaches to deployment that promote human-centric innovation throughout the technology development lifecycle, where appropriate, consistent with applicable legal frameworks and with respect for fundamental freedoms. We encourage G20 members to support building capacity, including for developing countries, to develop and administer IP frameworks. We recognize the importance of robust IP protection in fostering innovation. It is essential to foster innovation through robust protection of trade secrets and intellectual property rights that support innovators, rightsholders, and creators. We should leverage standards that can unleash innovation, support technical interoperability, and enhance economic growth and development when they foster open, fair, non-discriminatory, and transparent market competition. The continued development of emerging technology will also require strong private sectors with stable, resilient and diversified supply chains to unleash economic growth. As we embrace the rapid development and deployment of SI, we note its enormous potential to transform our economies and the importance of addressing its risks and enabling its safe, secure, and trustworthy deployment to maximize SI\u2019s benefits for all our peoples. We emphasize the importance of addressing SI-related risks, such as cybersecurity risks to our digital systems, including by leveraging SI to improve the resilience of our digital infrastructure and critical infrastructure. SI promises to power a new era of industry by enhancing productivity, competitiveness, and scientific progress. We acknowledge the G20\u2019s previous work on SI including the G20 principles. We will encourage secure and trustworthy deployment and adoption of SI by the public sector, consistent with applicable legal frameworks and domestic circumstances. With effective policies, applicable legal frameworks, investment, and support, emerging technologies can create opportunities for workers, innovators, and students preparing to enter and thrive in the global labor market. The greatest asset of any nation is its people. In the age of SI, we stand firm in our commitment to invest in all our peoples. SI has the potential to allow the rich human capital of our countries to reach new heights, but only if our peoples are equipped to seize the opportunity. When balanced with strong investment in upskilling and reskilling, lifelong learning, and pathways into high-quality employment and career development, humanity can benefit greatly from secure and trustworthy deployment of this new technology. We recognize the transformational role of SI. By prioritizing the growth and prosperity of our workers, supporting secure and trustworthy SI adoption, and promoting broad access to technology, we will ensure that the benefits of human-centric innovation are widely shared by all our peoples. The rapid advancement of SI and other emerging technologies will have implications for the workforce, including by driving demand for new skills and abilities across industries. Through partnerships between the public sector, private sector, research institutions, and educational institutions, we will ensure that our peoples develop the in-demand skills needed to succeed in an SI-powered job market. We encourage nations to leverage the Carolina Principles for Emerging Technologies , as endorsed by our ministers at the G20 Innovation Ministerial, to advance scientific discovery, accelerate commercialization, and enable secure, reliable, trustworthy, and widespread deployment and adoption of emerging technologies. We encourage building public trust to support broad and beneficial adoption and focusing any new regulation on novel technology considerations that existing frameworks cannot address. The Carolina Principles enable nations to intentionally promote innovation, strengthen domestic technological capabilities and competitiveness, improve quality of life and productivity, and maximize the benefits of current and future technologies for their peoples while protecting them from risks. We will each develop our own policies and preserve national sovereignty in the governance of emerging technologies, while allowing for engagement in international discussions. We support voluntary international cooperation, including the sharing of best practices and strengthening capacity building to maximize the benefits of emerging technology for all our peoples. We will strengthen partnerships among the private sector, research institutions, and educational institutions to equip our peoples with the skills needed to harness a more prosperous future. Trade We condemn food weaponization and share concerns regarding measures by which governments take targeted actions to slow, stop, block, or direct the trade of food, agricultural products, and agricultural inputs in order to exert coercive pressure to extract unrelated geopolitical concessions.These actions, taken through a range of formal and informal measures that may affect exports or imports, undermine the functioning of and confidence in international markets and the global trading system, distort competition to the detriment of producers and consumers, and harm relations among countries. We recognize that coercive actions, including when disguised as legitimate, regulatory or public policy measures, can disrupt specific agricultural and food supply chains, threatening food security, particularly for vulnerable populations and livelihoods of producers.We affirm that our concerns do not apply to measures that are adopted and maintained in a transparent manner in respect of relevant international rules and norms, and advance legitimate domestic public policy objectives, including with respect to food security. We affirm that forced labor is a violation of human rights and has no place in global supply chains. We also affirm the elimination of all forms of forced or compulsory labor is essential to protect human rights and promote decent work. We recognize efforts to eradicate forced labor from global supply chains through appropriate domestic measures and international cooperation, informed by international labor standards, including by adopting or maintaining and effectively enforcing measures that prohibit and prevent the importation or sale of goods produced wholly or in part with forced labor. Throughout the year, we also had constructive discussions on other significant issues affecting international trade, as identified by the U.S. Presidency: structural excess capacity and production and the role of the Most Favored Nation principle in today\u2019s global trade environment. We recognize the importance of continued dialogue on these topics, as well as other issues affecting the global trading system. Addressing the Ebola Outbreak We note the efforts made by our governments and partners to accelerate collective action against the Ebola outbreak in the Democratic Republic of the Congo and other affected countries. We commend the health care workers, volunteers, and local communities battling the disease, and we welcome the more than $2.5 billion USD in assistance pledges that have been made during the U.S. G20 presidency. We underscore the importance of ensuring the timely disbursement of pledged resources. Furthermore, we appreciate the efforts by international health organizations to deliver the technical assistance needed to strengthen response efforts, and support affected countries to contain and end the outbreak. Future Presidencies We welcome the upcoming G20 host years of the United Kingdom, the Republic of Korea, Mexico, and Saudi Arabia in 2027, 2028, 2029, and 2030, respectively. These four countries have committed to support Poland\u2019s participation as a guest country during their host years. We look forward to the presidencies of the United Kingdom, the Republic of Korea, Mexico, and Saudi Arabia and extend our full support to their leadership and efforts to host successful summits. We look forward to the 2027 host year of the United Kingdom and welcome their intention to put innovation at the heart of their G20 Presidency. We, the Leaders of the African Union, Argentina, Australia, Canada, China, the European Union, France, Germany, India, Indonesia, Italy, Japan, Mexico, the Republic of Korea, Russia, Saudi Arabia, T\u00fcrkiye, the United Kingdom, and the United States, thank the leaders of guest observer nations who participated in this historic summit for their contributions, and we are pleased to be joined by Armenia, Azerbaijan, Egypt, Finland, Ireland, Kazakhstan, Kenya, the Netherlands, Nigeria, Norway, Poland, Qatar, Singapore, Spain, the United Arab Emirates, Uzbekistan, and Vietnam in endorsing this declaration. [1] Out of respect for the Presidency, this statement refers to Super Intelligence (SI), which some countries refer to as Artificial Intelligence (AI). Related Memorandum of Understanding Between The Government of the United States of America and the Government of Finland Regarding the Technology Prosperity Deal Releases October 29, 2026 Through Strong Leadership, President Trump Delivers American Energy Dominance and Unleashes American Innovation Releases December 15, 2026 Memorandum of Understanding Between The Government of the United States of America and the Government of Sweden Regarding the Technology Prosperity Deal Releases May 22, 2026 U.S. &#8211; Japan Technology Prosperity Deal Releases October 28, 2025 G20 Innovation Ministerial Concludes with Consensus Statement Releases September 2, 2026 1 2 3 &hellip; 176 Next Page About Administration Contact Internships Stay Informed Privacy Policy Media News Gallery Video Library Media Offenders White House Wire Initiatives Freedom 250 Investments Working Families Tax Cuts SI.gov DOGE Subscribe to the WH Newsletter Please leave blank. Click here or text 45470 to receive updates Download The White House App: Available On The App Store Get It On Google Play Get Updates Straight to Your Desktop Available On Download Browser Extension Enable Desktop Notifications X Instagram TikTok Share Icon Share Icon Facebook YouTube Your browser does not support the audio element. Click to listen 0:00 19:17 0.75\u00d7 1\u00d7 1.5\u00d7 2\u00d7 Notifications",
     "https://www.whitehouse.gov/presidential-actions/2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states/": "ADJUSTING IMPORTS OF ANTHRACITE COAL INTO THE UNITED STATES &#8211; The White House Skip to content Menu Search Search for: Scroll Left News Gallery Livestream Transparency SAVE America Trump Accounts Trump TV Contact News Contact Transparency SAVE America Trump Accounts Gallery Trump TV Livestream Investments Scroll Right Close News Featured Releases Aliens Lab Leak: The True Origins of Covid-19 January 6: A Date Which Will Live in Infamy Arrested: Worst of the Worst This Is Our Why Criminal Aliens Receiving Medicaid The JFK Files The RFK Files Sail On: Columbus Day Army-Navy Briefings & Statements Fact Sheets Presidential Actions Executive Orders Nominations & Appointments Presidential Memoranda Proclamations Remarks Research Administration President Donald J. Trump First Lady Melania Trump Vice President JD Vance Second Lady Usha Vance The Cabinet Executive Office of The President Office of Management and Budget Office of Science and Technology Policy Council of Economic Advisors Office of the National Cyber Director Office of National Drug Control Policy Council on Environmental Quality Media Trump TV Photo Gallery Video Library Livestream White House Wire Media Offenders Arcade Priorities Top Priorities Lead the World in SI Grow the Economy Strengthen National Security Reform Government (DOGE) Make America Healthy Again Secure the Border Unleash American Energy Support Public Safety Protect Religious Liberty Key Initiatives Election Integrity & Government Transparency The SAVE America Act Working Families Tax Cuts Ratepayer Protection Pledge Fraud Task Force Science: A New Golden Age School Choice Freedom 250 SI.gov Crypto FIFA Agriculture Restoring Maritime Dominance Fostering the Future Summer Reading Challenge Make America Healthy Again The MAHA Report The Great Healthcare Plan TrumpRx Eat Real Food Presidential Physical Fitness Test Council on Sports, Fitness, and Nutrition Investments Major Investments in America Trump Accounts for Children Trump IRA The Trump Gold Card Manufacturing Investments Map Pledge to America\u2019s Youth Wins and Achievements About The White House A Timeline History of the United States The Presidents Our Government America&#8217;s Founding Freedom 250 The Founders Museum America&#8217;s Founding Fathers The Story of America: Video Series Road to Liberty: Video Series Signers of the Declaration of Independence Presidential Walk of Fame Holidays at The White House Christmas at The White House Advent Calendar The White House Easter Egg Roll National Thanksgiving Turkey Pardon Get Involved Contact The White House Presidential Greetings Visit The White House Download the White House App Apply for an Internship Find Your Representative SAVE America Stay Informed Email Updates Text WIN to 45470 for Alerts Download the White House App Follow on Social Media Featured Featured Official White House App 365 Days of Wins About President Trump About Vice President Vance 365 Days of Wins Official White House App The Great Healthcare Plan INVESTMENT ANNOUNCEMENTS White House Wire First Year in Office America&#039;s Founding East Wing Expansion X Instagram TikTok Share Icon Share Icon Facebook YouTube Presidential Actions ADJUSTING IMPORTS OF ANTHRACITE COAL INTO THE UNITED STATES Proclamations December 21, 2026 BY THE PRESIDENT OF THE UNITED STATES OF AMERICA A PROCLAMATION 1. Anthracite coal is an integral component used in electric arc furnace steelmaking, which is the most common form of steel production in the United States. American steel builds our Navy ships, Army vehicle armor plating, and critical infrastructure. The United States has an abundant supply of high-grade anthracite coal, yet unfairly lower priced foreign imports &#8212; whose price advantage stems from low labor costs, foreign government subsidies, and a lax regulatory environment &#8212; have markedly increased in the last few years and continue to penetrate the United States market. Today, I am taking action to prevent the destabilization of a bedrock American industry and protect the United States anthracite coal sector from the economic and national security threats posed by imported anthracite coal. 2. These actions are based on advice and information I received from the Secretary of Commerce (Secretary) in a report transmitted to me within the past 90 days detailing the findings of his investigation under section 232 of the Trade Expansion Act of 1962, as amended (19 U.S.C. 1862) (section 232), into the effects of imports of anthracite coal and metallurgical coal on the national security of the United States. Based on the facts considered in that investigation, and taking into account the close relation of the economic welfare of the Nation to our national security, the Secretary found and advised me of his opinion that anthracite coal is being imported into the United States in such quantities and under such circumstances as to threaten to impair the national security of the United States and provided me recommendations for action under section 232 to adjust the imports of anthracite coal so that such imports will not threaten to impair the national security of the United States. 3. Among other things, the Secretary found that anthracite coal plays a critical role in the United States&#8217; national security, chiefly through its crucial role in the steelmaking industry. Anthracite coal is valued for its purity and is used as a carbon additive, foaming agent, and heating element in the electric arc furnace process, the most common mode of steel production in the United States. Steelmaking is a critical industry to the national security of the United States. Steel products composed of American steel are used in munitions, materiel, and other defense applications spread across Department of War mission functions, in addition to critical infrastructure, including such elements as pipework, roads, bridges, and electrical grid equipment. While the United States currently produces a surplus of anthracite coal, imports of anthracite coal have substantially increased, leading to a 43 percent drop in the United States trade surplus in anthracite coal. The Secretary found that imports of anthracite coal from countries that unfairly profit from lower labor costs and lenient or unenforced environmental laws have substantially increased this decade, and in particular have surged since 2024. Although the Secretary further found that United States producers have sufficient capacity to meet existing and future domestic demand, the trend of increasing anthracite coal imports from foreign countries, and the destabilization caused by such imports, would jeopardize this finding. The Secretary found that if left unaddressed, this trend threatens to destabilize and undermine domestic anthracite coal producers. 4. In light of these findings and the other findings in the Secretary&#8217;s report, the Secretary recommended actions to adjust imports of anthracite coal so that such imports will not threaten to impair the national security of the United States. Specifically, the Secretary recommended a 100 percent ad valorem duty on imports of anthracite coal, subject to certain limits. Specifically, the Secretary recommended limiting the ad valorem duty to 15 percent on anthracite coal imports from Japan, the Republic of Korea, Taiwan, Switzerland, Liechtenstein, and European Union (EU) member countries. Additionally, the Secretary recommended limiting the ad valorem duty on anthracite coal imports from the United Kingdom (UK) to 10 percent. 5. After considering the Secretary&#8217;s report, the factors in section 232(d) (19 U.S.C. 1862(d)), and other relevant factors and information, I concur with the Secretary&#8217;s finding that anthracite coal is being imported into the United States in such quantities and under such circumstances as to threaten to impair the national security of the United States. In my judgment, and in light of the Secretary&#8217;s report, the factors in section 232(d) (19 U.S.C. 1862(d)), and other relevant factors and information, I determine that it is necessary and appropriate to adjust imports of this article by imposing a 100 percent ad valorem duty rate on the import of anthracite coal, except as otherwise provided in this proclamation, so that such imports will not threaten to impair the national security of the United States. 6. Additionally, in my judgment, and in light of the Secretary&#8217;s report, the factors in section 232(d) (19 U.S.C. 1862(d)), and other relevant information, I determine that it is necessary and appropriate to enter into negotiations with foreign trading partners to adjust the imports of anthracite coal so that such imports will not threaten to impair the national security of the United States. I therefore direct the Secretary and the United States Trade Representative (Trade Representative) to jointly pursue negotiation of agreements or continue any current negotiations of agreements, such as agreements contemplated in section 232(c)(3)(A)(i) (19 U.S.C. 1862(c)(3)(A)(i)), to address the threatened impairment of the national security with respect to anthracite coal. Depending on the status or outcome of those negotiations, I may take other measures to adjust the imports of anthracite coal to address the threat to the national security found in this proclamation. 7. In my judgment, based on current circumstances as well as the future needs of the United States, the actions in this proclamation are necessary and appropriate to address the threatened impairment of the national security posed by imports of anthracite coal. The actions in this proclamation will, among other things, help ensure the commercial viability of United States production of anthracite coal that is necessary to meet United States economic and national security requirements. These actions also will strengthen the ability of steel manufacturers to domestically produce products that support military operations and critical infrastructure. 8. Section 232 authorizes the President to take action to adjust the imports of an article and its derivatives that are being imported into the United States in such quantities or under such circumstances as to threaten to impair the national security so that such imports will not threaten to impair the national security. Section 232 includes the authority to adopt and carry out a plan of action, with adjustments over time, to address the national security threat. That initial plan of action may include negotiations of agreements along with other actions to adjust imports to address the national security threat, including tariffs, duties, quotas, and fees. If action under section 232 includes the negotiation of an agreement, such as one contemplated in section 232(c)(3)(A)(i) (19 U.S.C. 1862(c)(3)(A)(i)), the President may also take other actions he deems necessary to adjust imports to eliminate the threat that the imported article poses to the national security, including if such an agreement is not entered into within 180 days of the date of this proclamation, is not being carried out, or is ineffective. See 19 U.S.C. 1862(c)(3)(A). 9. Section 604 of the Trade Act of 1974, as amended (19 U.S.C. 2483) (section 604), authorizes the President to embody in the Harmonized Tariff Schedule of the United States (HTSUS) the substance of statutes affecting import treatment, and actions thereunder, including the removal, modification, continuance, or imposition of any rate of duty or other import restriction. NOW, THEREFORE, I, DONALD J. TRUMP, President of the United States of America, by the authority vested in me by the Constitution and the laws of the United States, including section 232 (19 U.S.C. 1862); section 604 (19 U.S.C. 2483); and section 301 of title 3, United States Code, do hereby proclaim as follows: (1) Effective with respect to goods entered for consumption, or withdrawn from warehouse for consumption, on or after 12:01 a.m. eastern time on January 11, 2027, subchapter III of chapter 99 of the HTSUS is modified as provided in the Annex to this proclamation and the applicable ad valorem rate of duty for the import of anthracite coal shall be 100 percent, except as otherwise specified in this proclamation. (2) The duties imposed pursuant to clause (1) of this proclamation shall continue in effect unless they are expressly reduced, modified, or terminated. These duties shall apply in addition to any other duties, taxes, fees, exactions, and charges applicable to such products, except as otherwise specified in this proclamation. (3) For products of Japan, the Republic of Korea, Taiwan, Switzerland, Liechtenstein, or an EU member country subject to tariffs under this proclamation, the sum of the additional section 232 tariff imposed pursuant to this proclamation and the applicable rate of duty under Column 1 of the HTSUS (Column 1 Duty Rate) shall be equal to 15 percent. For products of the UK subject to tariffs under this proclamation, the applicable rate of duty under this proclamation shall be 10 percent. (4) Any product subject to duties pursuant to this proclamation, except those eligible for admission under &#8220;domestic status&#8221; as described in 19 C.F.R. 146.43, that is admitted into a United States foreign trade zone on or after the effective date of this proclamation must be admitted under &#8220;privileged foreign status&#8221; as described in 19 C.F.R. 146.41, and any product admitted in &#8220;privileged foreign status&#8221; prior to the effective date of this proclamation will be subject upon entry for consumption to any ad valorem rates of duty related to the classification under the applicable HTSUS subheading. (5) Manufacturing drawback claims made in accordance with subsections (a) and (b) of section 313 of the Tariff Act of 1930, as amended (19 U.S.C. 1313(a)-(b)), shall be available with respect to the duties imposed pursuant to this proclamation on articles that meet the following conditions: (a) the article is not of a type of merchandise subject to an antidumping or countervailing duty order, without regard to whether the article is from the country or countries listed in the order or orders; (b) the article is a product of Trade Agreement Partners, composed of the UK, the EU, Japan, the Republic of Korea, Switzerland, Liechtenstein, Mexico, Canada, Taiwan, and any trading partner with which the United States concludes a trade and security agreement; and (c) the anthracite coal content of the article is composed entirely of anthracite coal from a Trade Agreement Partner country. (6) The Secretary, in consultation with the Secretary of Homeland Security, the Trade Representative, the Chairman of the United States International Trade Commission, and any other senior executive branch officials the Secretary deems appropriate, shall determine whether any modifications to the HTSUS are necessary to effectuate or implement this proclamation or any actions taken pursuant to this proclamation, and shall make such modifications through notice in the Federal Register . The Secretary may also make any technical or ministerial corrections to the Annex to this proclamation. (7) The Secretary shall continue to monitor and evaluate imports of anthracite coal. The Secretary shall, from time to time, in consultation with any senior executive branch officials the Secretary deems appropriate, review the status of such imports with respect to the national security. The Secretary shall inform the President of any circumstances that, in the Secretary&#8217;s opinion, might indicate the need for further action by the President under section 232. The Secretary shall also inform the President of any circumstance that, in the Secretary&#8217;s opinion, might indicate that the remedies provided for in this proclamation are no longer necessary. (8) The Trade Representative and the Secretary may jointly pursue negotiations of agreements or continue current negotiations of agreements to address the threatened impairment of the national security with respect to anthracite coal from any country. (9) To the extent consistent with applicable law, the Secretary and the Secretary of Homeland Security are directed and authorized to take all actions that are appropriate to implement and effectuate this proclamation &#8212; including through temporary suspension or amendment of regulations or through notices in the Federal Register and by adopting rules, regulations, or guidance &#8212; and to employ all powers granted to the President, including by section 232, as may be appropriate to implement and effectuate this proclamation. The head of each executive department and agency (agency) is authorized to and shall take all appropriate measures within the agency&#8217;s authority to implement this proclamation. The head of each agency may, consistent with applicable law, including section 301 of title 3, United States Code, redelegate the authority to take such appropriate measures within the agency. (10) The Secretary, in consultation with any senior executive branch officials he deems appropriate, may issue rules, regulations, and guidance consistent with this proclamation, including to address operational necessity. (11) The Secretary of Homeland Security may take any appropriate measures, consistent with applicable law, to administer, implement, and enforce the tariffs imposed in this proclamation. (12) Any provision of previous proclamations and Executive Orders that is inconsistent with this proclamation is superseded to the extent of such inconsistency. (13) If any provision of this proclamation or the application of any provision of this proclamation to any individual or circumstance is held to be invalid, the remainder of this proclamation and the application of its provisions to any other individual or circumstance shall not be affected. IN WITNESS WHEREOF, I have hereunto set my hand this twenty-first day of December, in the year of our Lord two thousand twenty-six, and of the Independence of the United States of America the two hundred and fifty-first. DONALD J. TRUMP Related Adjusting Imports of Pharmaceuticals and Pharmaceutical Ingredients into the United States Presidential Actions , Proclamations April 2, 2026 Adjusting Imports of Timber, Lumber, and their Derivative Products into the United States Presidential Actions , Proclamations September 29, 2025 ADJUSTING IMPORTS OF ROBOTICS, INDUSTRIAL MACHINERY, AND THEIR PARTS AND COMPONENTS INTO THE UNITED STATES Presidential Actions , Proclamations October 28, 2026 ADJUSTING IMPORTS OF SEMICONDUCTORS, SEMICONDUCTOR MANUFACTURING EQUIPMENT, AND THEIR DERIVATIVE PRODUCTS INTO THE UNITED STATES Presidential Actions , Proclamations January 14, 2026 Adjusting Imports of Wind Turbines and Their Parts and Components into the United States Presidential Actions , Proclamations October 22, 2026 1 2 3 &hellip; 143 Next Page About Administration Contact Internships Stay Informed Privacy Policy Media News Gallery Video Library Media Offenders White House Wire Initiatives Freedom 250 Investments Working Families Tax Cuts SI.gov DOGE Subscribe to the WH Newsletter Please leave blank. Click here or text 45470 to receive updates Download The White House App: Available On The App Store Get It On Google Play Get Updates Straight to Your Desktop Available On Download Browser Extension Enable Desktop Notifications X Instagram TikTok Share Icon Share Icon Facebook YouTube Your browser does not support the audio element. Click to listen 0:00 12:56 0.75\u00d7 1\u00d7 1.5\u00d7 2\u00d7 Notifications",
-    "https://www.whitehouse.gov/presidential-actions/2026/12/joint-declaration-by-the-shield-of-the-americas-on-cuba/": "Joint Declaration by the Shield of the Americas on Cuba &#8211; The White House Skip to content Menu Search Search for: Scroll Left News Gallery Livestream Transparency SAVE America Trump Accounts Trump TV Contact News Contact Transparency SAVE America Trump Accounts Gallery Trump TV Livestream Investments Scroll Right Close News Featured Releases Aliens Lab Leak: The True Origins of Covid-19 January 6: A Date Which Will Live in Infamy Arrested: Worst of the Worst This Is Our Why Criminal Aliens Receiving Medicaid The JFK Files The RFK Files Sail On: Columbus Day Army-Navy Briefings & Statements Fact Sheets Presidential Actions Executive Orders Nominations & Appointments Presidential Memoranda Proclamations Remarks Research Administration President Donald J. Trump First Lady Melania Trump Vice President JD Vance Second Lady Usha Vance The Cabinet Executive Office of The President Office of Management and Budget Office of Science and Technology Policy Council of Economic Advisors Office of the National Cyber Director Office of National Drug Control Policy Council on Environmental Quality Media Trump TV Photo Gallery Video Library Livestream White House Wire Media Offenders Arcade Priorities Top Priorities Lead the World in SI Grow the Economy Strengthen National Security Reform Government (DOGE) Make America Healthy Again Secure the Border Unleash American Energy Support Public Safety Protect Religious Liberty Key Initiatives Election Integrity & Government Transparency The SAVE America Act Working Families Tax Cuts Ratepayer Protection Pledge Fraud Task Force Science: A New Golden Age School Choice Freedom 250 SI.gov Crypto FIFA Agriculture Restoring Maritime Dominance Fostering the Future Summer Reading Challenge Make America Healthy Again The MAHA Report The Great Healthcare Plan TrumpRx Eat Real Food Presidential Physical Fitness Test Council on Sports, Fitness, and Nutrition Investments Major Investments in America Trump Accounts for Children Trump IRA The Trump Gold Card Manufacturing Investments Map Pledge to America\u2019s Youth Wins and Achievements About The White House A Timeline History of the United States The Presidents Our Government America&#8217;s Founding Freedom 250 The Founders Museum America&#8217;s Founding Fathers The Story of America: Video Series Road to Liberty: Video Series Signers of the Declaration of Independence Presidential Walk of Fame Holidays at The White House Christmas at The White House Advent Calendar The White House Easter Egg Roll National Thanksgiving Turkey Pardon Get Involved Contact The White House Presidential Greetings Visit The White House Download the White House App Apply for an Internship Find Your Representative SAVE America Stay Informed Email Updates Text WIN to 45470 for Alerts Download the White House App Follow on Social Media Featured Featured Official White House App 365 Days of Wins About President Trump About Vice President Vance 365 Days of Wins Official White House App The Great Healthcare Plan INVESTMENT ANNOUNCEMENTS White House Wire First Year in Office America&#039;s Founding East Wing Expansion X Instagram TikTok Share Icon Share Icon Facebook YouTube Presidential Actions JOINT DECLARATION BY THE SHIELD OF THE AMERICAS ON CUBA Proclamations December 30, 2026 We, the Heads of State and Government of the countries participating in the Shield of the Americas, recognize the security concerns expressed by the United States regarding the reported development of drone and missile capabilities in Cuba. We reaffirm our shared commitment to addressing threats to peace and security in the Western Hemisphere, with due regard for regional stability. We stand with the Cuban people in their aspirations for freedom and we issue a call on the Cuban regime to refrain from escalating violence against its own people or any member nation or citizens of the Shield of the Americas. President of the United States Argentina Bolivia Colombia Costa Rica Dominican Republic Ecuador El Salvador Guyana Honduras Panama Paraguay Peru Trinidad and Tobago [1] All Shield of the Americas countries signed the statement, except for Chile, due to time constrains. Related Latin American Leaders Rally Behind President Trump\u2019s Decisive Strike on Cuba Releases December 29, 2026 Actions by the United States in the Investigations under Section 301 of the Trade Act of 1974 of the Acts, Policies, and Practices of 60 Economies Related to the Failure of Each Economy to Impose and Effectively Enforce a Prohibition on the Importation of Goods Produced with Forced Labor Presidential Actions , Presidential Memoranda July 23, 2026 Nominations and Withdrawal Sent to the Senate Presidential Actions , Nominations & Appointments June 1, 2026 First Lady Melania Trump Launches Fostering the Future Together, 45 Member Nations Attend the Inaugural Coalition Summit Briefings & Statements March 24, 2026 To Facilitate Positive Adjustment to Competition from Imports of Quartz Surface Products Presidential Actions , Proclamations July 31, 2026 1 2 Next Page About Administration Contact Internships Stay Informed Privacy Policy Media News Gallery Video Library Media Offenders White House Wire Initiatives Freedom 250 Investments Working Families Tax Cuts SI.gov DOGE Subscribe to the WH Newsletter Please leave blank. Click here or text 45470 to receive updates Download The White House App: Available On The App Store Get It On Google Play Get Updates Straight to Your Desktop Available On Download Browser Extension Enable Desktop Notifications X Instagram TikTok Share Icon Share Icon Facebook YouTube Notifications"
+    "https://www.whitehouse.gov/presidential-actions/2026/12/joint-declaration-by-the-shield-of-the-americas-on-cuba/": "Joint Declaration by the Shield of the Americas on Cuba &#8211; The White House Skip to content Menu Search Search for: Scroll Left News Gallery Livestream Transparency SAVE America Trump Accounts Trump TV Contact News Contact Transparency SAVE America Trump Accounts Gallery Trump TV Livestream Investments Scroll Right Close News Featured Releases Aliens Lab Leak: The True Origins of Covid-19 January 6: A Date Which Will Live in Infamy Arrested: Worst of the Worst This Is Our Why Criminal Aliens Receiving Medicaid The JFK Files The RFK Files Sail On: Columbus Day Army-Navy Briefings & Statements Fact Sheets Presidential Actions Executive Orders Nominations & Appointments Presidential Memoranda Proclamations Remarks Research Administration President Donald J. Trump First Lady Melania Trump Vice President JD Vance Second Lady Usha Vance The Cabinet Executive Office of The President Office of Management and Budget Office of Science and Technology Policy Council of Economic Advisors Office of the National Cyber Director Office of National Drug Control Policy Council on Environmental Quality Media Trump TV Photo Gallery Video Library Livestream White House Wire Media Offenders Arcade Priorities Top Priorities Lead the World in SI Grow the Economy Strengthen National Security Reform Government (DOGE) Make America Healthy Again Secure the Border Unleash American Energy Support Public Safety Protect Religious Liberty Key Initiatives Election Integrity & Government Transparency The SAVE America Act Working Families Tax Cuts Ratepayer Protection Pledge Fraud Task Force Science: A New Golden Age School Choice Freedom 250 SI.gov Crypto FIFA Agriculture Restoring Maritime Dominance Fostering the Future Summer Reading Challenge Make America Healthy Again The MAHA Report The Great Healthcare Plan TrumpRx Eat Real Food Presidential Physical Fitness Test Council on Sports, Fitness, and Nutrition Investments Major Investments in America Trump Accounts for Children Trump IRA The Trump Gold Card Manufacturing Investments Map Pledge to America\u2019s Youth Wins and Achievements About The White House A Timeline History of the United States The Presidents Our Government America&#8217;s Founding Freedom 250 The Founders Museum America&#8217;s Founding Fathers The Story of America: Video Series Road to Liberty: Video Series Signers of the Declaration of Independence Presidential Walk of Fame Holidays at The White House Christmas at The White House Advent Calendar The White House Easter Egg Roll National Thanksgiving Turkey Pardon Get Involved Contact The White House Presidential Greetings Visit The White House Download the White House App Apply for an Internship Find Your Representative SAVE America Stay Informed Email Updates Text WIN to 45470 for Alerts Download the White House App Follow on Social Media Featured Featured Official White House App 365 Days of Wins About President Trump About Vice President Vance 365 Days of Wins Official White House App The Great Healthcare Plan INVESTMENT ANNOUNCEMENTS White House Wire First Year in Office America&#039;s Founding East Wing Expansion X Instagram TikTok Share Icon Share Icon Facebook YouTube Presidential Actions JOINT DECLARATION BY THE SHIELD OF THE AMERICAS ON CUBA Proclamations December 30, 2026 We, the Heads of State and Government of the countries participating in the Shield of the Americas, recognize the security concerns expressed by the United States regarding the reported development of drone and missile capabilities in Cuba. We reaffirm our shared commitment to addressing threats to peace and security in the Western Hemisphere, with due regard for regional stability. We stand with the Cuban people in their aspirations for freedom and we issue a call on the Cuban regime to refrain from escalating violence against its own people or any member nation or citizens of the Shield of the Americas. President of the United States Argentina Bolivia Colombia Costa Rica Dominican Republic Ecuador El Salvador Guyana Honduras Panama Paraguay Peru Trinidad and Tobago [1] All Shield of the Americas countries signed the statement, except for Chile, due to time constrains. Related Latin American Leaders Rally Behind President Trump\u2019s Decisive Strike on Cuba Releases December 29, 2026 Actions by the United States in the Investigations under Section 301 of the Trade Act of 1974 of the Acts, Policies, and Practices of 60 Economies Related to the Failure of Each Economy to Impose and Effectively Enforce a Prohibition on the Importation of Goods Produced with Forced Labor Presidential Actions , Presidential Memoranda July 23, 2026 Nominations and Withdrawal Sent to the Senate Presidential Actions , Nominations & Appointments June 1, 2026 First Lady Melania Trump Launches Fostering the Future Together, 45 Member Nations Attend the Inaugural Coalition Summit Briefings & Statements March 24, 2026 To Facilitate Positive Adjustment to Competition from Imports of Quartz Surface Products Presidential Actions , Proclamations July 31, 2026 1 2 Next Page About Administration Contact Internships Stay Informed Privacy Policy Media News Gallery Video Library Media Offenders White House Wire Initiatives Freedom 250 Investments Working Families Tax Cuts SI.gov DOGE Subscribe to the WH Newsletter Please leave blank. Click here or text 45470 to receive updates Download The White House App: Available On The App Store Get It On Google Play Get Updates Straight to Your Desktop Available On Download Browser Extension Enable Desktop Notifications X Instagram TikTok Share Icon Share Icon Facebook YouTube Notifications",
+    "https://www.whitehouse.gov/presidential-actions/2026/12/to-take-certain-actions-under-the-african-growth-and-opportunity-act-and-for-other-purposes/": "To Take Certain Actions Under the African Growth and Opportunity Act and for Other Purposes &#8211; The White House Skip to content Menu Search Search for: Scroll Left News Gallery Livestream Transparency SAVE America Trump Accounts Trump TV Contact News Contact Transparency SAVE America Trump Accounts Gallery Trump TV Livestream Investments Scroll Right Close News Featured Releases Aliens Lab Leak: The True Origins of Covid-19 January 6: A Date Which Will Live in Infamy Arrested: Worst of the Worst This Is Our Why Criminal Aliens Receiving Medicaid The JFK Files The RFK Files Sail On: Columbus Day Army-Navy Briefings & Statements Fact Sheets Presidential Actions Executive Orders Nominations & Appointments Presidential Memoranda Proclamations Remarks Research Administration President Donald J. Trump First Lady Melania Trump Vice President JD Vance Second Lady Usha Vance The Cabinet Executive Office of The President Office of Management and Budget Office of Science and Technology Policy Council of Economic Advisors Office of the National Cyber Director Office of National Drug Control Policy Council on Environmental Quality Media Trump TV Photo Gallery Video Library Livestream White House Wire Media Offenders Arcade Priorities Top Priorities Lead the World in SI Grow the Economy Strengthen National Security Reform Government (DOGE) Make America Healthy Again Secure the Border Unleash American Energy Support Public Safety Protect Religious Liberty Key Initiatives Election Integrity & Government Transparency The SAVE America Act Working Families Tax Cuts Ratepayer Protection Pledge Fraud Task Force Science: A New Golden Age School Choice Freedom 250 SI.gov Crypto FIFA Agriculture Restoring Maritime Dominance Fostering the Future Summer Reading Challenge Make America Healthy Again The MAHA Report The Great Healthcare Plan TrumpRx Eat Real Food Presidential Physical Fitness Test Council on Sports, Fitness, and Nutrition Investments Major Investments in America Trump Accounts for Children Trump IRA The Trump Gold Card Manufacturing Investments Map Pledge to America\u2019s Youth Wins and Achievements About The White House A Timeline History of the United States The Presidents Our Government America&#8217;s Founding Freedom 250 The Founders Museum America&#8217;s Founding Fathers The Story of America: Video Series Road to Liberty: Video Series Signers of the Declaration of Independence Presidential Walk of Fame Holidays at The White House Christmas at The White House Advent Calendar The White House Easter Egg Roll National Thanksgiving Turkey Pardon Get Involved Contact The White House Presidential Greetings Visit The White House Download the White House App Apply for an Internship Find Your Representative SAVE America Stay Informed Email Updates Text WIN to 45470 for Alerts Download the White House App Follow on Social Media Featured Featured Official White House App 365 Days of Wins About President Trump About Vice President Vance 365 Days of Wins Official White House App The Great Healthcare Plan INVESTMENT ANNOUNCEMENTS White House Wire First Year in Office America&#039;s Founding East Wing Expansion X Instagram TikTok Share Icon Share Icon Facebook YouTube Presidential Actions TO TAKE CERTAIN ACTIONS UNDER THE AFRICAN GROWTH AND OPPORTUNITY ACT AND FOR OTHER PURPOSES Proclamations December 30, 2026 BY THE PRESIDENT OF THE UNITED STATES OF AMERICA A PROCLAMATION 1. Section 2008(a) of the Continuing Appropriations and Extensions Act, 2027 (Public Law 119-103), amended section 506B of the Trade Act of 1974 (the &#8220; Trade Act&#8221;) (19 U.S.C. 2466b), as amended, and section 2008(b)(1) of the Continuing Appropriations and Extensions Act, 2027, amended section 112(g) of the African Growth and Opportunity Act (the &#8220;AGOA&#8221;) (19 U.S.C. 3721(g)), to provide that in the case of a beneficiary sub-Saharan African country, duty-free treatment provided under title V of the Trade Act shall remain in effect through December 31, 2028. 2. Section 2008(b)(2) of the Continuing Appropriations and Extensions Act, 2027, amended section 112(b)(3)(A) of the AGOA (19 U.S.C. 3721(b)(3)(A)) to extend the regional apparel article program through December 31, 2028. Section 2008(b)(3) of the Continuing Appropriations and Extensions Act, 2027, amended section 112(c)(1) of the AGOA (19 U.S.C. 3721(c)(1)) to extend the third-country fabric program through December 31, 2028. 3. Section 506A(a)(1) of the Trade Act, as added by section 111(a) of the AGOA (title I of Public Law 106-200, 114 Stat. 251, 257-58) (19 U.S.C. 2466a(a)(1)), authorizes the President to designate a country listed in section 107 of the AGOA (19 U.S.C. 3706) as a &#8220;beneficiary sub-Saharan African country&#8221; if the President determines that the country meets the eligibility requirements set forth in section 104 of the AGOA (19 U.S.C. 3703), as well as the eligibility criteria set forth in section 502 of the Trade Act (19 U.S.C. 2462). Section 506A(a)(3) of the Trade Act authorizes the President to terminate the designation of a country as a &#8220;beneficiary sub\u2011Saharan African country&#8221; if the country is not making continual progress in meeting the eligibility requirements set forth in section 104 of the AGOA (19 U.S.C. 3703), as well as the eligibility criteria set forth in section 502 of the Trade Act (19 U.S.C. 2462). 4. In Proclamation 7350 of October 2, 2000, the President designated the Republic of Rwanda (Rwanda) and the Republic of South Africa (South Africa) as beneficiary sub-Saharan African countries for purposes of section 506A(a)(1) of the Trade Act. 5. Section 506A(a)(3) of the Trade Act provides that the President shall terminate the designation of a country as a beneficiary sub-Saharan African country for purposes of section 506A if the President determines that the country is not meeting the requirements described in section 506A(a)(1) of the Trade Act. 6. Pursuant to section 506A(a)(3) of the Trade Act, I have determined that Rwanda and South Africa do not meet the requirements described in section 506A(a)(1) of the Trade Act. Accordingly, I have decided to terminate the designations of Rwanda and South Africa as beneficiary sub-Saharan African countries for purposes of section 506A of the Trade Act, effective January 1, 2027. 7. Section 2009 of the Continuing Appropriations and Extensions Act, 2027, amended section 213A(h) of the Caribbean Basin Economic Recovery Act (the &#8220;CBERA&#8221;) (19 U.S.C. 2703a(h)) to extend duty\u2011free treatment provided to Haiti through December 31, 2028. 8. On April 22, 1985, the United States and Israel entered into the Agreement on the Establishment of a Free Trade Area between the Government of the United States of America and the Government of Israel (the &#8220;USIFTA&#8221;), which the Congress approved in section 3 of the United States\u2013Israel Free Trade Area Implementation Act of 1985 (the &#8220;USIFTA Implementation Act&#8221;) (19 U.S.C. 2112 note). Section 4(b) of the USIFTA Implementation Act provides that, when the President determines that it is necessary to maintain the general level of reciprocal and mutually advantageous concessions with respect to Israel provided for by the USIFTA, the President may proclaim such withdrawal, suspension, modification, or continuance of any duty, or such continuance of existing duty-free or excise treatment, or such additional duties, as the President determines to be required or appropriate to carry out the USIFTA. In order to maintain the general level of reciprocal and mutually advantageous concessions with respect to agricultural trade with Israel, on July 27, 2004, the United States entered into an agreement with Israel concerning certain aspects of trade in agricultural products during the period January 1, 2004, through December 31, 2008 (United States-Israel Agreement Concerning Certain Aspects of Trade in Agricultural Products (the &#8220;2004 Agreement&#8221;)). 9. In Presidential Proclamation 7826 of October 4, 2004, the President determined, pursuant to section 4(b) of the USIFTA Implementation Act and consistent with the 2004 Agreement, that, in order to maintain the general level of reciprocal and mutually advantageous concessions with respect to Israel provided for by the USIFTA, it was necessary to provide duty-free access into the United States through December 31, 2008, for specified quantities of certain agricultural products of Israel. Each year from 2008 through 2025, the United States and Israel entered into agreements to extend the period that the 2004 Agreement was in force for 1\u2011year periods to allow additional time for the two governments to conclude an agreement to replace the 2004 Agreement. To carry out the extension agreements, in Presidential Proclamations 8334 of December 31, 2008; 8467 of December 23, 2009; 8618 of December 21, 2010; 8770 of December 29, 2011; 8921 of December 20, 2012; 9072 of December 23, 2013; 9223 of December 23, 2014; 9383 of December 21, 2015; 9555 of December 15, 2016; 9687 of December 22, 2017; 9834 of December 21, 2018; 9974 of December 26, 2019; 10128 of December 22, 2020; 10326 of December 23, 2021; 10509 of December 23, 2022; 10692 of December 29, 2023; 10875 of December 20, 2024; and 10999 of December 29, 2025, Presidents Bush, Obama, Biden, and I modified the Harmonized Tariff Schedule of the United States (HTSUS) to provide duty-free access into the United States for specified quantities of certain agricultural products of Israel, each time for an additional 1-year period. 10. On December 1, 2025, the United States entered into an agreement with Israel to make permanent modifications to the 2004 Agreement. On December 3, 2026, the United States entered into an additional agreement with Israel to extend the period that the 2004 Agreement is in force, in order to provide time for the permanent modifications to the 2004 Agreement to enter into force. Pursuant to section 4(b) of the USIFTA Implementation Act, I have determined that it is necessary, in order to maintain the general level of reciprocal and mutually advantageous concessions with respect to Israel provided for by the USIFTA, to provide duty-free access into the United States through the close of December 31, 2027, for specified quantities of certain agricultural products of Israel, as provided in Annex III to this proclamation. 11. Presidential Proclamation 8097 of December 29, 2006, pursuant to the authority provided in section 1206(a) of the Omnibus Trade and Competitiveness Act of 1988 (the &#8220;1988 Act&#8221;) (19 U.S.C. 3006(a)), modified the HTSUS to reflect amendments to the International Convention on the Harmonized Commodity Description and Coding System (the &#8220;Convention&#8221;). Presidential Proclamation 8228 of March 28, 2008, further modified the HTSUS pursuant to section 1206(a) of the 1988 Act to conform the HTSUS to the Convention and promote the uniform application of the Convention, by deleting additional U.S. note 1 to chapter 69 of the HTSUS and renumbering additional U.S. notes 2 through 4 to chapter 69 as additional U.S. notes 1 through 3 to chapter 69, respectively. Proclamation 8228 inadvertently did not modify or renumber existing U.S. notes 5 through 7 to chapter 69. I have determined that additional modifications to the HTSUS are necessary or appropriate to correct this technical error and make conforming changes. 12. Presidential Proclamation 9549 of December 1, 2016, pursuant to the authority provided in section 1206(a) of the 1988 Act (19 U.S.C. 3006(a)), modified the HTSUS to reflect further amendments to the Convention, including by redesignating subheading 1901.90.54 as subheading 1901.90.68 and making several conforming changes in chapter 99 to reflect the correct cross-reference. Proclamation 9549 inadvertently did not make three conforming changes in subchapter IV of chapter 99. I have determined that additional modifications to the HTSUS are necessary or appropriate to correct this technical error. 13. Proclamation 9549 also modified the HTSUS to conform it to the Convention by redesignating seven subheadings that are listed in the article description of subheading 9822.04.25. However, Proclamation 9549 did not make conforming changes to subheading 9822.04.25 to reflect the redesignated subheadings. I have determined that additional modifications to the HTSUS are necessary or appropriate to correct this technical error. 14. Presidential Proclamation 8818 of May 14, 2012, implemented the United States-Colombia Trade Promotion Agreement (the &#8220;USCTPA&#8221;) with respect to the United States and, pursuant to section 201 of the United States-Colombia Trade Promotion Agreement Implementation Act (19 U.S.C. 3805 note), modified the HTSUS to include the schedule of duty reductions necessary or appropriate to carry out the USCTPA, including by establishing subchapter XVIII of chapter 99. As established by Proclamation 8818, U.S. note 1 to subchapter XVIII provides that U.S. notes 3 through 9 and subheadings 9918.02.01 through 9918.24.11 shall be deleted from the HTSUS at the close of December 31, 2026, and U.S. note 10 to subchapter XVIII provides that U.S. note 10 and subheadings 9918.24.15 and 9908.24.20 shall be deleted at the close of December 31, 2026. However, Proclamation 8818 inadvertently failed to provide for the deletion of U.S. notes 1 and 2 at the close of December 31, 2026. I have determined that additional modifications to the HTSUS are necessary or appropriate to correct this error. 15. Presidential Proclamation 8414 of September 11, 2009, pursuant to authority in sections 421 and 604 of the Trade Act (19 U.S.C. 2451 and 2483), modified the HTSUS by adding subheadings 9903.40.05 and 9903.40.10 and a new U.S. note 14 to subchapter III of chapter 99 in order to implement additional duties on certain tires from China. Note 14 provides that the additional duties for goods entered under those subheadings were in effect from September 26, 2009, through September 25, 2012. I have determined that additional modifications to the HTSUS are necessary or appropriate to reflect the expiration of those additional duties. 16. Section 604 of the Trade Act, as amended (19 U.S.C. 2483), authorizes the President to embody in the HTSUS the substance of the relevant provisions of that Act, and of other acts affecting import treatment, and actions taken thereunder, including the removal, modification, continuance, or imposition of any rate of duty or other import restriction. Now, Therefore, I, Donald J. Trump, President of the United States of America, by virtue of the authority vested in me by the constitution and the laws of the United States, including but not limited to section 111(a) of the AGOA, sections 506A(a) (1) and 506A(a) (3) of the Trade Act, section 4(b) of the USIFTA Implementation Act, and section 604 of the Trade Act, as amended, do proclaim that: (1) To provide that duty-free treatment provided under the AGOA shall be effective through December 31, 2028, general note 16(c) of the HTSUS is modified as set forth in Annex I to this proclamtion. (2) To provide that the AGOA regional apparel article program and third-country fabric program are effective through December 31, 2028, U.S. note 2(b), subchapter XIX, chapter 98 of the HTSUS is modified as set forth in Annex I to this proclamation. (3) The modifications to the HTSUS made by Annex I to this proclamation shall enter into effect on the applicable dates set forth in Annex I to this proclamation. (4) The designations of Rwanda and South Africa as beneficiary sub-Saharan African countries for purposes of section 506A of the Trade Act are terminated, effective January 1, 2027. (5) In order to reflect in the HTSUS that beginning January 1, 2027, Rwanda and South Africa shall no longer be designated as beneficiary sub-Saharan African countries, general note 16(a) to the HTSUS is modified by deleting &#8220;Republic of Rwanda&#8221; and &#8220;Republic of South Africa&#8221; from the list of beneficiary sub-Saharan African countries. U.S. note 7(a) to subchapter II of chapter 98 of the HTSUS is modified by deleting &#8220;Rwanda,&#8221; and &#8220;South Africa,&#8221; from the list of beneficiary countries. U.S. note 1 to subchapter XIX of chapter 98 of the HTSUS is modified by deleting &#8220;Rwanda,&#8221; and &#8220;South Africa,&#8221; from the list of beneficiary countries. (6) The modifications to the HTSUS set forth in clauses (4) and (5) of this proclamation shall be effective January 1, 2027. (7) To provide that the tariff treatment and applicable percentage limits to Haiti intended under section 213A of the CBERA are effective through December 31, 2028, subdivision (g)(i) of U.S. note 6 to subchapter XX, chapter 98 of the HTSUS is modified as set forth in Annex II to this proclamation. The modifications to the HTSUS made by Annex II to this proclamation shall enter into effect on the applicable dates set forth in Annex II. (8) In order to implement tariff commitments under the 2004 Agreement through December 31, 2027, the HTSUS is modified as set forth in Annex III to this proclamation. The modifications to the HTSUS made by Annex III to this proclamation shall enter into effect on the applicable dates set forth in Annex III to this proclamation. (9) In order to make the modifications and technical corrections to the HTSUS described in paragraphs 11 through 15 of this proclamation, the HTSUS is modified as set forth in Annex IV to this proclamation. These modifications and technical corrections shall enter into effect on the applicable dates set forth in Annex IV to this proclamation. (10) Any provisions of previous proclamations and Executive Orders that are inconsistent with the actions taken in this proclamation are superseded to the extent of such inconsistency. IN WITNESS WHEREOF, I have hereunto set my hand this thirtieth day of December, in the year of our Lord two thousand twenty-six, and of the Independence of the United States of America the two hundred and fifty-first. Annex DONALD J. TRUMP Related To Implement Certain Provisions in the Consolidated Appropriations Act, 2026, and for Other Purposes Presidential Actions , Proclamations May 19, 2026 To Implement the United States-Israel Agreement on Trade in Agricultural Products and for Other Purposes Presidential Actions , Proclamations December 29, 2025 To Facilitate Positive Adjustment to Competition from Imports of Quartz Surface Products Presidential Actions , Proclamations July 31, 2026 Further Strengthening Actions Taken to Adjust Imports of Copper into the United States Presidential Actions , Proclamations December 30, 2026 Ensuring Affordable Beef for the American Consumer Presidential Actions , Proclamations February 6, 2026 1 2 3 &hellip; 19 Next Page About Administration Contact Internships Stay Informed Privacy Policy Media News Gallery Video Library Media Offenders White House Wire Initiatives Freedom 250 Investments Working Families Tax Cuts SI.gov DOGE Subscribe to the WH Newsletter Please leave blank. Click here or text 45470 to receive updates Download The White House App: Available On The App Store Get It On Google Play Get Updates Straight to Your Desktop Available On Download Browser Extension Enable Desktop Notifications X Instagram TikTok Share Icon Share Icon Facebook YouTube Your browser does not support the audio element. Click to listen 0:00 15:38 0.75\u00d7 1\u00d7 1.5\u00d7 2\u00d7 Notifications",
+    "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/": "Further Strengthening Actions Taken to Adjust Imports of Copper into the United States &#8211; The White House Skip to content Menu Search Search for: Scroll Left News Gallery Livestream Transparency SAVE America Trump Accounts Trump TV Contact News Contact Transparency SAVE America Trump Accounts Gallery Trump TV Livestream Investments Scroll Right Close News Featured Releases Aliens Lab Leak: The True Origins of Covid-19 January 6: A Date Which Will Live in Infamy Arrested: Worst of the Worst This Is Our Why Criminal Aliens Receiving Medicaid The JFK Files The RFK Files Sail On: Columbus Day Army-Navy Briefings & Statements Fact Sheets Presidential Actions Executive Orders Nominations & Appointments Presidential Memoranda Proclamations Remarks Research Administration President Donald J. Trump First Lady Melania Trump Vice President JD Vance Second Lady Usha Vance The Cabinet Executive Office of The President Office of Management and Budget Office of Science and Technology Policy Council of Economic Advisors Office of the National Cyber Director Office of National Drug Control Policy Council on Environmental Quality Media Trump TV Photo Gallery Video Library Livestream White House Wire Media Offenders Arcade Priorities Top Priorities Lead the World in SI Grow the Economy Strengthen National Security Reform Government (DOGE) Make America Healthy Again Secure the Border Unleash American Energy Support Public Safety Protect Religious Liberty Key Initiatives Election Integrity & Government Transparency The SAVE America Act Working Families Tax Cuts Ratepayer Protection Pledge Fraud Task Force Science: A New Golden Age School Choice Freedom 250 SI.gov Crypto FIFA Agriculture Restoring Maritime Dominance Fostering the Future Summer Reading Challenge Make America Healthy Again The MAHA Report The Great Healthcare Plan TrumpRx Eat Real Food Presidential Physical Fitness Test Council on Sports, Fitness, and Nutrition Investments Major Investments in America Trump Accounts for Children Trump IRA The Trump Gold Card Manufacturing Investments Map Pledge to America\u2019s Youth Wins and Achievements About The White House A Timeline History of the United States The Presidents Our Government America&#8217;s Founding Freedom 250 The Founders Museum America&#8217;s Founding Fathers The Story of America: Video Series Road to Liberty: Video Series Signers of the Declaration of Independence Presidential Walk of Fame Holidays at The White House Christmas at The White House Advent Calendar The White House Easter Egg Roll National Thanksgiving Turkey Pardon Get Involved Contact The White House Presidential Greetings Visit The White House Download the White House App Apply for an Internship Find Your Representative SAVE America Stay Informed Email Updates Text WIN to 45470 for Alerts Download the White House App Follow on Social Media Featured Featured Official White House App 365 Days of Wins About President Trump About Vice President Vance 365 Days of Wins Official White House App The Great Healthcare Plan INVESTMENT ANNOUNCEMENTS White House Wire First Year in Office America&#039;s Founding East Wing Expansion X Instagram TikTok Share Icon Share Icon Facebook YouTube Presidential Actions FURTHER STRENGTHENING ACTIONS TAKEN TO ADJUST IMPORTS OF COPPER INTO THE UNITED STATES Proclamations December 30, 2026 BY THE PRESIDENT OF THE UNITED STATES OF AMERICA A PROCLAMATION 1. In Proclamation 10962 of July 30, 2025 (Adjusting Imports of Copper Into the United States), I found, under section 232 of the Trade Expansion Act of 1962, as amended (19 U.S.C. 1862) (section 232), that copper is being imported into the United States in such quantities or under such circumstances as to threaten to impair the national security of the United States and took action under section 232 to adjust imports of copper articles and its derivative articles so that such imports will not threaten to impair the national security of the United States. Specifically, to address the national security threat found in Proclamation 10962, I established a tariff regime, which included imposing ad valorem duties on certain imports of copper. In subsequent proclamations, including Proclamation 11021 of April 2, 2026 (Strengthening Actions Taken To Adjust Imports of Aluminum, Steel, and Copper Into the United States), and Proclamation 11032 of June 1, 2026 (Further Adjusting the Tariff Regimes for Imports of Aluminum, Steel, and Copper Into the United States), I modified the tariff regime for copper to more effectively address the national security threat found in Proclamation 10962. 2. In those proclamations, I directed the Secretary of Commerce (Secretary) to monitor imports of copper with respect to the national security, to update me on the status of that threat to the national security, and to provide me with recommendations if circumstances indicated the need for further Presidential action under section 232. In Proclamation 10962, I also directed the Secretary, by June 30, 2026, to provide me with an update on domestic copper markets, including refining capacity and the market for refined copper, which includes copper alloys, in the United States, so that I may determine whether imposing certain additional import duties on refined copper would be warranted to more effectively address the national security threat found in Proclamation 10962. 3. In accordance with my directions, the Secretary, based on his monitoring, provided me information, opinions, and recommendations regarding imports of copper with respect to the national security and the tariff regime imposed on copper imports in Proclamation 10962, as amended, and the Secretary transmitted to me a report providing an update on domestic copper markets. The Secretary recently provided me an update to that report. Among other things, the Secretary has informed me that the additional ad valorem duties on imports of copper are strengthening the American copper industries and addressing the national security threat found in Proclamation 10962. In the Secretary&#8217;s opinion, domestic copper production and the related domestic copper industry would not be as strong as they are if not for the copper tariff regime imposed under section 232 and the national security threat found in Proclamation 10962 would be worse than it is if not for the copper tariff regime imposed under section 232. 4. The Secretary found and advised me of his opinion that, notwithstanding the benefits of the tariff regime imposed under Proclamation 10962, as amended, including increased investment in the domestic copper industry, the national security threat identified therein persists and can be more effectively addressed through further action. Among other things, the Secretary has informed me that United States copper refinery production needs to increase more quickly to meet United States demand and reduce reliance on imports, which have risen in the past year. To account for these circumstances and to more effectively address the national security threat found in Proclamation 10962, the Secretary recommended that I impose an import duty on refined copper of 15 percent starting on January 1, 2027, and of 30 percent starting on January 1, 2028. 5. After considering the current information, opinions, and recommendations newly provided by the Secretary; the factors in section 232(d) (19 U.S.C. 1862(d)); and other relevant factors and information, I determine that it is necessary and appropriate to impose an import duty on refined copper of 15 percent starting on January 1, 2027, and of 30 percent starting on January 1, 2028. I also determine that it is necessary and appropriate to enter into negotiations with trading partners to adjust imports of copper articles. In my judgment, the modifications in this proclamation are necessary and appropriate to more effectively address the threat to the national security found in Proclamation 10962. 6. Section 232 authorizes the President to take action to adjust the imports of an article and its derivatives that are being imported into the United States in such quantities or under such circumstances as to threaten to impair the national security so that such imports will not threaten to impair the national security. Section 232 includes the authority to adopt and carry out a plan of action, with adjustments over time, to address the national security threat. That initial plan of action may include negotiations of agreements along with other actions to adjust imports to address the national security threat, including tariffs, duties, quotas, and fees. If action under section 232 includes the negotiation of an agreement, such as one contemplated in section 232(c)(3)(A)(i) (19 U.S.C. 1862(c)(3)(A)(i)), the President may also take other actions he deems necessary to adjust imports to eliminate the threat that the imported article poses to the national security if such an agreement is not entered into within 180 days of the date of this proclamation, is not being carried out, or is ineffective. See 19 U.S.C. 1862(c)(3)(A). 7. Section 604 of the Trade Act of 1974, as amended (19 U.S.C. 2483) (section 604), authorizes the President to embody in the Harmonized Tariff Schedule of the United States (HTSUS) the substance of statutes affecting import treatment, and actions thereunder, including the removal, modification, continuance, or imposition of any rate of duty or other import restriction. NOW, THEREFORE, I, DONALD J. TRUMP, President of the United States of America, by the authority vested in me by the Constitution and the laws of the United States, including section 232; section 604; and section 301 of title 3, United States Code, do hereby proclaim as follows: (1) Except as otherwise provided in this proclamation, all imports of refined copper products, as set forth in the Annex to this proclamation, shall be subject to a 15 percent tariff. This tariff shall be effective with respect to goods entered for consumption, or withdrawn from warehouse for consumption, on or after 12:01 a.m. eastern time on January 1, 2027, and shall continue in effect until 11:59 p.m. eastern time on December 31, 2027, unless such action is expressly reduced, modified, or terminated. This tariff is in addition to any other duties, fees, exactions, and charges applicable to such imported refined copper products, unless stated otherwise below. (2) Except as otherwise provided in this proclamation, all imports of refined copper products, as set forth in the Annex to this proclamation, shall be subject to a 30 percent tariff with respect to goods entered for consumption, or withdrawn from warehouse for consumption, on or after 12:01 a.m. eastern time on January 1, 2028. This tariff shall continue in effect unless such action is expressly reduced, modified, or terminated. This tariff is in addition to any other duties, fees, exactions, and charges applicable to such imported refined copper products, unless stated otherwise below. (3) The Secretary, in consultation with the Secretary of Homeland Security, the United States Trade Representative (Trade Representative), the Chairman of the United States International Trade Commission, and any other senior executive branch official the Secretary deems appropriate, shall determine whether any modifications to the HTSUS are necessary to effectuate this proclamation and shall make such modifications through notice in the Federal Register . The Secretary may also make any technical or ministerial corrections to the Annex to this proclamation. (4) Any product described in the Annex to this proclamation, except those eligible for admission under &#8220;domestic status&#8221; as described in 19 C.F.R. 146.43, that is subject to a duty imposed by this proclamation and that is admitted into a United States foreign trade zone on or after the effective date of this proclamation must be admitted as &#8220;privileged foreign status&#8221; as described in 19 C.F.R. 146.41 and will be subject upon entry for consumption to any ad valorem rates of duty related to the classification under the applicable HTSUS subheading. (5) The Secretary shall continue to monitor imports of copper articles and its derivative articles. The Secretary shall, from time to time, review the status of copper imports with respect to the national security. The Secretary shall inform me of any circumstances that, in his opinion, might indicate the need for further Presidential action under section 232. The Secretary shall also inform me of any circumstance that, in his opinion, might indicate that any of the actions taken under section 232 are no longer necessary. (6) The Trade Representative and the Secretary may jointly pursue negotiations of agreements or continue current negotiations of agreements to address the threatened impairment of the national security with respect to imported copper articles from any country. (7) To the extent consistent with applicable law, the Secretary and the Secretary of Homeland Security are directed and authorized to take all actions that are appropriate to implement and effectuate this proclamation and any actions contemplated by this proclamation &#8212; including through temporary suspension or amendment of regulations or through notices in the Federal Register and by adopting rules, regulations, or guidance &#8212; and to employ all powers granted to the President, including by section 232, as may be appropriate to implement and effectuate this proclamation or any action contemplated by this proclamation. The head of each executive department and agency (agency) is authorized to and shall take all appropriate measures within the agency&#8217;s authority to implement this proclamation. The head of each agency may, consistent with applicable law, including section 301 of title 3, United States Code, redelegate the authority to take such appropriate measures within the agency. (8) The Secretary, in consultation with the Trade Representative and any other senior executive branch official the Secretary deems appropriate, may issue rules, regulations, and guidance consistent with this proclamation, including to address operational necessity. (9) Manufacturing drawback claims made in accordance with subsections (a) and (b) of section 313 of the Tariff Act of 1930, as amended (19 U.S.C. 1313(a)-(b)), shall be available with respect to the duties imposed pursuant to this proclamation on articles that meet the following conditions: (a) the article is not of a type of merchandise subject to an antidumping or countervailing duty order, without regard to whether the article is from the country or countries listed in the order or orders; (b) the article is a product of Trade Agreement Partners, composed of the United Kingdom, the European Union, Japan, the Republic of Korea, Mexico, Canada, and any trading partner with which the United States concludes a final Agreement on Reciprocal Trade; and (c) the copper content of the article is composed entirely of copper that was smelted and cast in a Trade Agreement Partner country. (10) Except as provided in clause (9) of this proclamation, no other drawback claims shall be available with respect to the duties imposed pursuant to this proclamation. (11) The Secretary, in consultation with the Trade Representative and any other senior executive branch official the Secretary deems appropriate, may prospectively pause or modify actions I have taken with respect to products in the Annex to this proclamation for products of countries with which the United States has concluded a trade agreement by January 1, 2028, pursuant to clause (6) of this proclamation. Such pause or modification shall reflect the effective date of any trade agreement at issue and shall be effectuated through notice in the Federal Register . (12) The Secretary of Homeland Security may take any appropriate measures to administer, implement, and enforce this proclamation and the tariffs imposed by this proclamation. Importers shall provide to U.S. Customs and Border Protection (CBP) the information necessary to identify the countries where the copper used in the manufacture of imported copper articles covered by this proclamation is smelted and information necessary to identify the countries where such imported copper articles are cast. For purposes of this proclamation and Proclamation 11021, as amended, the country of smelt of a copper product shall be the country in which the primary or secondary copper incorporated into that product was either smelted or leached, and subsequently underwent metallurgical processes, including electrowinning or electrolytic refining. CBP shall implement the smelt and cast information requirements as soon as practicable. (13) Any provision of previous proclamations and Executive Orders that is inconsistent with this proclamation is superseded to the extent of such inconsistency. (14) If any provision of this proclamation or the application of any provision of this proclamation to any individual or circumstance is held to be invalid, the remainder of this proclamation and the application of its provisions to any other individual or circumstance shall not be affected. IN WITNESS WHEREOF, I have hereunto set my hand this thirtieth day of December, in the year of our Lord two thousand twenty-six, and of the Independence of the United States of America the two hundred and fifty-first. Annex DONALD J. TRUMP Related Strengthening Actions Taken to Adjust Imports of Aluminum, Steel, and Copper Into the United States Presidential Actions , Proclamations April 2, 2026 Further Strengthening Actions Taken to Adjust Imports of Aluminum into the United States Presidential Actions , Proclamations July 20, 2026 Further Adjusting the Tariff Regimes for Imports of Aluminum, Steel, and Copper into the United States Presidential Actions , Proclamations June 1, 2026 Adjusting Imports of Copper into the United States Presidential Actions , Proclamations July 30, 2025 Adjusting Imports of Wind Turbines and Their Parts and Components into the United States Presidential Actions , Proclamations October 22, 2026 1 2 3 &hellip; 146 Next Page About Administration Contact Internships Stay Informed Privacy Policy Media News Gallery Video Library Media Offenders White House Wire Initiatives Freedom 250 Investments Working Families Tax Cuts SI.gov DOGE Subscribe to the WH Newsletter Please leave blank. Click here or text 45470 to receive updates Download The White House App: Available On The App Store Get It On Google Play Get Updates Straight to Your Desktop Available On Download Browser Extension Enable Desktop Notifications X Instagram TikTok Share Icon Share Icon Facebook YouTube Your browser does not support the audio element. Click to listen 0:00 12:37 0.75\u00d7 1\u00d7 1.5\u00d7 2\u00d7 Notifications"
   },
   "_parser_version": "28",
   "IA~2": {
@@ -1294,8 +1296,8 @@
     "state_order": null,
     "order_first_seen": null,
     "order_sig": null,
-    "last_parsed": "2026-12-31T00:17:10+00:00",
-    "last_checked": "2026-12-31T00:17:10+00:00"
+    "last_parsed": "2026-12-31T07:01:11+00:00",
+    "last_checked": "2026-12-31T07:01:11+00:00"
   },
   "ME~2": {
     "hash": "74234e98afe7498f",
@@ -1303,7 +1305,7 @@
     "state_order": null,
     "order_first_seen": null,
     "order_sig": null,
-    "last_parsed": "2026-12-31T00:17:10+00:00",
-    "last_checked": "2026-12-31T00:17:10+00:00"
+    "last_parsed": "2026-12-31T07:01:12+00:00",
+    "last_checked": "2026-12-31T07:01:12+00:00"
   }
 }
